@@ -1,6 +1,8 @@
 name: 24/7 Autonomous Paper Trader & Live Dashboard
 
 on:
+  push:
+    branches: ["main"]
   schedule:
     # Mon-Fri IST market hours & post-close:
     # 04:00 UTC = 09:30 IST (market open)
