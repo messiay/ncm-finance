@@ -1,7 +1,7 @@
 {
   "genesis_date": "2026-12-20",
-  "total_cycles": 2,
-  "last_updated_ist": "2026-12-20 22:18 IST",
+  "total_cycles": 3,
+  "last_updated_ist": "2026-12-20 22:22 IST",
   "agents": {
     "ncm_hybrid": {
       "id": "ncm_hybrid",
@@ -10,10 +10,10 @@
       "desc": "Combines macro shock news, RSI/MACD/EMA alignment, and Ridge online learning.",
       "color": "#4F46E5",
       "genesis_date": "2026-12-20",
-      "cash_inr": 20044.016000000003,
+      "cash_inr": 5000.0,
       "initial_capital_inr": 100000.0,
       "unsettled": [],
-      "total_fees_inr": 161.6,
+      "total_fees_inr": 198.71,
       "open_positions": [
         {
           "trade_id": "NCM_-2E83CC",
@@ -138,6 +138,37 @@
             0.4,
             1.0
           ]
+        },
+        {
+          "trade_id": "NCM_-B6A584",
+          "ticker": "COROMANDEL.NS",
+          "asset_class": "india_nse",
+          "direction": "LONG",
+          "entry_date": "2026-12-20",
+          "entry_price": 2120.0,
+          "current_price": 2120.0,
+          "qty": 7.0787,
+          "notional_inr": 15006.91,
+          "entry_fees_inr": 37.11,
+          "stop_loss": 1996.91,
+          "target_price": 2338.83,
+          "entry_rsi": 65.6,
+          "current_rsi": 65.6,
+          "unrealized_pnl_inr": 0.0,
+          "pnl_pct": 0.0,
+          "features": [
+            0.6224000000000001,
+            -0.176,
+            0.423,
+            1.0,
+            0.52,
+            0.8666666666666667,
+            0.8075000000000001,
+            0.96,
+            0.95,
+            0.4,
+            1.0
+          ]
         }
       ],
       "closed_trades": [],
@@ -159,7 +190,7 @@
       "equity_curve": [
         {
           "date": "2026-12-20",
-          "equity_inr": 99806.42
+          "equity_inr": 99769.31
         }
       ]
     },
@@ -330,10 +361,10 @@
       "desc": "Buys RSI 40-62 with rising momentum slope and rides until RSI > 72.",
       "color": "#0EA5E9",
       "genesis_date": "2026-12-20",
-      "cash_inr": 20044.016000000003,
+      "cash_inr": 5000.0,
       "initial_capital_inr": 100000.0,
       "unsettled": [],
-      "total_fees_inr": 161.6,
+      "total_fees_inr": 171.62,
       "open_positions": [
         {
           "trade_id": "RSI_-E5C6CA",
@@ -458,6 +489,37 @@
             0.5219999999999999,
             1.0
           ]
+        },
+        {
+          "trade_id": "RSI_-F15E15",
+          "ticker": "DBA",
+          "asset_class": "etf_proxy",
+          "direction": "LONG",
+          "entry_date": "2026-12-20",
+          "entry_price": 26.24,
+          "current_price": 26.24,
+          "qty": 572.9418,
+          "notional_inr": 15033.99,
+          "entry_fees_inr": 10.02,
+          "stop_loss": 25.79,
+          "target_price": 27.04,
+          "entry_rsi": 45.9,
+          "current_rsi": 45.9,
+          "unrealized_pnl_inr": 0.0,
+          "pnl_pct": 0.0,
+          "features": [
+            -0.1628,
+            0.8240000000000001,
+            0.028,
+            -0.32,
+            -0.067,
+            -0.35000000000000003,
+            0.21749999999999997,
+            0.96,
+            0.95,
+            0.36400000000000005,
+            1.0
+          ]
         }
       ],
       "closed_trades": [],
@@ -479,7 +541,7 @@
       "equity_curve": [
         {
           "date": "2026-12-20",
-          "equity_inr": 99806.42
+          "equity_inr": 99796.39
         }
       ]
     },
@@ -490,10 +552,10 @@
       "desc": "Rides EMA 9>21>50 uptrends with positive MACD histogram and volume confirmation.",
       "color": "#0284C7",
       "genesis_date": "2026-12-20",
-      "cash_inr": 19794.987999999998,
+      "cash_inr": 5000.0,
       "initial_capital_inr": 100000.0,
       "unsettled": [],
-      "total_fees_inr": 145.51,
+      "total_fees_inr": 175.35,
       "open_positions": [
         {
           "trade_id": "MACD-CC7298",
@@ -618,6 +680,37 @@
             0.4,
             1.0
           ]
+        },
+        {
+          "trade_id": "MACD-7A24AB",
+          "ticker": "HINDALCO.NS",
+          "asset_class": "india_nse",
+          "direction": "LONG",
+          "entry_date": "2026-12-20",
+          "entry_price": 925.6,
+          "current_price": 925.6,
+          "qty": 15.952,
+          "notional_inr": 14765.14,
+          "entry_fees_inr": 29.84,
+          "stop_loss": 878.99,
+          "target_price": 1014.59,
+          "entry_rsi": 51.9,
+          "current_rsi": 51.9,
+          "unrealized_pnl_inr": 0.0,
+          "pnl_pct": 0.0,
+          "features": [
+            0.0752000000000001,
+            0.038,
+            0.1,
+            0.34,
+            0.19299999999999995,
+            0.2866666666666667,
+            0.5725,
+            0.96,
+            0.95,
+            0.5219999999999999,
+            1.0
+          ]
         }
       ],
       "closed_trades": [],
@@ -639,7 +732,7 @@
       "equity_curve": [
         {
           "date": "2026-12-20",
-          "equity_inr": 100419.43
+          "equity_inr": 100389.58
         }
       ]
     },
@@ -650,10 +743,10 @@
       "desc": "Buys near/below lower Bollinger Band (%B < 0.20) and exits near upper band.",
       "color": "#14B8A6",
       "genesis_date": "2026-12-20",
-      "cash_inr": 45431.70056443433,
+      "cash_inr": 10060.87596123798,
       "initial_capital_inr": 100000.0,
       "unsettled": [],
-      "total_fees_inr": 85.24,
+      "total_fees_inr": 156.5,
       "open_positions": [
         {
           "trade_id": "BB_R-B206E7",
@@ -732,7 +825,7 @@
           "target_price": 371.94,
           "entry_rsi": 43.1,
           "current_rsi": 43.1,
-          "unrealized_pnl_inr": 0.0,
+          "unrealized_pnl_inr": 0.05,
           "pnl_pct": 0.0,
           "features": [
             -0.2756,
@@ -745,6 +838,68 @@
             0.96,
             0.95,
             0.07799999999999997,
+            1.0
+          ]
+        },
+        {
+          "trade_id": "BB_R-6000C0",
+          "ticker": "EIDPARRY.NS",
+          "asset_class": "india_nse",
+          "direction": "LONG",
+          "entry_date": "2026-12-20",
+          "entry_price": 637.95,
+          "current_price": 637.95,
+          "qty": 27.6696,
+          "notional_inr": 17651.82,
+          "entry_fees_inr": 33.59,
+          "stop_loss": 615.19,
+          "target_price": 677.77,
+          "entry_rsi": 39.0,
+          "current_rsi": 39.0,
+          "unrealized_pnl_inr": 0.0,
+          "pnl_pct": 0.0,
+          "features": [
+            -0.43919999999999987,
+            -0.128,
+            -0.269,
+            -1.0,
+            -0.473,
+            -0.013333333333333334,
+            0.5575,
+            0.96,
+            0.95,
+            -0.24,
+            1.0
+          ]
+        },
+        {
+          "trade_id": "BB_R-FF0BF3",
+          "ticker": "CHAMBLFERT.NS",
+          "asset_class": "india_nse",
+          "direction": "LONG",
+          "entry_date": "2026-12-20",
+          "entry_price": 338.8,
+          "current_price": 338.8,
+          "qty": 52.089,
+          "notional_inr": 17647.75,
+          "entry_fees_inr": 37.67,
+          "stop_loss": 325.25,
+          "target_price": 362.51,
+          "entry_rsi": 32.3,
+          "current_rsi": 32.3,
+          "unrealized_pnl_inr": 0.0,
+          "pnl_pct": 0.0,
+          "features": [
+            -0.7068000000000001,
+            -0.258,
+            -0.412,
+            -1.0,
+            -0.384,
+            0.37666666666666665,
+            0.625,
+            0.96,
+            0.95,
+            -0.24,
             1.0
           ]
         }
@@ -827,7 +982,7 @@
       "equity_curve": [
         {
           "date": "2026-12-20",
-          "equity_inr": 98252.24
+          "equity_inr": 98181.04
         }
       ]
     },
@@ -1158,10 +1313,10 @@
       "desc": "Only trades global agri-commodities, energy & FX (long & short allowed).",
       "color": "#F97316",
       "genesis_date": "2026-12-20",
-      "cash_inr": 39868.26323861834,
+      "cash_inr": 5000.0,
       "initial_capital_inr": 100000.0,
       "unsettled": [],
-      "total_fees_inr": 82.68,
+      "total_fees_inr": 110.67,
       "open_positions": [
         {
           "trade_id": "AGRI-F48DFB",
@@ -1255,6 +1410,68 @@
             0.36400000000000005,
             1.0
           ]
+        },
+        {
+          "trade_id": "AGRI-A97750",
+          "ticker": "LE=F",
+          "asset_class": "agri_commodity",
+          "direction": "LONG",
+          "entry_date": "2026-12-20",
+          "entry_price": 221.43,
+          "current_price": 221.43,
+          "qty": 89.5768,
+          "notional_inr": 19834.55,
+          "entry_fees_inr": 18.79,
+          "stop_loss": 215.59,
+          "target_price": 232.48,
+          "entry_rsi": 54.5,
+          "current_rsi": 54.5,
+          "unrealized_pnl_inr": 0.0,
+          "pnl_pct": 0.0,
+          "features": [
+            0.18039999999999992,
+            0.962,
+            -0.024,
+            -0.32,
+            0.09199999999999997,
+            1.0266666666666666,
+            0.3475,
+            0.96,
+            0.95,
+            0.20400000000000007,
+            1.0
+          ]
+        },
+        {
+          "trade_id": "AGRI-26F757",
+          "ticker": "USDINR=X",
+          "asset_class": "fx",
+          "direction": "LONG",
+          "entry_date": "2026-12-20",
+          "entry_price": 92.3,
+          "current_price": 92.3,
+          "qty": 162.5842,
+          "notional_inr": 15005.71,
+          "entry_fees_inr": 9.2,
+          "stop_loss": 91.16,
+          "target_price": 94.45,
+          "entry_rsi": 41.8,
+          "current_rsi": 41.8,
+          "unrealized_pnl_inr": 0.0,
+          "pnl_pct": 0.0,
+          "features": [
+            -0.3280000000000001,
+            0.3,
+            0.044,
+            -1.0,
+            -0.16999999999999998,
+            0.0,
+            0.1625,
+            0.96,
+            0.95,
+            0.2,
+            1.0
+          ]
         }
       ],
       "closed_trades": [
@@ -1335,7 +1552,7 @@
       "equity_curve": [
         {
           "date": "2026-12-20",
-          "equity_inr": 99266.73
+          "equity_inr": 99238.73
         }
       ]
     },
@@ -1346,7 +1563,7 @@
       "desc": "Targets lowest-ATR liquid assets with conservative sizing and 15-day max hold.",
       "color": "#64748B",
       "genesis_date": "2026-12-20",
-      "cash_inr": 36318.0128,
+      "cash_inr": 5000.0,
       "initial_capital_inr": 100000.0,
       "unsettled": [
         {
@@ -1354,7 +1571,7 @@
           "settle_date": "2026-12-21"
         }
       ],
-      "total_fees_inr": 151.21,
+      "total_fees_inr": 195.42,
       "open_positions": [
         {
           "trade_id": "LOW_-DAF838",
@@ -1448,6 +1665,68 @@
             0.4,
             1.0
           ]
+        },
+        {
+          "trade_id": "LOW_-2E0275",
+          "ticker": "SRF.NS",
+          "asset_class": "india_nse",
+          "direction": "LONG",
+          "entry_date": "2026-12-20",
+          "entry_price": 2666.5,
+          "current_price": 2666.5,
+          "qty": 5.9245,
+          "notional_inr": 15797.64,
+          "entry_fees_inr": 32.76,
+          "stop_loss": 2572.65,
+          "target_price": 2822.91,
+          "entry_rsi": 59.5,
+          "current_rsi": 59.5,
+          "unrealized_pnl_inr": 0.0,
+          "pnl_pct": 0.0,
+          "features": [
+            0.3803999999999999,
+            -0.156,
+            -0.091,
+            1.0,
+            0.18700000000000006,
+            -0.06333333333333334,
+            0.5875,
+            0.96,
+            0.95,
+            0.24,
+            1.0
+          ]
+        },
+        {
+          "trade_id": "LOW_-4756F9",
+          "ticker": "USDBRL=X",
+          "asset_class": "fx",
+          "direction": "LONG",
+          "entry_date": "2026-12-20",
+          "entry_price": 5.68,
+          "current_price": 5.68,
+          "qty": 2725.5415,
+          "notional_inr": 15476.17,
+          "entry_fees_inr": 11.45,
+          "stop_loss": 5.55,
+          "target_price": 5.89,
+          "entry_rsi": 51.0,
+          "current_rsi": 51.0,
+          "unrealized_pnl_inr": 0.0,
+          "pnl_pct": 0.0,
+          "features": [
+            0.03840000000000003,
+            -0.666,
+            -0.285,
+            0.32,
+            -0.08000000000000002,
+            0.0,
+            0.375,
+            0.96,
+            0.95,
+            -0.08400000000000006,
+            1.0
+          ]
         }
       ],
       "closed_trades": [
@@ -1528,7 +1807,7 @@
       "equity_curve": [
         {
           "date": "2026-12-20",
-          "equity_inr": 98939.96
+          "equity_inr": 98895.76
         }
       ]
     },
@@ -1539,10 +1818,10 @@
       "desc": "Aggressive online Ridge adaptation weighting its own recent trade outcomes heavily.",
       "color": "#EC4899",
       "genesis_date": "2026-12-20",
-      "cash_inr": 20044.016000000003,
+      "cash_inr": 5000.0,
       "initial_capital_inr": 100000.0,
       "unsettled": [],
-      "total_fees_inr": 161.6,
+      "total_fees_inr": 198.71,
       "open_positions": [
         {
           "trade_id": "SGD_-D2E312",
@@ -1667,6 +1946,37 @@
             0.4,
             1.0
           ]
+        },
+        {
+          "trade_id": "SGD_-DC6501",
+          "ticker": "COROMANDEL.NS",
+          "asset_class": "india_nse",
+          "direction": "LONG",
+          "entry_date": "2026-12-20",
+          "entry_price": 2120.0,
+          "current_price": 2120.0,
+          "qty": 7.0787,
+          "notional_inr": 15006.91,
+          "entry_fees_inr": 37.11,
+          "stop_loss": 2003.75,
+          "target_price": 2338.83,
+          "entry_rsi": 65.6,
+          "current_rsi": 65.6,
+          "unrealized_pnl_inr": 0.0,
+          "pnl_pct": 0.0,
+          "features": [
+            0.6224000000000001,
+            -0.176,
+            0.423,
+            1.0,
+            0.52,
+            0.8666666666666667,
+            0.8075000000000001,
+            0.96,
+            0.95,
+            0.4,
+            1.0
+          ]
         }
       ],
       "closed_trades": [],
@@ -1688,7 +1998,7 @@
       "equity_curve": [
         {
           "date": "2026-12-20",
-          "equity_inr": 99806.42
+          "equity_inr": 99769.31
         }
       ]
     },
