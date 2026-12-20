@@ -1,0 +1,21 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+
+# Large local GPU checkpoints (stay on laptop for RTX 3050 training; online_learner.json IS synced)
+checkpoints/*.pt
+!checkpoints/online_learner.json
+
+# Large local training caches & OS files
+data/prepared_windows.npz
+data/gdelt_2015_2026_cache.json
+*.log
+.DS_Store
+Thumbs.db

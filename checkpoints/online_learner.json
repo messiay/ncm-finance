@@ -1,0 +1,32 @@
+{
+  "weights": [
+    -0.31582,
+    0.19013,
+    0.16142,
+    0.26489,
+    -0.17835,
+    0.09778,
+    -0.06622,
+    0.14991,
+    0.17307,
+    0.32485,
+    0.04333
+  ],
+  "intercept": 0.07964,
+  "num_samples": 4,
+  "accuracy_pct": 50.0,
+  "last_updated": "2026-12-20T16:25:45.587842+00:00",
+  "feature_names": [
+    "rsi_14_norm",
+    "rsi_slope",
+    "macd_hist_norm",
+    "ema_trend",
+    "bb_pct_b_centered",
+    "vol_zscore",
+    "atr_pct_scaled",
+    "novelty_norm",
+    "anomaly_prob",
+    "tech_score_norm",
+    "direction_sign"
+  ]
+}

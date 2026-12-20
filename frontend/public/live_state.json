@@ -1,0 +1,1842 @@
+{
+  "generated_at_ist": "2026-12-20 21:48 IST",
+  "bot": {
+    "genesis_date": "2026-12-20",
+    "day_number": 1,
+    "total_cycles": 1,
+    "total_taxes_paid_inr": 191.4,
+    "unsettled_cash_inr": 39886.56,
+    "last_cycle_at": "2026-12-20 21:48:32",
+    "last_cycle_note": "Opened 2, Closed 2, Settled \u20b90",
+    "indian_market_open": false
+  },
+  "rules": {
+    "currency": "INR (\u20b9)",
+    "initial_capital_inr": 100000.0,
+    "settlement": "T+1 Rolling Settlement (NSE)",
+    "market_hours": "Mon\u2013Fri 09:15\u201315:30 IST",
+    "nse_cnc_delivery_shorting": "Blocked (Long-only in cash CNC)",
+    "charges": {
+      "brokerage_nse_cnc": "\u20b90 (Discount broker)",
+      "stt_nse_cnc": "0.1% Buy + 0.1% Sell",
+      "exchange_txn_nse": "0.00297%",
+      "sebi_fee": "\u20b910 / crore (0.0001%)",
+      "stamp_duty_buy": "0.015%",
+      "gst": "18% on Brokerage + Exch + SEBI",
+      "dp_charge_sell": "\u20b915.34 / scrip sell"
+    },
+    "risk_limits": {
+      "max_position_pct": 20.0,
+      "max_open_positions": 5,
+      "daily_loss_limit_pct": 3.0,
+      "min_cash_reserve_inr": 5000.0,
+      "max_hold_days": 10
+    }
+  },
+  "portfolio": {
+    "initial_capital_inr": 100000.0,
+    "equity_inr": 99808.6,
+    "cash_inr": 20045.38,
+    "unsettled_cash_inr": 39886.56,
+    "deployed_inr": 39876.66,
+    "unrealized_pnl_inr": 0.0,
+    "realized_pnl_inr": -113.44,
+    "total_fees_inr": 191.4,
+    "total_return_pct": -0.19,
+    "drawdown_pct": 0.19,
+    "win_rate_pct": 0.0,
+    "sharpe_ratio": -100.99,
+    "open_positions": [
+      {
+        "trade_id": "AUTO-8B467030",
+        "signal_id": "AUTOSIG-2026-12-20-EIDPARRY.NS",
+        "ticker": "EIDPARRY.NS",
+        "direction": "LONG",
+        "entry_date": "2026-12-20 21:48:32",
+        "entry_price": 666.9,
+        "current_price": 666.9,
+        "qty": 29.8961,
+        "notional_inr": 19937.72,
+        "stop_loss": 635.92,
+        "target_price": 721.97,
+        "status": "OPEN",
+        "exit_date": null,
+        "exit_price": null,
+        "realized_pnl_inr": 0.0,
+        "gross_pnl_inr": 0.0,
+        "asset_class": "india_nse",
+        "entry_fees_inr": 39.59,
+        "exit_fees_inr": 0.0,
+        "total_fees_inr": 39.59,
+        "fee_breakdown": {
+          "notional_inr": 19977.31,
+          "brokerage": 0.0,
+          "stt": 19.98,
+          "exchange_txn": 0.59,
+          "sebi_fee": 0.02,
+          "stamp_duty": 3.0,
+          "gst": 0.11,
+          "dp_charge": 0.0,
+          "slippage": 15.9,
+          "total_charges": 39.59
+        },
+        "entry_rsi": 53.6,
+        "current_rsi": 53.6,
+        "exit_rsi": null,
+        "exit_reason": null,
+        "source": "AUTO_BOT",
+        "unrealized_pnl_inr": 0.0,
+        "pnl_pct": 0.0
+      },
+      {
+        "trade_id": "AUTO-CDE0945A",
+        "signal_id": "AUTOSIG-2026-12-20-SRF.NS",
+        "ticker": "SRF.NS",
+        "direction": "LONG",
+        "entry_date": "2026-12-20 21:48:32",
+        "entry_price": 2559.5,
+        "current_price": 2559.5,
+        "qty": 7.7902,
+        "notional_inr": 19938.94,
+        "stop_loss": 2460.83,
+        "target_price": 2734.91,
+        "status": "OPEN",
+        "exit_date": null,
+        "exit_price": null,
+        "realized_pnl_inr": 0.0,
+        "gross_pnl_inr": 0.0,
+        "asset_class": "india_nse",
+        "entry_fees_inr": 38.37,
+        "exit_fees_inr": 0.0,
+        "total_fees_inr": 38.37,
+        "fee_breakdown": {
+          "notional_inr": 19977.31,
+          "brokerage": 0.0,
+          "stt": 19.98,
+          "exchange_txn": 0.59,
+          "sebi_fee": 0.02,
+          "stamp_duty": 3.0,
+          "gst": 0.11,
+          "dp_charge": 0.0,
+          "slippage": 14.67,
+          "total_charges": 38.37
+        },
+        "entry_rsi": 62.7,
+        "current_rsi": 62.7,
+        "exit_rsi": null,
+        "exit_reason": null,
+        "source": "AUTO_BOT",
+        "unrealized_pnl_inr": 0.0,
+        "pnl_pct": 0.0
+      }
+    ],
+    "closed_trades": [
+      {
+        "trade_id": "PT-25C30196",
+        "signal_id": "68d542e5b71a3f78",
+        "ticker": "BALRAMCHIN.NS",
+        "direction": "LONG",
+        "entry_date": "2026-11-29 10:30:05",
+        "entry_price": 675.45,
+        "current_price": 675.45,
+        "qty": 29.6099,
+        "notional_inr": 20000.0,
+        "stop_loss": null,
+        "target_price": null,
+        "status": "CLOSED",
+        "exit_date": "2026-12-20 21:48:32",
+        "exit_price": 675.45,
+        "realized_pnl_inr": -60.77,
+        "gross_pnl_inr": 0.0,
+        "asset_class": "india_nse",
+        "entry_fees_inr": 0.0,
+        "exit_fees_inr": 60.77,
+        "total_fees_inr": 60.77,
+        "fee_breakdown": {
+          "entry": {},
+          "exit": {
+            "notional_inr": 20000.0,
+            "brokerage": 0.0,
+            "stt": 20.0,
+            "exchange_txn": 0.59,
+            "sebi_fee": 0.02,
+            "stamp_duty": 0.0,
+            "gst": 0.11,
+            "dp_charge": 15.34,
+            "slippage": 24.7,
+            "total_charges": 60.77
+          },
+          "total_fees_inr": 60.77,
+          "brokerage": 0.0,
+          "stt": 20.0,
+          "exchange_txn": 0.59,
+          "sebi_fee": 0.02,
+          "stamp_duty": 0.0,
+          "gst": 0.11,
+          "dp_charge": 15.34,
+          "slippage": 24.7
+        },
+        "entry_rsi": 50.0,
+        "current_rsi": 55.9,
+        "exit_rsi": 55.9,
+        "exit_reason": "MAX_HOLD_10D",
+        "source": "MANUAL",
+        "pnl_pct": -0.3
+      },
+      {
+        "trade_id": "PT-F04FD403",
+        "signal_id": "23c6f787637bc889",
+        "ticker": "COROMANDEL.NS",
+        "direction": "LONG",
+        "entry_date": "2026-11-29 10:17:55",
+        "entry_price": 1959.8,
+        "current_price": 1959.8,
+        "qty": 10.2051,
+        "notional_inr": 20000.0,
+        "stop_loss": null,
+        "target_price": null,
+        "status": "CLOSED",
+        "exit_date": "2026-12-20 21:48:32",
+        "exit_price": 1959.8,
+        "realized_pnl_inr": -52.67,
+        "gross_pnl_inr": 0.0,
+        "asset_class": "india_nse",
+        "entry_fees_inr": 0.0,
+        "exit_fees_inr": 52.67,
+        "total_fees_inr": 52.67,
+        "fee_breakdown": {
+          "entry": {},
+          "exit": {
+            "notional_inr": 20000.0,
+            "brokerage": 0.0,
+            "stt": 20.0,
+            "exchange_txn": 0.59,
+            "sebi_fee": 0.02,
+            "stamp_duty": 0.0,
+            "gst": 0.11,
+            "dp_charge": 15.34,
+            "slippage": 16.61,
+            "total_charges": 52.67
+          },
+          "total_fees_inr": 52.67,
+          "brokerage": 0.0,
+          "stt": 20.0,
+          "exchange_txn": 0.59,
+          "sebi_fee": 0.02,
+          "stamp_duty": 0.0,
+          "gst": 0.11,
+          "dp_charge": 15.34,
+          "slippage": 16.61
+        },
+        "entry_rsi": 50.0,
+        "current_rsi": 57.1,
+        "exit_rsi": 57.1,
+        "exit_reason": "MAX_HOLD_10D",
+        "source": "MANUAL",
+        "pnl_pct": -0.26
+      }
+    ],
+    "equity_curve": [
+      {
+        "date": "2026-11-28",
+        "equity_inr": 100000.0,
+        "cash_inr": 100000.0,
+        "unrealized_pnl_inr": 0.0,
+        "realized_pnl_inr": 0.0,
+        "drawdown_pct": 0.0
+      },
+      {
+        "date": "2026-11-29",
+        "equity_inr": 100000.0,
+        "cash_inr": 60000.0,
+        "unrealized_pnl_inr": 0.0,
+        "realized_pnl_inr": 0.0,
+        "drawdown_pct": 0.0
+      },
+      {
+        "date": "2026-12-20",
+        "equity_inr": 99808.6,
+        "cash_inr": 20045.38,
+        "unrealized_pnl_inr": 0.0,
+        "realized_pnl_inr": -113.44,
+        "drawdown_pct": 0.19
+      }
+    ]
+  },
+  "learner": {
+    "num_samples_learned": 0,
+    "accuracy_pct": 0.0,
+    "mode": "RSI/Trend Prior (Collecting Trades)",
+    "blend_empirical_pct": 0.0,
+    "last_updated": null,
+    "feature_weights": [
+      {
+        "feature": "tech_score_norm",
+        "label": "Tech Alignment",
+        "weight": 0.3
+      },
+      {
+        "feature": "ema_trend",
+        "label": "EMA 9/21/50 Trend",
+        "weight": 0.24
+      },
+      {
+        "feature": "rsi_14_norm",
+        "label": "RSI(14) Level",
+        "weight": -0.22
+      },
+      {
+        "feature": "rsi_slope",
+        "label": "RSI Momentum Slope",
+        "weight": 0.18
+      },
+      {
+        "feature": "anomaly_prob",
+        "label": "NCM Anomaly Prob",
+        "weight": 0.18
+      },
+      {
+        "feature": "macd_hist_norm",
+        "label": "MACD Histogram",
+        "weight": 0.16
+      },
+      {
+        "feature": "bb_pct_b_centered",
+        "label": "Bollinger %B",
+        "weight": -0.15
+      },
+      {
+        "feature": "novelty_norm",
+        "label": "NCM Novelty",
+        "weight": 0.15
+      },
+      {
+        "feature": "vol_zscore",
+        "label": "Volume Z-Score",
+        "weight": 0.08
+      },
+      {
+        "feature": "atr_pct_scaled",
+        "label": "ATR Volatility",
+        "weight": -0.06
+      },
+      {
+        "feature": "direction_sign",
+        "label": "Direction Bias",
+        "weight": 0.05
+      }
+    ],
+    "rsi_buckets": [
+      {
+        "bucket": "<30 (Oversold)",
+        "trades": 0,
+        "win_rate_pct": 0.0,
+        "avg_net_ret_pct": 0.0
+      },
+      {
+        "bucket": "30-45 (Weak)",
+        "trades": 0,
+        "win_rate_pct": 0.0,
+        "avg_net_ret_pct": 0.0
+      },
+      {
+        "bucket": "45-55 (Neutral)",
+        "trades": 0,
+        "win_rate_pct": 0.0,
+        "avg_net_ret_pct": 0.0
+      },
+      {
+        "bucket": "55-70 (Strong)",
+        "trades": 0,
+        "win_rate_pct": 0.0,
+        "avg_net_ret_pct": 0.0
+      },
+      {
+        "bucket": ">70 (Overbought)",
+        "trades": 0,
+        "win_rate_pct": 0.0,
+        "avg_net_ret_pct": 0.0
+      }
+    ]
+  },
+  "technicals": [
+    {
+      "ticker": "ZW=F",
+      "name": "CBOT Wheat Futures",
+      "asset_class": "agri_commodity",
+      "price": 566.5,
+      "rsi_14": 29.85,
+      "rsi_regime": "<30 (Oversold)",
+      "macd_hist_norm": 0.158,
+      "ema_trend": -1.0,
+      "atr_pct": 2.55,
+      "bb_pct_b": 0.107,
+      "ret_1d_pct": 0.18,
+      "ret_5d_pct": -2.03,
+      "is_liquid": true
+    },
+    {
+      "ticker": "ZC=F",
+      "name": "CBOT Corn Futures",
+      "asset_class": "agri_commodity",
+      "price": 446.75,
+      "rsi_14": 46.06,
+      "rsi_regime": "45-55 (Neutral)",
+      "macd_hist_norm": 0.44,
+      "ema_trend": -0.32,
+      "atr_pct": 1.91,
+      "bb_pct_b": 0.71,
+      "ret_1d_pct": 1.59,
+      "ret_5d_pct": 1.77,
+      "is_liquid": true
+    },
+    {
+      "ticker": "SB=F",
+      "name": "ICE Sugar #11 Futures",
+      "asset_class": "agri_commodity",
+      "price": 18.77,
+      "rsi_14": 52.13,
+      "rsi_regime": "45-55 (Neutral)",
+      "macd_hist_norm": 0.371,
+      "ema_trend": -0.32,
+      "atr_pct": 3.12,
+      "bb_pct_b": 0.749,
+      "ret_1d_pct": 2.34,
+      "ret_5d_pct": 9.38,
+      "is_liquid": true
+    },
+    {
+      "ticker": "CT=F",
+      "name": "ICE Cotton #2 Futures",
+      "asset_class": "agri_commodity",
+      "price": 81.07,
+      "rsi_14": 59.03,
+      "rsi_regime": "55-70 (Strong)",
+      "macd_hist_norm": 0.474,
+      "ema_trend": 0.34,
+      "atr_pct": 1.86,
+      "bb_pct_b": 1.029,
+      "ret_1d_pct": 1.78,
+      "ret_5d_pct": 6.74,
+      "is_liquid": true
+    },
+    {
+      "ticker": "LE=F",
+      "name": "CME Live Cattle Futures",
+      "asset_class": "agri_commodity",
+      "price": 224.35,
+      "rsi_14": 57.15,
+      "rsi_regime": "55-70 (Strong)",
+      "macd_hist_norm": 0.297,
+      "ema_trend": 1.0,
+      "atr_pct": 1.23,
+      "bb_pct_b": 0.807,
+      "ret_1d_pct": 0.46,
+      "ret_5d_pct": 0.67,
+      "is_liquid": true
+    },
+    {
+      "ticker": "WEAT",
+      "name": "Teucrium Wheat ETF",
+      "asset_class": "etf_proxy",
+      "price": 21.49,
+      "rsi_14": 37.24,
+      "rsi_regime": "30-45 (Weak)",
+      "macd_hist_norm": 0.386,
+      "ema_trend": -1.0,
+      "atr_pct": 1.83,
+      "bb_pct_b": 0.317,
+      "ret_1d_pct": 0.89,
+      "ret_5d_pct": 0.09,
+      "is_liquid": true
+    },
+    {
+      "ticker": "DBA",
+      "name": "Invesco DB Agriculture Fund",
+      "asset_class": "etf_proxy",
+      "price": 26.75,
+      "rsi_14": 47.94,
+      "rsi_regime": "45-55 (Neutral)",
+      "macd_hist_norm": 0.394,
+      "ema_trend": -0.32,
+      "atr_pct": 0.95,
+      "bb_pct_b": 0.905,
+      "ret_1d_pct": 1.56,
+      "ret_5d_pct": 2.06,
+      "is_liquid": true
+    },
+    {
+      "ticker": "CL=F",
+      "name": "WTI Crude Oil Futures",
+      "asset_class": "energy",
+      "price": 83.08,
+      "rsi_14": 37.67,
+      "rsi_regime": "30-45 (Weak)",
+      "macd_hist_norm": -0.351,
+      "ema_trend": -1.0,
+      "atr_pct": 4.91,
+      "bb_pct_b": 0.299,
+      "ret_1d_pct": -0.72,
+      "ret_5d_pct": -0.16,
+      "is_liquid": false
+    },
+    {
+      "ticker": "NG=F",
+      "name": "Henry Hub Natural Gas Futures",
+      "asset_class": "energy",
+      "price": 3.491,
+      "rsi_14": 61.05,
+      "rsi_regime": "55-70 (Strong)",
+      "macd_hist_norm": 0.573,
+      "ema_trend": 1.0,
+      "atr_pct": 5.9,
+      "bb_pct_b": 0.92,
+      "ret_1d_pct": 6.79,
+      "ret_5d_pct": 6.82,
+      "is_liquid": false
+    },
+    {
+      "ticker": "COROMANDEL.NS",
+      "name": "Coromandel International (NSE Fertilizers)",
+      "asset_class": "india_nse",
+      "price": 1959.8,
+      "rsi_14": 57.11,
+      "rsi_regime": "55-70 (Strong)",
+      "macd_hist_norm": 0.1,
+      "ema_trend": 1.0,
+      "atr_pct": 2.88,
+      "bb_pct_b": 0.651,
+      "ret_1d_pct": 0.9,
+      "ret_5d_pct": -0.62,
+      "is_liquid": true
+    },
+    {
+      "ticker": "CHAMBLFERT.NS",
+      "name": "Chambal Fertilisers (NSE Fertilizers)",
+      "asset_class": "india_nse",
+      "price": 374.25,
+      "rsi_14": 48.8,
+      "rsi_regime": "45-55 (Neutral)",
+      "macd_hist_norm": 0.034,
+      "ema_trend": -0.32,
+      "atr_pct": 2.58,
+      "bb_pct_b": 0.494,
+      "ret_1d_pct": 0.89,
+      "ret_5d_pct": 0.47,
+      "is_liquid": true
+    },
+    {
+      "ticker": "BALRAMCHIN.NS",
+      "name": "Balrampur Chini Mills (NSE Sugar)",
+      "asset_class": "india_nse",
+      "price": 675.45,
+      "rsi_14": 55.92,
+      "rsi_regime": "55-70 (Strong)",
+      "macd_hist_norm": 0.368,
+      "ema_trend": -0.32,
+      "atr_pct": 3.63,
+      "bb_pct_b": 0.836,
+      "ret_1d_pct": 3.93,
+      "ret_5d_pct": 5.62,
+      "is_liquid": true
+    },
+    {
+      "ticker": "EIDPARRY.NS",
+      "name": "E.I.D. Parry (NSE Sugar & Agri)",
+      "asset_class": "india_nse",
+      "price": 666.9,
+      "rsi_14": 53.62,
+      "rsi_regime": "45-55 (Neutral)",
+      "macd_hist_norm": 0.58,
+      "ema_trend": 0.34,
+      "atr_pct": 2.58,
+      "bb_pct_b": 0.82,
+      "ret_1d_pct": 0.79,
+      "ret_5d_pct": 3.84,
+      "is_liquid": true
+    },
+    {
+      "ticker": "DEEPAKNTR.NS",
+      "name": "Deepak Nitrite (NSE Specialty Chemicals)",
+      "asset_class": "india_nse",
+      "price": 1539.0,
+      "rsi_14": 45.8,
+      "rsi_regime": "45-55 (Neutral)",
+      "macd_hist_norm": -0.242,
+      "ema_trend": -0.32,
+      "atr_pct": 2.87,
+      "bb_pct_b": 0.44,
+      "ret_1d_pct": 1.13,
+      "ret_5d_pct": -0.86,
+      "is_liquid": true
+    },
+    {
+      "ticker": "SRF.NS",
+      "name": "SRF Limited (NSE Fluorochemicals)",
+      "asset_class": "india_nse",
+      "price": 2559.5,
+      "rsi_14": 62.69,
+      "rsi_regime": "55-70 (Strong)",
+      "macd_hist_norm": 0.394,
+      "ema_trend": 1.0,
+      "atr_pct": 2.14,
+      "bb_pct_b": 0.909,
+      "ret_1d_pct": 1.71,
+      "ret_5d_pct": 1.81,
+      "is_liquid": true
+    },
+    {
+      "ticker": "HINDALCO.NS",
+      "name": "Hindalco Industries (NSE Metals/Aluminum)",
+      "asset_class": "india_nse",
+      "price": 923.0,
+      "rsi_14": 47.75,
+      "rsi_regime": "45-55 (Neutral)",
+      "macd_hist_norm": -0.141,
+      "ema_trend": -0.32,
+      "atr_pct": 2.88,
+      "bb_pct_b": 0.49,
+      "ret_1d_pct": 0.82,
+      "ret_5d_pct": 1.43,
+      "is_liquid": true
+    },
+    {
+      "ticker": "TATASTEEL.NS",
+      "name": "Tata Steel (NSE Metals/Steel)",
+      "asset_class": "india_nse",
+      "price": 163.94,
+      "rsi_14": 35.15,
+      "rsi_regime": "30-45 (Weak)",
+      "macd_hist_norm": -1.428,
+      "ema_trend": -1.0,
+      "atr_pct": 3.41,
+      "bb_pct_b": 0.147,
+      "ret_1d_pct": 0.24,
+      "ret_5d_pct": -9.37,
+      "is_liquid": false
+    },
+    {
+      "ticker": "EURHUF=X",
+      "name": "EUR/HUF FX",
+      "asset_class": "fx",
+      "price": 370.66,
+      "rsi_14": 62.56,
+      "rsi_regime": "55-70 (Strong)",
+      "macd_hist_norm": 0.162,
+      "ema_trend": 1.0,
+      "atr_pct": 0.92,
+      "bb_pct_b": 0.842,
+      "ret_1d_pct": 0.03,
+      "ret_5d_pct": -0.57,
+      "is_liquid": true
+    },
+    {
+      "ticker": "USDINR=X",
+      "name": "USD/INR FX",
+      "asset_class": "fx",
+      "price": 92.99,
+      "rsi_14": 40.63,
+      "rsi_regime": "30-45 (Weak)",
+      "macd_hist_norm": -0.07,
+      "ema_trend": -0.32,
+      "atr_pct": 0.78,
+      "bb_pct_b": 0.29,
+      "ret_1d_pct": 0.58,
+      "ret_5d_pct": 0.34,
+      "is_liquid": true
+    },
+    {
+      "ticker": "USDBRL=X",
+      "name": "USD/BRL FX",
+      "asset_class": "fx",
+      "price": 5.6503,
+      "rsi_14": 53.71,
+      "rsi_regime": "45-55 (Neutral)",
+      "macd_hist_norm": -0.18,
+      "ema_trend": 0.32,
+      "atr_pct": 2.15,
+      "bb_pct_b": 0.471,
+      "ret_1d_pct": -2.95,
+      "ret_5d_pct": -4.77,
+      "is_liquid": true
+    }
+  ],
+  "signals": [
+    {
+      "signal_id": "3ef78558ef526434",
+      "scan_date": "2026-11-29",
+      "ticker": "COROMANDEL.NS",
+      "asset_name": "Coromandel International (NSE Fertilizers)",
+      "direction": "LONG",
+      "novelty_score": 88.8,
+      "anomaly_prob": 0.723,
+      "divergence_score": 99.0,
+      "lag_window_min": 4,
+      "lag_window_max": 6,
+      "dossier": {
+        "how": {
+          "summary": "This trade opportunity arises from a supply-shock anomaly impacting Coromandel International (NSE Fertilizers) in India.",
+          "step_1": "The rising import costs due to the West Asia crisis are driving a significant increase in fertiliser subsidy expenses.",
+          "step_2": "Long positions in COROMANDEL.NS are recommended capitalizing on this ENERGY_INDUSTRIAL shock.",
+          "step_3": "Monitor the lag of 4-6 days for confirmation and adjust stop-loss accordingly."
+        },
+        "when": {
+          "lag_window": "4-6",
+          "min_days": 4,
+          "max_days": 6,
+          "analog_summary": "Five similar anomalies have been identified, reinforcing the potential for continued positive movement."
+        },
+        "how_to_bet": {
+          "ticker": "COROMANDEL.NS",
+          "asset_name": "Coromandel International (NSE Fertilizers)",
+          "direction": "LONG",
+          "entry_rule": "Enter a long position at 1959.80, setting a stop-loss at 1891.81.",
+          "invalidation_rule": "Target price of 2104.85 will trigger a profit realization, concluding the trade.",
+          "liquidity_note": "Spread of 16.6 bps indicates a moderate level of market interest in this anomaly."
+        }
+      },
+      "sources": [
+        {
+          "headline": "Fertiliser subsidy bill set to exceed FY27 Budget estimate as West Asia crisis raises import costs",
+          "url": "https://economictimes.indiatimes.com/news/economy/agriculture/fertiliser-subsidy-bill-set-to-exceed-fy27-budget-estimate-as-west-asia-crisis-raises-import-costs/articleshow/136232280.cms",
+          "date": "2026-11-27",
+          "region": "INDIA"
+        },
+        {
+          "headline": "India allocates 8,606 tonnes of raw cane sugar for export to US under Tariff Rate Quota scheme",
+          "url": "https://economictimes.indiatimes.com/news/economy/agriculture/india-allocates-8606-tonnes-of-raw-cane-sugar-for-export-to-us-under-tariff-rate-quota-scheme/articleshow/136152733.cms",
+          "date": "2026-11-25",
+          "region": "INDIA"
+        },
+        {
+          "headline": "India allocates 8,606 tonnes of raw cane sugar for export to US under TRQ scheme",
+          "url": "https://www.thehindubusinessline.com/economy/agri-business/india-allocates-8606-tonnes-of-raw-cane-sugar-for-export-to-us-under-trq-scheme/article71741557.ece",
+          "date": "2026-11-25",
+          "region": "INDIA"
+        }
+      ],
+      "l1_code": 1,
+      "analogs": [
+        {
+          "date": "2026-11-28",
+          "l1_code": 1,
+          "similarity": 1.0,
+          "forward_5d_return": 0.0,
+          "peak_lag_days": 4,
+          "shock_severity": 1.688
+        },
+        {
+          "date": "2026-11-04",
+          "l1_code": 20,
+          "similarity": 0.9999,
+          "forward_5d_return": 0.0477,
+          "peak_lag_days": 5,
+          "shock_severity": 1.257
+        },
+        {
+          "date": "2026-11-05",
+          "l1_code": 204,
+          "similarity": 0.9998,
+          "forward_5d_return": 0.0242,
+          "peak_lag_days": 4,
+          "shock_severity": 1.257
+        },
+        {
+          "date": "2026-11-02",
+          "l1_code": 26,
+          "similarity": 0.9801,
+          "forward_5d_return": 0.03,
+          "peak_lag_days": 7,
+          "shock_severity": 0.0
+        },
+        {
+          "date": "2026-11-03",
+          "l1_code": 26,
+          "similarity": 0.9801,
+          "forward_5d_return": 0.0178,
+          "peak_lag_days": 6,
+          "shock_severity": 1.257
+        }
+      ],
+      "formatter_mode": "ollama:gemma3:4b"
+    },
+    {
+      "signal_id": "3f72798538e37e88",
+      "scan_date": "2026-11-29",
+      "ticker": "CHAMBLFERT.NS",
+      "asset_name": "Chambal Fertilisers (NSE Fertilizers)",
+      "direction": "LONG",
+      "novelty_score": 88.8,
+      "anomaly_prob": 0.723,
+      "divergence_score": 99.0,
+      "lag_window_min": 4,
+      "lag_window_max": 6,
+      "dossier": {
+        "how": {
+          "summary": "This trade opportunity arises from a long position in CHAMBLFERT.NS, driven by an energy-industrial supply shock in India.",
+          "step_1": "Entry was established at 374.25 with a stop-loss set at 363.03.",
+          "step_2": "The target price for this trade is 398.18, reflecting a potential upside of 2.2% over 48 hours.",
+          "step_3": "The spread is 14.2 bps, and the trade is supported by 5 analogous events."
+        },
+        "when": {
+          "lag_window": "The trade is triggered by a 4-6 day lag following the initial shock.",
+          "min_days": 4,
+          "max_days": 6,
+          "analog_summary": "Five similar supply-shock events have occurred previously, reinforcing the trade's validity."
+        },
+        "how_to_bet": {
+          "ticker": "CHAMBLFERT.NS",
+          "asset_name": "Chambal Fertilisers (NSE Fertilizers)",
+          "direction": "LONG",
+          "entry_rule": "Initiate a long position in CHAMBLFERT.NS at 374.25.",
+          "invalidation_rule": "Exit the position if the price drops to 363.03.",
+          "liquidity_note": "Monitor the situation closely due to the 4-6 day lag and potential for further energy-industrial shocks."
+        }
+      },
+      "sources": [
+        {
+          "headline": "Fertiliser subsidy bill set to exceed FY27 Budget estimate as West Asia crisis raises import costs",
+          "url": "https://economictimes.indiatimes.com/news/economy/agriculture/fertiliser-subsidy-bill-set-to-exceed-fy27-budget-estimate-as-west-asia-crisis-raises-import-costs/articleshow/136232280.cms",
+          "date": "2026-11-27",
+          "region": "INDIA"
+        },
+        {
+          "headline": "India allocates 8,606 tonnes of raw cane sugar for export to US under Tariff Rate Quota scheme",
+          "url": "https://economictimes.indiatimes.com/news/economy/agriculture/india-allocates-8606-tonnes-of-raw-cane-sugar-for-export-to-us-under-tariff-rate-quota-scheme/articleshow/136152733.cms",
+          "date": "2026-11-25",
+          "region": "INDIA"
+        },
+        {
+          "headline": "India allocates 8,606 tonnes of raw cane sugar for export to US under TRQ scheme",
+          "url": "https://www.thehindubusinessline.com/economy/agri-business/india-allocates-8606-tonnes-of-raw-cane-sugar-for-export-to-us-under-trq-scheme/article71741557.ece",
+          "date": "2026-11-25",
+          "region": "INDIA"
+        }
+      ],
+      "l1_code": 1,
+      "analogs": [
+        {
+          "date": "2026-11-28",
+          "l1_code": 1,
+          "similarity": 1.0,
+          "forward_5d_return": 0.0,
+          "peak_lag_days": 4,
+          "shock_severity": 1.688
+        },
+        {
+          "date": "2026-11-04",
+          "l1_code": 20,
+          "similarity": 0.9999,
+          "forward_5d_return": 0.0477,
+          "peak_lag_days": 5,
+          "shock_severity": 1.257
+        },
+        {
+          "date": "2026-11-05",
+          "l1_code": 204,
+          "similarity": 0.9998,
+          "forward_5d_return": 0.0242,
+          "peak_lag_days": 4,
+          "shock_severity": 1.257
+        },
+        {
+          "date": "2026-11-02",
+          "l1_code": 26,
+          "similarity": 0.9801,
+          "forward_5d_return": 0.03,
+          "peak_lag_days": 7,
+          "shock_severity": 0.0
+        },
+        {
+          "date": "2026-11-03",
+          "l1_code": 26,
+          "similarity": 0.9801,
+          "forward_5d_return": 0.0178,
+          "peak_lag_days": 6,
+          "shock_severity": 1.257
+        }
+      ],
+      "formatter_mode": "ollama:gemma3:4b"
+    },
+    {
+      "signal_id": "16558753913de3eb",
+      "scan_date": "2026-11-29",
+      "ticker": "EIDPARRY.NS",
+      "asset_name": "E.I.D. Parry (NSE Sugar & Agri)",
+      "direction": "LONG",
+      "novelty_score": 88.8,
+      "anomaly_prob": 0.723,
+      "divergence_score": 99.0,
+      "lag_window_min": 4,
+      "lag_window_max": 6,
+      "dossier": {
+        "how": {
+          "summary": "Establish a long position in EIDPARRY.NS capitalizing on an energy-industrial supply shock.",
+          "step_1": "Enter the trade at 666.90 with a 4-6 day lag.",
+          "step_2": "Set a stop-loss order at 648.54 and a target price of 706.06.",
+          "step_3": "Monitor the spread at 15.9 bps and consider the 5 analog matches."
+        },
+        "when": {
+          "lag_window": "Execute the trade with a lag of 4-6 days to capture the full impact.",
+          "min_days": 4,
+          "max_days": 6,
+          "analog_summary": "Utilize the 5 analog trades with similar shock categories for confirmation and risk management."
+        },
+        "how_to_bet": {
+          "ticker": "EIDPARRY.NS",
+          "asset_name": "E.I.D. Parry (NSE Sugar & Agri)",
+          "direction": "LONG",
+          "entry_rule": "Initiate the long trade at the entry price of 666.90.",
+          "invalidation_rule": "Exit the trade if the price drops below the stop-loss level of 648.54.",
+          "liquidity_note": "Aim to realize a profit of 706.06 per share based on the projected market movement."
+        }
+      },
+      "sources": [
+        {
+          "headline": "Fertiliser subsidy bill set to exceed FY27 Budget estimate as West Asia crisis raises import costs",
+          "url": "https://economictimes.indiatimes.com/news/economy/agriculture/fertiliser-subsidy-bill-set-to-exceed-fy27-budget-estimate-as-west-asia-crisis-raises-import-costs/articleshow/136232280.cms",
+          "date": "2026-11-27",
+          "region": "INDIA"
+        },
+        {
+          "headline": "India allocates 8,606 tonnes of raw cane sugar for export to US under Tariff Rate Quota scheme",
+          "url": "https://economictimes.indiatimes.com/news/economy/agriculture/india-allocates-8606-tonnes-of-raw-cane-sugar-for-export-to-us-under-tariff-rate-quota-scheme/articleshow/136152733.cms",
+          "date": "2026-11-25",
+          "region": "INDIA"
+        },
+        {
+          "headline": "India allocates 8,606 tonnes of raw cane sugar for export to US under TRQ scheme",
+          "url": "https://www.thehindubusinessline.com/economy/agri-business/india-allocates-8606-tonnes-of-raw-cane-sugar-for-export-to-us-under-trq-scheme/article71741557.ece",
+          "date": "2026-11-25",
+          "region": "INDIA"
+        }
+      ],
+      "l1_code": 1,
+      "analogs": [
+        {
+          "date": "2026-11-28",
+          "l1_code": 1,
+          "similarity": 1.0,
+          "forward_5d_return": 0.0,
+          "peak_lag_days": 4,
+          "shock_severity": 1.688
+        },
+        {
+          "date": "2026-11-04",
+          "l1_code": 20,
+          "similarity": 0.9999,
+          "forward_5d_return": 0.0477,
+          "peak_lag_days": 5,
+          "shock_severity": 1.257
+        },
+        {
+          "date": "2026-11-05",
+          "l1_code": 204,
+          "similarity": 0.9998,
+          "forward_5d_return": 0.0242,
+          "peak_lag_days": 4,
+          "shock_severity": 1.257
+        },
+        {
+          "date": "2026-11-02",
+          "l1_code": 26,
+          "similarity": 0.9801,
+          "forward_5d_return": 0.03,
+          "peak_lag_days": 7,
+          "shock_severity": 0.0
+        },
+        {
+          "date": "2026-11-03",
+          "l1_code": 26,
+          "similarity": 0.9801,
+          "forward_5d_return": 0.0178,
+          "peak_lag_days": 6,
+          "shock_severity": 1.257
+        }
+      ],
+      "formatter_mode": "ollama:gemma3:4b"
+    },
+    {
+      "signal_id": "68d542e5b71a3f78",
+      "scan_date": "2026-11-29",
+      "ticker": "BALRAMCHIN.NS",
+      "asset_name": "Balrampur Chini Mills (NSE Sugar)",
+      "direction": "LONG",
+      "novelty_score": 85.2,
+      "anomaly_prob": 0.683,
+      "divergence_score": 91.0,
+      "lag_window_min": 4,
+      "lag_window_max": 6,
+      "dossier": {
+        "how": {
+          "summary": "This trade opportunity arises from a supply-shock anomaly impacting Balrampur Chini Mills (NSE Sugar) in India.",
+          "step_1": "The West Asia energy crisis is driving up fertiliser import costs, triggering an ENERGY_INDUSTRIAL shock.",
+          "step_2": "A long position is recommended in BALRAMCHIN.NS capitalizing on the anticipated price increase.",
+          "step_3": "Monitor the 4-6 day lag for confirmation and adjust stop-loss accordingly."
+        },
+        "when": {
+          "lag_window": "Confirmation of the shock will be evident within a 4-6 day lag period.",
+          "min_days": 4,
+          "max_days": 6,
+          "analog_summary": "This trade aligns with five similar historical supply-shock anomalies, bolstering confidence in the strategy."
+        },
+        "how_to_bet": {
+          "ticker": "BALRAMCHIN.NS",
+          "asset_name": "Balrampur Chini Mills (NSE Sugar)",
+          "direction": "LONG",
+          "entry_rule": "Enter a long position at 675.45, establishing a risk-defined entry point.",
+          "invalidation_rule": "Set a stop-loss order at 640.44 to mitigate potential losses.",
+          "liquidity_note": "Target a profit of 750.14, reflecting the expected market reaction and potential spread expansion of 24.7 bps."
+        }
+      },
+      "sources": [
+        {
+          "headline": "Fertiliser subsidy bill set to exceed FY27 Budget estimate as West Asia crisis raises import costs",
+          "url": "https://economictimes.indiatimes.com/news/economy/agriculture/fertiliser-subsidy-bill-set-to-exceed-fy27-budget-estimate-as-west-asia-crisis-raises-import-costs/articleshow/136232280.cms",
+          "date": "2026-11-27",
+          "region": "INDIA"
+        },
+        {
+          "headline": "India allocates 8,606 tonnes of raw cane sugar for export to US under Tariff Rate Quota scheme",
+          "url": "https://economictimes.indiatimes.com/news/economy/agriculture/india-allocates-8606-tonnes-of-raw-cane-sugar-for-export-to-us-under-tariff-rate-quota-scheme/articleshow/136152733.cms",
+          "date": "2026-11-25",
+          "region": "INDIA"
+        },
+        {
+          "headline": "India allocates 8,606 tonnes of raw cane sugar for export to US under TRQ scheme",
+          "url": "https://www.thehindubusinessline.com/economy/agri-business/india-allocates-8606-tonnes-of-raw-cane-sugar-for-export-to-us-under-trq-scheme/article71741557.ece",
+          "date": "2026-11-25",
+          "region": "INDIA"
+        }
+      ],
+      "l1_code": 1,
+      "analogs": [
+        {
+          "date": "2026-11-28",
+          "l1_code": 1,
+          "similarity": 1.0,
+          "forward_5d_return": 0.0,
+          "peak_lag_days": 4,
+          "shock_severity": 1.688
+        },
+        {
+          "date": "2026-11-04",
+          "l1_code": 20,
+          "similarity": 0.9999,
+          "forward_5d_return": 0.0477,
+          "peak_lag_days": 5,
+          "shock_severity": 1.257
+        },
+        {
+          "date": "2026-11-05",
+          "l1_code": 204,
+          "similarity": 0.9998,
+          "forward_5d_return": 0.0242,
+          "peak_lag_days": 4,
+          "shock_severity": 1.257
+        },
+        {
+          "date": "2026-11-02",
+          "l1_code": 26,
+          "similarity": 0.9801,
+          "forward_5d_return": 0.03,
+          "peak_lag_days": 7,
+          "shock_severity": 0.0
+        },
+        {
+          "date": "2026-11-03",
+          "l1_code": 26,
+          "similarity": 0.9801,
+          "forward_5d_return": 0.0178,
+          "peak_lag_days": 6,
+          "shock_severity": 1.257
+        }
+      ],
+      "formatter_mode": "ollama:gemma3:4b"
+    },
+    {
+      "signal_id": "fcae064b18db877b",
+      "scan_date": "2026-11-29",
+      "ticker": "SB=F",
+      "asset_name": "ICE Sugar #11 Futures",
+      "direction": "LONG",
+      "novelty_score": 80.2,
+      "anomaly_prob": 0.627,
+      "divergence_score": 79.8,
+      "lag_window_min": 4,
+      "lag_window_max": 6,
+      "dossier": {
+        "how": {
+          "summary": "This trade dossier targets a long position in ICE Sugar #11 Futures driven by an energy-industrial supply shock originating in India.",
+          "step_1": "The market anomaly, triggered by rising West Asia import costs due to a fertiliser subsidy bill, presents a favorable opportunity for long exposure.",
+          "step_2": "Entry at 18.77 with a stop-loss at 18.16, aiming for a target of 20.07, reflecting a 6.29% return over 48 hours.",
+          "step_3": "The 22.8 bps spread and five analogous events further validate the strength of this supply-shock trade."
+        },
+        "when": {
+          "lag_window": "The trade should be initiated with a lag of 4-6 days to allow for optimal market reaction.",
+          "min_days": 4,
+          "max_days": 6,
+          "analog_summary": "Five similar market anomalies have occurred previously, reinforcing the reliability of this trading strategy."
+        },
+        "how_to_bet": {
+          "ticker": "SB=F",
+          "asset_name": "ICE Sugar #11 Futures",
+          "direction": "LONG",
+          "entry_rule": "Execute a long position in SB=F at the entry price of 18.77.",
+          "invalidation_rule": "Close the position immediately if the price drops to 18.16, activating the stop-loss.",
+          "liquidity_note": "Monitor the spread closely at 22.8 bps for continued market support."
+        }
+      },
+      "sources": [
+        {
+          "headline": "Fertiliser subsidy bill set to exceed FY27 Budget estimate as West Asia crisis raises import costs",
+          "url": "https://economictimes.indiatimes.com/news/economy/agriculture/fertiliser-subsidy-bill-set-to-exceed-fy27-budget-estimate-as-west-asia-crisis-raises-import-costs/articleshow/136232280.cms",
+          "date": "2026-11-27",
+          "region": "INDIA"
+        },
+        {
+          "headline": "India allocates 8,606 tonnes of raw cane sugar for export to US under Tariff Rate Quota scheme",
+          "url": "https://economictimes.indiatimes.com/news/economy/agriculture/india-allocates-8606-tonnes-of-raw-cane-sugar-for-export-to-us-under-tariff-rate-quota-scheme/articleshow/136152733.cms",
+          "date": "2026-11-25",
+          "region": "INDIA"
+        },
+        {
+          "headline": "India allocates 8,606 tonnes of raw cane sugar for export to US under TRQ scheme",
+          "url": "https://www.thehindubusinessline.com/economy/agri-business/india-allocates-8606-tonnes-of-raw-cane-sugar-for-export-to-us-under-trq-scheme/article71741557.ece",
+          "date": "2026-11-25",
+          "region": "INDIA"
+        }
+      ],
+      "l1_code": 1,
+      "analogs": [
+        {
+          "date": "2026-11-28",
+          "l1_code": 1,
+          "similarity": 1.0,
+          "forward_5d_return": 0.0,
+          "peak_lag_days": 4,
+          "shock_severity": 1.688
+        },
+        {
+          "date": "2026-11-04",
+          "l1_code": 20,
+          "similarity": 0.9999,
+          "forward_5d_return": 0.0477,
+          "peak_lag_days": 5,
+          "shock_severity": 1.257
+        },
+        {
+          "date": "2026-11-05",
+          "l1_code": 204,
+          "similarity": 0.9998,
+          "forward_5d_return": 0.0242,
+          "peak_lag_days": 4,
+          "shock_severity": 1.257
+        },
+        {
+          "date": "2026-11-02",
+          "l1_code": 26,
+          "similarity": 0.9801,
+          "forward_5d_return": 0.03,
+          "peak_lag_days": 7,
+          "shock_severity": 0.0
+        },
+        {
+          "date": "2026-11-03",
+          "l1_code": 26,
+          "similarity": 0.9801,
+          "forward_5d_return": 0.0178,
+          "peak_lag_days": 6,
+          "shock_severity": 1.257
+        }
+      ],
+      "formatter_mode": "ollama:gemma3:4b"
+    },
+    {
+      "signal_id": "c7708cb03acc2eeb",
+      "scan_date": "2026-11-29",
+      "ticker": "HINDALCO.NS",
+      "asset_name": "Hindalco Industries (NSE Metals/Aluminum)",
+      "direction": "LONG",
+      "novelty_score": 78.5,
+      "anomaly_prob": 0.608,
+      "divergence_score": 75.9,
+      "lag_window_min": 4,
+      "lag_window_max": 6,
+      "dossier": {
+        "how": {
+          "summary": "This trade capitalizes on a global supply shock driven by logistics labor disruptions.",
+          "step_1": "Enter a long position in HINDALCO.NS at the entry price of 923.00.",
+          "step_2": "Set a stop-loss order at 897.71 to mitigate potential losses.",
+          "step_3": "Target a profit of 976.95 based on the anticipated market recovery."
+        },
+        "when": {
+          "lag_window": "Execute the trade with a 4-6 day lag to align with the shock's impact.",
+          "min_days": 4,
+          "max_days": 6,
+          "analog_summary": "Leverage the confirmed pattern with 5 similar analog events for increased confidence."
+        },
+        "how_to_bet": {
+          "ticker": "HINDALCO.NS",
+          "asset_name": "Hindalco Industries (NSE Metals/Aluminum)",
+          "direction": "LONG",
+          "entry_rule": "Initiate the trade at the current market price of 923.00.",
+          "invalidation_rule": "Exit the position if the price drops below 897.71, triggering the stop-loss.",
+          "liquidity_note": "Monitor the spread of 19.8 bps closely for potential adjustments."
+        }
+      },
+      "sources": [
+        {
+          "headline": "News Iran Points To Europes War Role After Italians Killed In Kuwait Strike",
+          "url": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike",
+          "date": "2026-11-28",
+          "region": "GLOBAL"
+        },
+        {
+          "headline": "Fertiliser subsidy bill set to exceed FY27 Budget estimate as West Asia crisis raises import costs",
+          "url": "https://economictimes.indiatimes.com/news/economy/agriculture/fertiliser-subsidy-bill-set-to-exceed-fy27-budget-estimate-as-west-asia-crisis-raises-import-costs/articleshow/136232280.cms",
+          "date": "2026-11-27",
+          "region": "INDIA"
+        },
+        {
+          "headline": "India allocates 8,606 tonnes of raw cane sugar for export to US under Tariff Rate Quota scheme",
+          "url": "https://economictimes.indiatimes.com/news/economy/agriculture/india-allocates-8606-tonnes-of-raw-cane-sugar-for-export-to-us-under-tariff-rate-quota-scheme/articleshow/136152733.cms",
+          "date": "2026-11-25",
+          "region": "INDIA"
+        }
+      ],
+      "l1_code": 1,
+      "analogs": [
+        {
+          "date": "2026-11-28",
+          "l1_code": 1,
+          "similarity": 1.0,
+          "forward_5d_return": 0.0,
+          "peak_lag_days": 4,
+          "shock_severity": 1.688
+        },
+        {
+          "date": "2026-11-04",
+          "l1_code": 20,
+          "similarity": 0.9999,
+          "forward_5d_return": 0.0477,
+          "peak_lag_days": 5,
+          "shock_severity": 1.257
+        },
+        {
+          "date": "2026-11-05",
+          "l1_code": 204,
+          "similarity": 0.9998,
+          "forward_5d_return": 0.0242,
+          "peak_lag_days": 4,
+          "shock_severity": 1.257
+        },
+        {
+          "date": "2026-11-02",
+          "l1_code": 26,
+          "similarity": 0.9801,
+          "forward_5d_return": 0.03,
+          "peak_lag_days": 7,
+          "shock_severity": 0.0
+        },
+        {
+          "date": "2026-11-03",
+          "l1_code": 26,
+          "similarity": 0.9801,
+          "forward_5d_return": 0.0178,
+          "peak_lag_days": 6,
+          "shock_severity": 1.257
+        }
+      ],
+      "formatter_mode": "ollama:gemma3:4b"
+    },
+    {
+      "signal_id": "23c6f787637bc889",
+      "scan_date": "2026-11-28",
+      "ticker": "COROMANDEL.NS",
+      "asset_name": "Coromandel International (NSE Fertilizers)",
+      "direction": "LONG",
+      "novelty_score": 88.8,
+      "anomaly_prob": 0.723,
+      "divergence_score": 99.0,
+      "lag_window_min": 4,
+      "lag_window_max": 6,
+      "dossier": {
+        "how": {
+          "summary": "This trade opportunity arises from a supply-shock anomaly impacting Coromandel International (NSE Fertilizers) in India.",
+          "step_1": "The rising import costs due to the West Asia crisis are driving a significant increase in fertiliser subsidy expenses.",
+          "step_2": "Long exposure to COROMANDEL.NS is recommended capitalizing on the anticipated market reaction.",
+          "step_3": "Monitor the 4-6 day lag for confirmation and adjust stop-loss accordingly."
+        },
+        "when": {
+          "lag_window": "4-6",
+          "min_days": 4,
+          "max_days": 6,
+          "analog_summary": "Five similar anomalies have been identified, reinforcing the strength of this trade signal."
+        },
+        "how_to_bet": {
+          "ticker": "COROMANDEL.NS",
+          "asset_name": "Coromandel International (NSE Fertilizers)",
+          "direction": "LONG",
+          "entry_rule": "Enter a long position at 1959.80, utilizing a stop-loss order at 1891.81.",
+          "invalidation_rule": "The trade is invalidated if the price moves beyond 1891.81, triggering the stop-loss.",
+          "liquidity_note": "Spread is 16.6 bps, reflecting the increased risk associated with this supply-shock trade."
+        }
+      },
+      "sources": [
+        {
+          "headline": "Fertiliser subsidy bill set to exceed FY27 Budget estimate as West Asia crisis raises import costs",
+          "url": "https://economictimes.indiatimes.com/news/economy/agriculture/fertiliser-subsidy-bill-set-to-exceed-fy27-budget-estimate-as-west-asia-crisis-raises-import-costs/articleshow/136232280.cms",
+          "date": "2026-11-27",
+          "region": "INDIA"
+        },
+        {
+          "headline": "India allocates 8,606 tonnes of raw cane sugar for export to US under Tariff Rate Quota scheme",
+          "url": "https://economictimes.indiatimes.com/news/economy/agriculture/india-allocates-8606-tonnes-of-raw-cane-sugar-for-export-to-us-under-tariff-rate-quota-scheme/articleshow/136152733.cms",
+          "date": "2026-11-25",
+          "region": "INDIA"
+        },
+        {
+          "headline": "India allocates 8,606 tonnes of raw cane sugar for export to US under TRQ scheme",
+          "url": "https://www.thehindubusinessline.com/economy/agri-business/india-allocates-8606-tonnes-of-raw-cane-sugar-for-export-to-us-under-trq-scheme/article71741557.ece",
+          "date": "2026-11-25",
+          "region": "INDIA"
+        }
+      ],
+      "l1_code": 1,
+      "analogs": [
+        {
+          "date": "2026-11-28",
+          "l1_code": 1,
+          "similarity": 1.0,
+          "forward_5d_return": 0.0,
+          "peak_lag_days": 4,
+          "shock_severity": 1.688
+        },
+        {
+          "date": "2026-11-04",
+          "l1_code": 20,
+          "similarity": 0.9999,
+          "forward_5d_return": 0.0477,
+          "peak_lag_days": 5,
+          "shock_severity": 1.257
+        },
+        {
+          "date": "2026-11-05",
+          "l1_code": 204,
+          "similarity": 0.9998,
+          "forward_5d_return": 0.0242,
+          "peak_lag_days": 4,
+          "shock_severity": 1.257
+        },
+        {
+          "date": "2026-11-02",
+          "l1_code": 26,
+          "similarity": 0.9801,
+          "forward_5d_return": 0.03,
+          "peak_lag_days": 7,
+          "shock_severity": 0.0
+        },
+        {
+          "date": "2026-11-03",
+          "l1_code": 26,
+          "similarity": 0.9801,
+          "forward_5d_return": 0.0178,
+          "peak_lag_days": 6,
+          "shock_severity": 1.257
+        }
+      ],
+      "formatter_mode": "ollama:gemma3:4b"
+    },
+    {
+      "signal_id": "2ea8424c2ed8c062",
+      "scan_date": "2026-11-28",
+      "ticker": "CHAMBLFERT.NS",
+      "asset_name": "Chambal Fertilisers (NSE Fertilizers)",
+      "direction": "LONG",
+      "novelty_score": 88.8,
+      "anomaly_prob": 0.723,
+      "divergence_score": 99.0,
+      "lag_window_min": 4,
+      "lag_window_max": 6,
+      "dossier": {
+        "how": {
+          "summary": "This trade opportunity arises from a long position in CHAMBLFERT.NS, driven by an energy-industrial supply shock in India.",
+          "step_1": "Entry was established at 374.25 with a stop-loss set at 363.03.",
+          "step_2": "The target price for this trade is 398.18, representing a potential upside of 8.93%.",
+          "step_3": "The spread is 14.2 bps and the trade is based on 5 analogous events."
+        },
+        "when": {
+          "lag_window": "The trade is triggered by a 4-6 day lag following the announcement.",
+          "min_days": 4,
+          "max_days": 6,
+          "analog_summary": "Five similar supply-shock events have historically preceded this trade's movement."
+        },
+        "how_to_bet": {
+          "ticker": "CHAMBLFERT.NS",
+          "asset_name": "Chambal Fertilisers (NSE Fertilizers)",
+          "direction": "LONG",
+          "entry_rule": "Enter a long position in CHAMBLFERT.NS at 374.25.",
+          "invalidation_rule": "Exit the position if the price drops to 363.03.",
+          "liquidity_note": "Monitor the spread closely and adjust stop-loss as needed."
+        }
+      },
+      "sources": [
+        {
+          "headline": "Fertiliser subsidy bill set to exceed FY27 Budget estimate as West Asia crisis raises import costs",
+          "url": "https://economictimes.indiatimes.com/news/economy/agriculture/fertiliser-subsidy-bill-set-to-exceed-fy27-budget-estimate-as-west-asia-crisis-raises-import-costs/articleshow/136232280.cms",
+          "date": "2026-11-27",
+          "region": "INDIA"
+        },
+        {
+          "headline": "India allocates 8,606 tonnes of raw cane sugar for export to US under Tariff Rate Quota scheme",
+          "url": "https://economictimes.indiatimes.com/news/economy/agriculture/india-allocates-8606-tonnes-of-raw-cane-sugar-for-export-to-us-under-tariff-rate-quota-scheme/articleshow/136152733.cms",
+          "date": "2026-11-25",
+          "region": "INDIA"
+        },
+        {
+          "headline": "India allocates 8,606 tonnes of raw cane sugar for export to US under TRQ scheme",
+          "url": "https://www.thehindubusinessline.com/economy/agri-business/india-allocates-8606-tonnes-of-raw-cane-sugar-for-export-to-us-under-trq-scheme/article71741557.ece",
+          "date": "2026-11-25",
+          "region": "INDIA"
+        }
+      ],
+      "l1_code": 1,
+      "analogs": [
+        {
+          "date": "2026-11-28",
+          "l1_code": 1,
+          "similarity": 1.0,
+          "forward_5d_return": 0.0,
+          "peak_lag_days": 4,
+          "shock_severity": 1.688
+        },
+        {
+          "date": "2026-11-04",
+          "l1_code": 20,
+          "similarity": 0.9999,
+          "forward_5d_return": 0.0477,
+          "peak_lag_days": 5,
+          "shock_severity": 1.257
+        },
+        {
+          "date": "2026-11-05",
+          "l1_code": 204,
+          "similarity": 0.9998,
+          "forward_5d_return": 0.0242,
+          "peak_lag_days": 4,
+          "shock_severity": 1.257
+        },
+        {
+          "date": "2026-11-02",
+          "l1_code": 26,
+          "similarity": 0.9801,
+          "forward_5d_return": 0.03,
+          "peak_lag_days": 7,
+          "shock_severity": 0.0
+        },
+        {
+          "date": "2026-11-03",
+          "l1_code": 26,
+          "similarity": 0.9801,
+          "forward_5d_return": 0.0178,
+          "peak_lag_days": 6,
+          "shock_severity": 1.257
+        }
+      ],
+      "formatter_mode": "ollama:gemma3:4b"
+    },
+    {
+      "signal_id": "207998fed0e4a248",
+      "scan_date": "2026-11-28",
+      "ticker": "EIDPARRY.NS",
+      "asset_name": "E.I.D. Parry (NSE Sugar & Agri)",
+      "direction": "LONG",
+      "novelty_score": 88.8,
+      "anomaly_prob": 0.723,
+      "divergence_score": 99.0,
+      "lag_window_min": 4,
+      "lag_window_max": 6,
+      "dossier": {
+        "how": {
+          "summary": "Establish a long position in EIDPARRY.NS capitalizing on an energy-industrial supply shock.",
+          "step_1": "Enter the trade at 666.90 with a 4-6 day lag.",
+          "step_2": "Set a stop-loss order at 648.54 and a target price of 706.06.",
+          "step_3": "Monitor the spread at 15.9 bps and consider the 5 analog matches."
+        },
+        "when": {
+          "lag_window": "Execute the trade with a lag of 4-6 days to capture the full impact of the anomaly.",
+          "min_days": 4,
+          "max_days": 6,
+          "analog_summary": "Utilize the 5 analog matches as confirmation for this supply-shock trade opportunity."
+        },
+        "how_to_bet": {
+          "ticker": "EIDPARRY.NS",
+          "asset_name": "E.I.D. Parry (NSE Sugar & Agri)",
+          "direction": "LONG",
+          "entry_rule": "Initiate the long trade at the entry price of 666.90.",
+          "invalidation_rule": "Exit the trade if the price drops to 648.54.",
+          "liquidity_note": "Aim to achieve a profit target of 706.06 based on the current market conditions."
+        }
+      },
+      "sources": [
+        {
+          "headline": "Fertiliser subsidy bill set to exceed FY27 Budget estimate as West Asia crisis raises import costs",
+          "url": "https://economictimes.indiatimes.com/news/economy/agriculture/fertiliser-subsidy-bill-set-to-exceed-fy27-budget-estimate-as-west-asia-crisis-raises-import-costs/articleshow/136232280.cms",
+          "date": "2026-11-27",
+          "region": "INDIA"
+        },
+        {
+          "headline": "India allocates 8,606 tonnes of raw cane sugar for export to US under Tariff Rate Quota scheme",
+          "url": "https://economictimes.indiatimes.com/news/economy/agriculture/india-allocates-8606-tonnes-of-raw-cane-sugar-for-export-to-us-under-tariff-rate-quota-scheme/articleshow/136152733.cms",
+          "date": "2026-11-25",
+          "region": "INDIA"
+        },
+        {
+          "headline": "India allocates 8,606 tonnes of raw cane sugar for export to US under TRQ scheme",
+          "url": "https://www.thehindubusinessline.com/economy/agri-business/india-allocates-8606-tonnes-of-raw-cane-sugar-for-export-to-us-under-trq-scheme/article71741557.ece",
+          "date": "2026-11-25",
+          "region": "INDIA"
+        }
+      ],
+      "l1_code": 1,
+      "analogs": [
+        {
+          "date": "2026-11-28",
+          "l1_code": 1,
+          "similarity": 1.0,
+          "forward_5d_return": 0.0,
+          "peak_lag_days": 4,
+          "shock_severity": 1.688
+        },
+        {
+          "date": "2026-11-04",
+          "l1_code": 20,
+          "similarity": 0.9999,
+          "forward_5d_return": 0.0477,
+          "peak_lag_days": 5,
+          "shock_severity": 1.257
+        },
+        {
+          "date": "2026-11-05",
+          "l1_code": 204,
+          "similarity": 0.9998,
+          "forward_5d_return": 0.0242,
+          "peak_lag_days": 4,
+          "shock_severity": 1.257
+        },
+        {
+          "date": "2026-11-02",
+          "l1_code": 26,
+          "similarity": 0.9801,
+          "forward_5d_return": 0.03,
+          "peak_lag_days": 7,
+          "shock_severity": 0.0
+        },
+        {
+          "date": "2026-11-03",
+          "l1_code": 26,
+          "similarity": 0.9801,
+          "forward_5d_return": 0.0178,
+          "peak_lag_days": 6,
+          "shock_severity": 1.257
+        }
+      ],
+      "formatter_mode": "ollama:gemma3:4b"
+    },
+    {
+      "signal_id": "541d6a5b139fb33d",
+      "scan_date": "2026-11-28",
+      "ticker": "BALRAMCHIN.NS",
+      "asset_name": "Balrampur Chini Mills (NSE Sugar)",
+      "direction": "LONG",
+      "novelty_score": 85.2,
+      "anomaly_prob": 0.683,
+      "divergence_score": 91.0,
+      "lag_window_min": 4,
+      "lag_window_max": 6,
+      "dossier": {
+        "how": {
+          "summary": "This trade opportunity arises from a supply-shock anomaly impacting Balrampur Chini Mills (NSE Sugar) in India.",
+          "step_1": "The West Asia energy crisis is driving up fertiliser import costs, triggering an ENERGY_INDUSTRIAL shock.",
+          "step_2": "A long position is recommended in BALRAMCHIN.NS capitalizing on the anticipated price increase.",
+          "step_3": "Monitor the 4-6 day lag for confirmation and adjust stop-loss accordingly."
+        },
+        "when": {
+          "lag_window": "Confirmation of the shock will be evident within a 4-6 day lag period.",
+          "min_days": 4,
+          "max_days": 6,
+          "analog_summary": "This trade aligns with five similar historical supply-shock anomalies, bolstering confidence in the strategy."
+        },
+        "how_to_bet": {
+          "ticker": "BALRAMCHIN.NS",
+          "asset_name": "Balrampur Chini Mills (NSE Sugar)",
+          "direction": "LONG",
+          "entry_rule": "Enter a long position at 675.45, establishing a risk-defined entry point.",
+          "invalidation_rule": "Set a stop-loss order at 640.44 to mitigate potential losses.",
+          "liquidity_note": "Target a profit of 750.14, reflecting the expected market reaction and spread of 24.7 bps."
+        }
+      },
+      "sources": [
+        {
+          "headline": "Fertiliser subsidy bill set to exceed FY27 Budget estimate as West Asia crisis raises import costs",
+          "url": "https://economictimes.indiatimes.com/news/economy/agriculture/fertiliser-subsidy-bill-set-to-exceed-fy27-budget-estimate-as-west-asia-crisis-raises-import-costs/articleshow/136232280.cms",
+          "date": "2026-11-27",
+          "region": "INDIA"
+        },
+        {
+          "headline": "India allocates 8,606 tonnes of raw cane sugar for export to US under Tariff Rate Quota scheme",
+          "url": "https://economictimes.indiatimes.com/news/economy/agriculture/india-allocates-8606-tonnes-of-raw-cane-sugar-for-export-to-us-under-tariff-rate-quota-scheme/articleshow/136152733.cms",
+          "date": "2026-11-25",
+          "region": "INDIA"
+        },
+        {
+          "headline": "India allocates 8,606 tonnes of raw cane sugar for export to US under TRQ scheme",
+          "url": "https://www.thehindubusinessline.com/economy/agri-business/india-allocates-8606-tonnes-of-raw-cane-sugar-for-export-to-us-under-trq-scheme/article71741557.ece",
+          "date": "2026-11-25",
+          "region": "INDIA"
+        }
+      ],
+      "l1_code": 1,
+      "analogs": [
+        {
+          "date": "2026-11-28",
+          "l1_code": 1,
+          "similarity": 1.0,
+          "forward_5d_return": 0.0,
+          "peak_lag_days": 4,
+          "shock_severity": 1.688
+        },
+        {
+          "date": "2026-11-04",
+          "l1_code": 20,
+          "similarity": 0.9999,
+          "forward_5d_return": 0.0477,
+          "peak_lag_days": 5,
+          "shock_severity": 1.257
+        },
+        {
+          "date": "2026-11-05",
+          "l1_code": 204,
+          "similarity": 0.9998,
+          "forward_5d_return": 0.0242,
+          "peak_lag_days": 4,
+          "shock_severity": 1.257
+        },
+        {
+          "date": "2026-11-02",
+          "l1_code": 26,
+          "similarity": 0.9801,
+          "forward_5d_return": 0.03,
+          "peak_lag_days": 7,
+          "shock_severity": 0.0
+        },
+        {
+          "date": "2026-11-03",
+          "l1_code": 26,
+          "similarity": 0.9801,
+          "forward_5d_return": 0.0178,
+          "peak_lag_days": 6,
+          "shock_severity": 1.257
+        }
+      ],
+      "formatter_mode": "ollama:gemma3:4b"
+    },
+    {
+      "signal_id": "8b6029f614fc3090",
+      "scan_date": "2026-11-28",
+      "ticker": "SB=F",
+      "asset_name": "ICE Sugar #11 Futures",
+      "direction": "LONG",
+      "novelty_score": 80.2,
+      "anomaly_prob": 0.627,
+      "divergence_score": 79.8,
+      "lag_window_min": 4,
+      "lag_window_max": 6,
+      "dossier": {
+        "how": {
+          "summary": "INDIA Energy Industrial shock creates a lagged repricing channel into ICE Sugar #11 Futures (SB=F).",
+          "step_1": "Primary Trigger: Fertiliser subsidy bill set to exceed FY27 Budget estimate as West Asia crisis raises import costs",
+          "step_2": "Transmission Lag: Initial 48h price reaction in SB=F is muted (+6.29%), indicating physical supply/inventory repricing has not yet cleared through spot markets.",
+          "step_3": "Repricing Catalyst: As physical buyers hedge replacement costs over days 4-6, SB=F tends to reprice long toward 20.07."
+        },
+        "when": {
+          "lag_window": "4 to 6 trading days until peak repricing",
+          "min_days": 4,
+          "max_days": 6,
+          "analog_summary": "Matched 5 nearest Level-1 historical concept vectors in DuckDB (empirical 5d avg move: +2.39%)."
+        },
+        "how_to_bet": {
+          "ticker": "SB=F",
+          "asset_name": "ICE Sugar #11 Futures",
+          "direction": "LONG",
+          "entry_rule": "Enter LONG near 18.77 while 48h divergence remains intact.",
+          "invalidation_rule": "Hard invalidation / stop-loss at 18.16; target zone 20.07.",
+          "liquidity_note": "Passed Liquidity Filter (est. spread 22.8 bps). Size <= 20% of virtual capital."
+        }
+      },
+      "sources": [
+        {
+          "headline": "Fertiliser subsidy bill set to exceed FY27 Budget estimate as West Asia crisis raises import costs",
+          "url": "https://economictimes.indiatimes.com/news/economy/agriculture/fertiliser-subsidy-bill-set-to-exceed-fy27-budget-estimate-as-west-asia-crisis-raises-import-costs/articleshow/136232280.cms",
+          "date": "2026-11-27",
+          "region": "INDIA"
+        },
+        {
+          "headline": "India allocates 8,606 tonnes of raw cane sugar for export to US under Tariff Rate Quota scheme",
+          "url": "https://economictimes.indiatimes.com/news/economy/agriculture/india-allocates-8606-tonnes-of-raw-cane-sugar-for-export-to-us-under-tariff-rate-quota-scheme/articleshow/136152733.cms",
+          "date": "2026-11-25",
+          "region": "INDIA"
+        },
+        {
+          "headline": "India allocates 8,606 tonnes of raw cane sugar for export to US under TRQ scheme",
+          "url": "https://www.thehindubusinessline.com/economy/agri-business/india-allocates-8606-tonnes-of-raw-cane-sugar-for-export-to-us-under-trq-scheme/article71741557.ece",
+          "date": "2026-11-25",
+          "region": "INDIA"
+        }
+      ],
+      "l1_code": 1,
+      "analogs": [
+        {
+          "date": "2026-11-28",
+          "l1_code": 1,
+          "similarity": 1.0,
+          "forward_5d_return": 0.0,
+          "peak_lag_days": 4,
+          "shock_severity": 1.688
+        },
+        {
+          "date": "2026-11-04",
+          "l1_code": 20,
+          "similarity": 0.9999,
+          "forward_5d_return": 0.0477,
+          "peak_lag_days": 5,
+          "shock_severity": 1.257
+        },
+        {
+          "date": "2026-11-05",
+          "l1_code": 204,
+          "similarity": 0.9998,
+          "forward_5d_return": 0.0242,
+          "peak_lag_days": 4,
+          "shock_severity": 1.257
+        },
+        {
+          "date": "2026-11-02",
+          "l1_code": 26,
+          "similarity": 0.9801,
+          "forward_5d_return": 0.03,
+          "peak_lag_days": 7,
+          "shock_severity": 0.0
+        },
+        {
+          "date": "2026-11-03",
+          "l1_code": 26,
+          "similarity": 0.9801,
+          "forward_5d_return": 0.0178,
+          "peak_lag_days": 6,
+          "shock_severity": 1.257
+        }
+      ],
+      "formatter_mode": "fallback"
+    },
+    {
+      "signal_id": "f2e426c78b410ef2",
+      "scan_date": "2026-11-28",
+      "ticker": "HINDALCO.NS",
+      "asset_name": "Hindalco Industries (NSE Metals/Aluminum)",
+      "direction": "LONG",
+      "novelty_score": 78.5,
+      "anomaly_prob": 0.608,
+      "divergence_score": 75.9,
+      "lag_window_min": 4,
+      "lag_window_max": 6,
+      "dossier": {
+        "how": {
+          "summary": "This trade capitalizes on a global supply shock driven by logistics labor disruptions.",
+          "step_1": "Enter a long position in HINDALCO.NS at the entry price of 923.00.",
+          "step_2": "Set a stop-loss order at 897.71 to mitigate potential losses.",
+          "step_3": "Target a profit of 976.95 based on the observed 4-6 day lag."
+        },
+        "when": {
+          "lag_window": "Monitor the market for a 4-6 day lag following the initial shock.",
+          "min_days": 4,
+          "max_days": 6,
+          "analog_summary": "Utilize the 5 analogous events to confirm the market's reaction to similar supply shocks."
+        },
+        "how_to_bet": {
+          "ticker": "HINDALCO.NS",
+          "asset_name": "Hindalco Industries (NSE Metals/Aluminum)",
+          "direction": "LONG",
+          "entry_rule": "Execute the trade at the current market price of 923.00.",
+          "invalidation_rule": "Close the position if the price drops below 897.71.",
+          "liquidity_note": "Maintain a spread of 19.8 bps to manage risk effectively."
+        }
+      },
+      "sources": [
+        {
+          "headline": "News Iran Points To Europes War Role After Italians Killed In Kuwait Strike",
+          "url": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike",
+          "date": "2026-11-28",
+          "region": "GLOBAL"
+        },
+        {
+          "headline": "Fertiliser subsidy bill set to exceed FY27 Budget estimate as West Asia crisis raises import costs",
+          "url": "https://economictimes.indiatimes.com/news/economy/agriculture/fertiliser-subsidy-bill-set-to-exceed-fy27-budget-estimate-as-west-asia-crisis-raises-import-costs/articleshow/136232280.cms",
+          "date": "2026-11-27",
+          "region": "INDIA"
+        },
+        {
+          "headline": "India allocates 8,606 tonnes of raw cane sugar for export to US under Tariff Rate Quota scheme",
+          "url": "https://economictimes.indiatimes.com/news/economy/agriculture/india-allocates-8606-tonnes-of-raw-cane-sugar-for-export-to-us-under-tariff-rate-quota-scheme/articleshow/136152733.cms",
+          "date": "2026-11-25",
+          "region": "INDIA"
+        }
+      ],
+      "l1_code": 1,
+      "analogs": [
+        {
+          "date": "2026-11-28",
+          "l1_code": 1,
+          "similarity": 1.0,
+          "forward_5d_return": 0.0,
+          "peak_lag_days": 4,
+          "shock_severity": 1.688
+        },
+        {
+          "date": "2026-11-04",
+          "l1_code": 20,
+          "similarity": 0.9999,
+          "forward_5d_return": 0.0477,
+          "peak_lag_days": 5,
+          "shock_severity": 1.257
+        },
+        {
+          "date": "2026-11-05",
+          "l1_code": 204,
+          "similarity": 0.9998,
+          "forward_5d_return": 0.0242,
+          "peak_lag_days": 4,
+          "shock_severity": 1.257
+        },
+        {
+          "date": "2026-11-02",
+          "l1_code": 26,
+          "similarity": 0.9801,
+          "forward_5d_return": 0.03,
+          "peak_lag_days": 7,
+          "shock_severity": 0.0
+        },
+        {
+          "date": "2026-11-03",
+          "l1_code": 26,
+          "similarity": 0.9801,
+          "forward_5d_return": 0.0178,
+          "peak_lag_days": 6,
+          "shock_severity": 1.257
+        }
+      ],
+      "formatter_mode": "ollama:gemma3:4b"
+    }
+  ]
+}

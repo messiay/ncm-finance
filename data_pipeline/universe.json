@@ -1,0 +1,230 @@
+{
+  "assets": [
+    {
+      "ticker": "ZW=F",
+      "name": "CBOT Wheat Futures",
+      "asset_class": "agri_commodity",
+      "region": "GLOBAL",
+      "currency": "USD",
+      "themes": ["wheat", "grain", "drought", "black sea", "export ban", "fertilizer"],
+      "min_avg_daily_volume": 10000,
+      "max_estimated_spread_bps": 25.0,
+      "stooq_symbol": "zw.f"
+    },
+    {
+      "ticker": "ZC=F",
+      "name": "CBOT Corn Futures",
+      "asset_class": "agri_commodity",
+      "region": "GLOBAL",
+      "currency": "USD",
+      "themes": ["corn", "maize", "ethanol", "drought", "brazil", "grain"],
+      "min_avg_daily_volume": 20000,
+      "max_estimated_spread_bps": 25.0,
+      "stooq_symbol": "zc.f"
+    },
+    {
+      "ticker": "SB=F",
+      "name": "ICE Sugar #11 Futures",
+      "asset_class": "agri_commodity",
+      "region": "GLOBAL",
+      "currency": "USD",
+      "themes": ["sugar", "cane", "monsoon", "india", "brazil", "export ban", "ethanol"],
+      "min_avg_daily_volume": 10000,
+      "max_estimated_spread_bps": 30.0,
+      "stooq_symbol": "sb.f"
+    },
+    {
+      "ticker": "CT=F",
+      "name": "ICE Cotton #2 Futures",
+      "asset_class": "agri_commodity",
+      "region": "GLOBAL",
+      "currency": "USD",
+      "themes": ["cotton", "textile", "drought", "pest", "india", "tariff"],
+      "min_avg_daily_volume": 5000,
+      "max_estimated_spread_bps": 35.0,
+      "stooq_symbol": "ct.f"
+    },
+    {
+      "ticker": "LE=F",
+      "name": "CME Live Cattle Futures",
+      "asset_class": "agri_commodity",
+      "region": "GLOBAL",
+      "currency": "USD",
+      "themes": ["cattle", "beef", "livestock", "feed", "drought", "disease"],
+      "min_avg_daily_volume": 5000,
+      "max_estimated_spread_bps": 35.0,
+      "stooq_symbol": "le.f"
+    },
+    {
+      "ticker": "WEAT",
+      "name": "Teucrium Wheat ETF",
+      "asset_class": "etf_proxy",
+      "region": "GLOBAL",
+      "currency": "USD",
+      "themes": ["wheat", "grain", "drought", "export ban"],
+      "min_avg_daily_volume": 200000,
+      "max_estimated_spread_bps": 30.0,
+      "stooq_symbol": "weat.us"
+    },
+    {
+      "ticker": "DBA",
+      "name": "Invesco DB Agriculture Fund",
+      "asset_class": "etf_proxy",
+      "region": "GLOBAL",
+      "currency": "USD",
+      "themes": ["agriculture", "food", "drought", "monsoon", "shortage", "fertilizer"],
+      "min_avg_daily_volume": 200000,
+      "max_estimated_spread_bps": 20.0,
+      "stooq_symbol": "dba.us"
+    },
+    {
+      "ticker": "CL=F",
+      "name": "WTI Crude Oil Futures",
+      "asset_class": "energy",
+      "region": "GLOBAL",
+      "currency": "USD",
+      "themes": ["oil", "crude", "opec", "refinery", "blockade", "shipping", "strike"],
+      "min_avg_daily_volume": 50000,
+      "max_estimated_spread_bps": 20.0,
+      "stooq_symbol": "cl.f"
+    },
+    {
+      "ticker": "NG=F",
+      "name": "Henry Hub Natural Gas Futures",
+      "asset_class": "energy",
+      "region": "GLOBAL",
+      "currency": "USD",
+      "themes": ["gas", "lng", "pipeline", "fertilizer", "europe", "plant closure"],
+      "min_avg_daily_volume": 30000,
+      "max_estimated_spread_bps": 35.0,
+      "stooq_symbol": "ng.f"
+    },
+    {
+      "ticker": "COROMANDEL.NS",
+      "name": "Coromandel International (NSE Fertilizers)",
+      "asset_class": "india_nse",
+      "region": "INDIA",
+      "currency": "INR",
+      "themes": ["fertilizer", "urea", "dap", "subsidy", "monsoon", "india", "phosphate"],
+      "min_avg_daily_volume": 100000,
+      "max_estimated_spread_bps": 30.0,
+      "stooq_symbol": null
+    },
+    {
+      "ticker": "CHAMBLFERT.NS",
+      "name": "Chambal Fertilisers (NSE Fertilizers)",
+      "asset_class": "india_nse",
+      "region": "INDIA",
+      "currency": "INR",
+      "themes": ["fertilizer", "urea", "gas", "subsidy", "india", "monsoon"],
+      "min_avg_daily_volume": 300000,
+      "max_estimated_spread_bps": 30.0,
+      "stooq_symbol": null
+    },
+    {
+      "ticker": "BALRAMCHIN.NS",
+      "name": "Balrampur Chini Mills (NSE Sugar)",
+      "asset_class": "india_nse",
+      "region": "INDIA",
+      "currency": "INR",
+      "themes": ["sugar", "ethanol", "cane", "export ban", "quota", "india", "monsoon"],
+      "min_avg_daily_volume": 300000,
+      "max_estimated_spread_bps": 30.0,
+      "stooq_symbol": null
+    },
+    {
+      "ticker": "EIDPARRY.NS",
+      "name": "E.I.D. Parry (NSE Sugar & Agri)",
+      "asset_class": "india_nse",
+      "region": "INDIA",
+      "currency": "INR",
+      "themes": ["sugar", "cane", "ethanol", "india", "export ban"],
+      "min_avg_daily_volume": 100000,
+      "max_estimated_spread_bps": 35.0,
+      "stooq_symbol": null
+    },
+    {
+      "ticker": "DEEPAKNTR.NS",
+      "name": "Deepak Nitrite (NSE Specialty Chemicals)",
+      "asset_class": "india_nse",
+      "region": "INDIA",
+      "currency": "INR",
+      "themes": ["chemical", "plant closure", "china", "tariff", "phenol", "india", "shortage"],
+      "min_avg_daily_volume": 100000,
+      "max_estimated_spread_bps": 30.0,
+      "stooq_symbol": null
+    },
+    {
+      "ticker": "SRF.NS",
+      "name": "SRF Limited (NSE Fluorochemicals)",
+      "asset_class": "india_nse",
+      "region": "INDIA",
+      "currency": "INR",
+      "themes": ["chemical", "refrigerant", "tariff", "china", "export", "india"],
+      "min_avg_daily_volume": 150000,
+      "max_estimated_spread_bps": 25.0,
+      "stooq_symbol": null
+    },
+    {
+      "ticker": "HINDALCO.NS",
+      "name": "Hindalco Industries (NSE Metals/Aluminum)",
+      "asset_class": "india_nse",
+      "region": "INDIA",
+      "currency": "INR",
+      "themes": ["aluminum", "alumina", "copper", "smelter", "tariff", "strike", "metals", "india"],
+      "min_avg_daily_volume": 1000000,
+      "max_estimated_spread_bps": 20.0,
+      "stooq_symbol": null
+    },
+    {
+      "ticker": "TATASTEEL.NS",
+      "name": "Tata Steel (NSE Metals/Steel)",
+      "asset_class": "india_nse",
+      "region": "INDIA",
+      "currency": "INR",
+      "themes": ["steel", "iron ore", "coking coal", "tariff", "strike", "europe", "india"],
+      "min_avg_daily_volume": 5000000,
+      "max_estimated_spread_bps": 15.0,
+      "stooq_symbol": null
+    },
+    {
+      "ticker": "EURHUF=X",
+      "name": "EUR/HUF FX",
+      "asset_class": "fx",
+      "region": "EUROPE",
+      "currency": "HUF",
+      "themes": ["hungary", "europe", "gas", "pipeline", "tariff", "subsidy", "sanction"],
+      "min_avg_daily_volume": 0,
+      "max_estimated_spread_bps": 40.0,
+      "stooq_symbol": "eurhuf"
+    },
+    {
+      "ticker": "USDINR=X",
+      "name": "USD/INR FX",
+      "asset_class": "fx",
+      "region": "INDIA",
+      "currency": "INR",
+      "themes": ["india", "rbi", "oil", "tariff", "trade deficit", "export ban"],
+      "min_avg_daily_volume": 0,
+      "max_estimated_spread_bps": 20.0,
+      "stooq_symbol": "usdinr"
+    },
+    {
+      "ticker": "USDBRL=X",
+      "name": "USD/BRL FX",
+      "asset_class": "fx",
+      "region": "LATAM",
+      "currency": "BRL",
+      "themes": ["brazil", "soy", "sugar", "corn", "drought", "coffee", "tariff"],
+      "min_avg_daily_volume": 0,
+      "max_estimated_spread_bps": 30.0,
+      "stooq_symbol": "usdbrl"
+    }
+  ],
+  "macro_series": [
+    {"id": "DGS10", "name": "US 10Y Treasury Yield"},
+    {"id": "DGS2", "name": "US 2Y Treasury Yield"},
+    {"id": "T10Y2Y", "name": "US 10Y-2Y Yield Spread"},
+    {"id": "BAMLH0A0HYM2", "name": "US High Yield OAS Spread"}
+  ]
+}

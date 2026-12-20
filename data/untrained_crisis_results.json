@@ -1,0 +1,291 @@
+{
+  "train_period": "2013-01-01 to 2019-12-31",
+  "results": [
+    {
+      "regime": "2008-2009 Global Financial & Food Crisis (UNTRAINED)",
+      "period": "2008-01-01 to 2009-06-30",
+      "initial_capital_inr": 100000.0,
+      "final_equity_inr": 94948.46,
+      "net_profit_inr": -5051.54,
+      "total_return_pct": -5.05,
+      "buy_and_hold_benchmark_pct": -7.0,
+      "num_trades": 54,
+      "win_rate_pct": 44.4,
+      "sharpe_ratio": -0.49,
+      "max_drawdown_pct": 9.2,
+      "bonds_breakdown": {
+        "trades": 16,
+        "pnl_inr": -7218.1
+      },
+      "agri_breakdown": {
+        "trades": 38,
+        "pnl_inr": 2166.55
+      },
+      "sample_trades": [
+        {
+          "entry_date": "2008-02-13",
+          "exit_date": "2008-02-22",
+          "ticker": "LE=F",
+          "asset_group": "AGRI",
+          "direction": "LONG",
+          "hold_days": 6,
+          "anom_prob": 0.317,
+          "novelty": 31.7,
+          "net_ret_pct": 0.05,
+          "pnl_inr": 11.61
+        },
+        {
+          "entry_date": "2008-03-10",
+          "exit_date": "2008-03-18",
+          "ticker": "EMB",
+          "asset_group": "BOND",
+          "direction": "SHORT",
+          "hold_days": 6,
+          "anom_prob": 0.542,
+          "novelty": 29.0,
+          "net_ret_pct": -0.95,
+          "pnl_inr": -236.65
+        },
+        {
+          "entry_date": "2008-03-10",
+          "exit_date": "2008-03-18",
+          "ticker": "TLT",
+          "asset_group": "BOND",
+          "direction": "LONG",
+          "hold_days": 6,
+          "anom_prob": 0.542,
+          "novelty": 29.0,
+          "net_ret_pct": 1.39,
+          "pnl_inr": 347.85
+        },
+        {
+          "entry_date": "2008-03-19",
+          "exit_date": "2008-03-31",
+          "ticker": "HYG",
+          "asset_group": "BOND",
+          "direction": "SHORT",
+          "hold_days": 7,
+          "anom_prob": 0.268,
+          "novelty": 66.5,
+          "net_ret_pct": -1.94,
+          "pnl_inr": -484.98
+        },
+        {
+          "entry_date": "2008-03-19",
+          "exit_date": "2008-03-31",
+          "ticker": "TLT",
+          "asset_group": "BOND",
+          "direction": "LONG",
+          "hold_days": 7,
+          "anom_prob": 0.268,
+          "novelty": 66.5,
+          "net_ret_pct": -1.58,
+          "pnl_inr": -396.27
+        },
+        {
+          "entry_date": "2008-04-01",
+          "exit_date": "2008-04-10",
+          "ticker": "LE=F",
+          "asset_group": "AGRI",
+          "direction": "LONG",
+          "hold_days": 7,
+          "anom_prob": 0.125,
+          "novelty": 59.7,
+          "net_ret_pct": 0.73,
+          "pnl_inr": 181.11
+        },
+        {
+          "entry_date": "2008-04-15",
+          "exit_date": "2008-04-22",
+          "ticker": "LE=F",
+          "asset_group": "AGRI",
+          "direction": "LONG",
+          "hold_days": 5,
+          "anom_prob": 0.028,
+          "novelty": 34.5,
+          "net_ret_pct": 1.01,
+          "pnl_inr": 250.74
+        },
+        {
+          "entry_date": "2008-04-24",
+          "exit_date": "2008-05-02",
+          "ticker": "LE=F",
+          "asset_group": "AGRI",
+          "direction": "SHORT",
+          "hold_days": 6,
+          "anom_prob": 0.263,
+          "novelty": 29.8,
+          "net_ret_pct": -0.36,
+          "pnl_inr": -90.83
+        },
+        {
+          "entry_date": "2008-04-24",
+          "exit_date": "2008-05-02",
+          "ticker": "ZW=F",
+          "asset_group": "AGRI",
+          "direction": "LONG",
+          "hold_days": 6,
+          "anom_prob": 0.263,
+          "novelty": 29.8,
+          "net_ret_pct": -2.14,
+          "pnl_inr": -532.58
+        },
+        {
+          "entry_date": "2008-05-05",
+          "exit_date": "2008-05-14",
+          "ticker": "TLT",
+          "asset_group": "BOND",
+          "direction": "SHORT",
+          "hold_days": 7,
+          "anom_prob": 0.765,
+          "novelty": 36.6,
+          "net_ret_pct": -0.26,
+          "pnl_inr": -64.36
+        }
+      ]
+    },
+    {
+      "regime": "2020-2022 COVID & Ukraine Grain/Bond Shock (UNTRAINED)",
+      "period": "2020-01-01 to 2022-12-31",
+      "initial_capital_inr": 100000.0,
+      "final_equity_inr": 72539.39,
+      "net_profit_inr": -27460.61,
+      "total_return_pct": -27.46,
+      "buy_and_hold_benchmark_pct": 17.92,
+      "num_trades": 86,
+      "win_rate_pct": 31.4,
+      "sharpe_ratio": -2.87,
+      "max_drawdown_pct": 27.46,
+      "bonds_breakdown": {
+        "trades": 15,
+        "pnl_inr": -2512.13
+      },
+      "agri_breakdown": {
+        "trades": 71,
+        "pnl_inr": -24948.48
+      },
+      "sample_trades": [
+        {
+          "entry_date": "2020-02-03",
+          "exit_date": "2020-02-12",
+          "ticker": "LE=F",
+          "asset_group": "AGRI",
+          "direction": "LONG",
+          "hold_days": 7,
+          "anom_prob": 0.743,
+          "novelty": 31.6,
+          "net_ret_pct": -2.74,
+          "pnl_inr": -684.89
+        },
+        {
+          "entry_date": "2020-02-03",
+          "exit_date": "2020-02-12",
+          "ticker": "ZC=F",
+          "asset_group": "AGRI",
+          "direction": "LONG",
+          "hold_days": 7,
+          "anom_prob": 0.743,
+          "novelty": 31.6,
+          "net_ret_pct": 0.62,
+          "pnl_inr": 155.53
+        },
+        {
+          "entry_date": "2020-02-13",
+          "exit_date": "2020-02-25",
+          "ticker": "LE=F",
+          "asset_group": "AGRI",
+          "direction": "LONG",
+          "hold_days": 7,
+          "anom_prob": 0.912,
+          "novelty": 37.6,
+          "net_ret_pct": -4.2,
+          "pnl_inr": -1045.55
+        },
+        {
+          "entry_date": "2020-02-13",
+          "exit_date": "2020-02-25",
+          "ticker": "ZC=F",
+          "asset_group": "AGRI",
+          "direction": "LONG",
+          "hold_days": 7,
+          "anom_prob": 0.912,
+          "novelty": 37.6,
+          "net_ret_pct": -2.34,
+          "pnl_inr": -583.03
+        },
+        {
+          "entry_date": "2020-03-16",
+          "exit_date": "2020-03-25",
+          "ticker": "ZC=F",
+          "asset_group": "AGRI",
+          "direction": "SHORT",
+          "hold_days": 7,
+          "anom_prob": 0.411,
+          "novelty": 35.9,
+          "net_ret_pct": 1.26,
+          "pnl_inr": 308.64
+        },
+        {
+          "entry_date": "2020-03-16",
+          "exit_date": "2020-03-25",
+          "ticker": "ZW=F",
+          "asset_group": "AGRI",
+          "direction": "SHORT",
+          "hold_days": 7,
+          "anom_prob": 0.411,
+          "novelty": 35.9,
+          "net_ret_pct": -16.97,
+          "pnl_inr": -4149.94
+        },
+        {
+          "entry_date": "2020-03-26",
+          "exit_date": "2020-04-06",
+          "ticker": "ZW=F",
+          "asset_group": "AGRI",
+          "direction": "SHORT",
+          "hold_days": 7,
+          "anom_prob": 0.92,
+          "novelty": 31.2,
+          "net_ret_pct": 1.83,
+          "pnl_inr": 429.74
+        },
+        {
+          "entry_date": "2020-03-26",
+          "exit_date": "2020-04-06",
+          "ticker": "ZC=F",
+          "asset_group": "AGRI",
+          "direction": "SHORT",
+          "hold_days": 7,
+          "anom_prob": 0.92,
+          "novelty": 31.2,
+          "net_ret_pct": 5.52,
+          "pnl_inr": 1297.56
+        },
+        {
+          "entry_date": "2020-04-17",
+          "exit_date": "2020-04-28",
+          "ticker": "ZW=F",
+          "asset_group": "AGRI",
+          "direction": "SHORT",
+          "hold_days": 7,
+          "anom_prob": 0.309,
+          "novelty": 31.5,
+          "net_ret_pct": 0.77,
+          "pnl_inr": 183.13
+        },
+        {
+          "entry_date": "2020-04-17",
+          "exit_date": "2020-04-28",
+          "ticker": "ZC=F",
+          "asset_group": "AGRI",
+          "direction": "SHORT",
+          "hold_days": 7,
+          "anom_prob": 0.309,
+          "novelty": 31.5,
+          "net_ret_pct": 5.55,
+          "pnl_inr": 1328.51
+        }
+      ]
+    }
+  ]
+}

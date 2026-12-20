@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: market-ncm-auto-trader
+    env: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: PORT
+        value: 8000
+      - key: PYTHONPATH
+        value: /app

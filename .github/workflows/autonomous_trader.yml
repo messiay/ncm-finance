@@ -1,0 +1,68 @@
+name: 24/7 Autonomous Paper Trader & Live Dashboard
+
+on:
+  schedule:
+    # Mon-Fri IST market hours & post-close:
+    # 04:00 UTC = 09:30 IST (market open)
+    # 07:00 UTC = 12:30 IST (mid-day)
+    # 10:15 UTC = 15:45 IST (post NSE close settlement & RSI learning)
+    - cron: "0 4 * * 1-5"
+    - cron: "0 7 * * 1-5"
+    - cron: "15 10 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  trade-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install lightweight Python deps
+        run: |
+          pip install --no-cache-dir duckdb yfinance feedparser requests numpy pandas scikit-learn scipy pydantic
+
+      - name: Run Autonomous Indian-Rules Paper Trader & Self-Learner
+        env:
+          PYTHONPATH: .
+        run: |
+          python -m app.auto_trader --max-new 2
+
+      - name: Commit updated Day-1 ledger, learner brain & live_state.json
+        run: |
+          git config user.name "market-ncm-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/market_ncm.duckdb data/live_state.json frontend/public/live_state.json checkpoints/online_learner.json || true
+          git diff --cached --quiet || git commit -m "chore(bot): autonomous cycle update [skip ci]"
+          git pull --rebase --autostash origin main || true
+          git push
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Build React Dashboard
+        working-directory: frontend
+        run: |
+          npm ci
+          npm run build
+
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: frontend/dist
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,117 @@
+{
+  "initial_capital_inr": 100000.0,
+  "final_equity_inr": 101547.0,
+  "total_return_pct": 1.55,
+  "sharpe_ratio": 1.15,
+  "win_rate_pct": 42.9,
+  "max_drawdown_pct": 3.02,
+  "num_trades": 21,
+  "cost_bps_roundtrip": 50.0,
+  "equity_curve": [
+    {
+      "date": "2026-11-02",
+      "equity_inr": 100625.81,
+      "drawdown_pct": 0.0
+    },
+    {
+      "date": "2026-11-03",
+      "equity_inr": 100948.19,
+      "drawdown_pct": 0.0
+    },
+    {
+      "date": "2026-11-04",
+      "equity_inr": 102024.95,
+      "drawdown_pct": 0.0
+    },
+    {
+      "date": "2026-11-05",
+      "equity_inr": 102514.03,
+      "drawdown_pct": 0.0
+    },
+    {
+      "date": "2026-11-06",
+      "equity_inr": 103485.2,
+      "drawdown_pct": 0.0
+    },
+    {
+      "date": "2026-11-09",
+      "equity_inr": 104119.24,
+      "drawdown_pct": 0.0
+    },
+    {
+      "date": "2026-11-10",
+      "equity_inr": 104707.1,
+      "drawdown_pct": 0.0
+    },
+    {
+      "date": "2026-11-11",
+      "equity_inr": 103964.34,
+      "drawdown_pct": 0.71
+    },
+    {
+      "date": "2026-11-12",
+      "equity_inr": 103571.65,
+      "drawdown_pct": 1.08
+    },
+    {
+      "date": "2026-11-13",
+      "equity_inr": 103468.0,
+      "drawdown_pct": 1.18
+    },
+    {
+      "date": "2026-11-16",
+      "equity_inr": 103168.24,
+      "drawdown_pct": 1.47
+    },
+    {
+      "date": "2026-11-17",
+      "equity_inr": 102769.93,
+      "drawdown_pct": 1.85
+    },
+    {
+      "date": "2026-11-18",
+      "equity_inr": 102566.43,
+      "drawdown_pct": 2.04
+    },
+    {
+      "date": "2026-11-19",
+      "equity_inr": 102170.47,
+      "drawdown_pct": 2.42
+    },
+    {
+      "date": "2026-11-20",
+      "equity_inr": 101871.4,
+      "drawdown_pct": 2.71
+    },
+    {
+      "date": "2026-11-23",
+      "equity_inr": 101731.43,
+      "drawdown_pct": 2.84
+    },
+    {
+      "date": "2026-11-24",
+      "equity_inr": 101611.07,
+      "drawdown_pct": 2.96
+    },
+    {
+      "date": "2026-11-25",
+      "equity_inr": 101714.82,
+      "drawdown_pct": 2.86
+    },
+    {
+      "date": "2026-11-26",
+      "equity_inr": 101801.34,
+      "drawdown_pct": 2.78
+    },
+    {
+      "date": "2026-11-27",
+      "equity_inr": 101674.09,
+      "drawdown_pct": 2.9
+    },
+    {
+      "date": "2026-11-28",
+      "equity_inr": 101547.0,
+      "drawdown_pct": 3.02
+    }
+  ]
+}
