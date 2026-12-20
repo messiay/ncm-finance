@@ -1,15 +1,16 @@
 import React, { useEffect, useState } from "react";
-import { Activity, Brain, Compass, Cpu, Layers, RefreshCw, ShieldCheck, Wallet } from "lucide-react";
+import { Activity, Brain, Compass, Cpu, Layers, RefreshCw, ShieldCheck, Swords, Wallet } from "lucide-react";
 import { api, HealthResponse } from "./api";
 import { RadarView } from "./components/RadarView";
 import { ClusterExplorerView } from "./components/ClusterExplorerView";
 import { PortfolioView } from "./components/PortfolioView";
 import { AutonomousBrainView } from "./components/AutonomousBrainView";
+import { ArenaView } from "./components/ArenaView";
 
-type Tab = "brain" | "radar" | "clusters" | "portfolio";
+type Tab = "arena" | "brain" | "radar" | "clusters" | "portfolio";
 
 export default function App() {
-  const [activeTab, setActiveTab] = useState<Tab>("brain");
+  const [activeTab, setActiveTab] = useState<Tab>("arena");
   const [health, setHealth] = useState<HealthResponse | null>(null);
   const [isStatic, setIsStatic] = useState(false);
   const [dayLabel, setDayLabel] = useState<string>("Day 1");
@@ -66,6 +67,7 @@ export default function App() {
           {/* Segmented Spatial Tab Control */}
           <nav className="flex flex-wrap items-center rounded-2xl bg-slate-100 p-1">
             {[
+              { id: "arena" as Tab, label: "Agent Arena (12)", icon: Swords },
               { id: "brain" as Tab, label: "Autonomous Brain", icon: Brain },
               { id: "radar" as Tab, label: "Daily Radar", icon: Activity },
               { id: "portfolio" as Tab, label: "Paper Portfolio", icon: Wallet },
@@ -124,6 +126,7 @@ export default function App() {
 
       {/* Main Content */}
       <main className="mx-auto max-w-7xl px-6 py-8">
+        {activeTab === "arena" && <ArenaView refreshTick={refreshTick} />}
         {activeTab === "brain" && (
           <AutonomousBrainView
             refreshTick={refreshTick}

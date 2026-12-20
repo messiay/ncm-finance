@@ -184,4 +184,15 @@ export const api = {
   closeTrade: (trade_id: string) => req<any>(`/portfolio/close/${trade_id}`, { method: "POST" }),
   trainingMetrics: () => req<{ rvq: any[]; ncm: any[] }>("/training/metrics"),
   backtest: () => req<any>("/backtest"),
+  arena: async (): Promise<{ data: any; mode: "live" | "static" }> => {
+    try {
+      const data = await req<any>("/arena");
+      return { data, mode: "live" };
+    } catch {
+      const res = await fetch(`./arena_state.json?t=${Date.now()}`);
+      if (!res.ok) throw new Error("No arena_state.json snapshot found");
+      return { data: await res.json(), mode: "static" };
+    }
+  },
+  runArenaCycle: () => req<any>("/arena/run-cycle", { method: "POST" }),
 };

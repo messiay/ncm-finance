@@ -16,6 +16,7 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 from sklearn.decomposition import PCA
 
+from app.arena import build_arena_summary, run_arena_cycle
 from app.auto_trader import build_live_state, export_live_state, run_autonomous_cycle
 from app.dossier_formatter import check_ollama_status
 from app.learner import LEARNER_STATE_PATH, OnlineTradeLearner
@@ -321,6 +322,16 @@ def api_bot_status() -> dict[str, Any]:
 @app.get("/api/bot/learner")
 def api_bot_learner() -> dict[str, Any]:
     return OnlineTradeLearner().get_summary()
+
+
+@app.get("/api/arena")
+def api_get_arena() -> dict[str, Any]:
+    return build_arena_summary()
+
+
+@app.post("/api/arena/run-cycle")
+def api_run_arena_cycle() -> dict[str, Any]:
+    return run_arena_cycle(export_json=True)
 
 
 @app.post("/api/bot/run-cycle")

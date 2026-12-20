@@ -32,18 +32,19 @@ jobs:
         run: |
           pip install --no-cache-dir duckdb yfinance feedparser requests numpy pandas scikit-learn scipy pydantic
 
-      - name: Run Autonomous Indian-Rules Paper Trader & Self-Learner
+      - name: Run Autonomous Indian-Rules Paper Trader & 12-Agent Arena
         env:
           PYTHONPATH: .
         run: |
           python -m app.auto_trader --max-new 2
+          python -m app.arena
 
-      - name: Commit updated Day-1 ledger, learner brain & live_state.json
+      - name: Commit updated Day-1 ledger, 12-agent arena & live_state.json
         run: |
           git config user.name "market-ncm-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add data/market_ncm.duckdb data/live_state.json frontend/public/live_state.json checkpoints/online_learner.json || true
-          git diff --cached --quiet || git commit -m "chore(bot): autonomous cycle update [skip ci]"
+          git add data/market_ncm.duckdb data/live_state.json frontend/public/live_state.json data/arena_state.json frontend/public/arena_state.json checkpoints/online_learner.json || true
+          git diff --cached --quiet || git commit -m "chore(bot): autonomous 12-agent cycle update [skip ci]"
           git pull --rebase --autostash origin main || true
           git push
 
