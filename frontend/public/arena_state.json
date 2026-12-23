@@ -1,10 +1,10 @@
 {
   "genesis_date": "2026-12-20",
-  "day_number": 3,
-  "total_cycles": 9,
-  "last_updated_ist": "2026-12-22 23:04 IST",
+  "day_number": 4,
+  "total_cycles": 10,
+  "last_updated_ist": "2026-12-23 16:51 IST",
   "agent_count": 12,
-  "benchmark_return_pct": -1.1,
+  "benchmark_return_pct": -0.71,
   "champion": "Buy & Hold Benchmark",
   "leaderboard": [
     {
@@ -14,12 +14,12 @@
       "desc": "Deploys once equally across top liquid assets and holds forever as baseline.",
       "color": "#334155",
       "is_benchmark": true,
-      "equity_inr": 98899.44,
+      "equity_inr": 99287.75,
       "cash_inr": 4000.0,
       "unsettled_inr": 0,
       "deployed_inr": 96000.0,
-      "unrealized_pnl_inr": -1100.56,
-      "total_return_pct": -1.1,
+      "unrealized_pnl_inr": -712.25,
+      "total_return_pct": -0.71,
       "total_fees_inr": 0.0,
       "win_rate_pct": 0.0,
       "sharpe_ratio": 0.0,
@@ -81,16 +81,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-20",
           "entry_price": 566.5,
-          "current_price": 546.25,
+          "current_price": 546.75,
           "qty": 21.1827,
           "notional_inr": 12000.0,
           "entry_fees_inr": 0.0,
           "stop_loss": -863.84,
           "target_price": 1996.84,
           "entry_rsi": 29.9,
-          "current_rsi": 41.6,
-          "unrealized_pnl_inr": -428.95,
-          "pnl_pct": -3.57
+          "current_rsi": 41.7,
+          "unrealized_pnl_inr": -418.36,
+          "pnl_pct": -3.49
         },
         {
           "trade_id": "BUY_-A56F92",
@@ -99,16 +99,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-20",
           "entry_price": 446.75,
-          "current_price": 440.0,
+          "current_price": 443.5,
           "qty": 26.8607,
           "notional_inr": 12000.0,
           "entry_fees_inr": 0.0,
           "stop_loss": -400.09,
           "target_price": 1293.59,
           "entry_rsi": 46.1,
-          "current_rsi": 48.1,
-          "unrealized_pnl_inr": -181.31,
-          "pnl_pct": -1.51
+          "current_rsi": 50.5,
+          "unrealized_pnl_inr": -87.3,
+          "pnl_pct": -0.73
         },
         {
           "trade_id": "BUY_-B3FCBD",
@@ -117,16 +117,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-20",
           "entry_price": 18.77,
-          "current_price": 17.43,
+          "current_price": 17.68,
           "qty": 639.3181,
           "notional_inr": 12000.0,
           "entry_fees_inr": 0.0,
           "stop_loss": -39.28,
           "target_price": 76.82,
           "entry_rsi": 52.1,
-          "current_rsi": 41.0,
-          "unrealized_pnl_inr": -856.69,
-          "pnl_pct": -7.14
+          "current_rsi": 46.0,
+          "unrealized_pnl_inr": -696.86,
+          "pnl_pct": -5.81
         },
         {
           "trade_id": "BUY_-1719FD",
@@ -135,16 +135,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-20",
           "entry_price": 81.07,
-          "current_price": 90.02,
+          "current_price": 90.3,
           "qty": 148.0202,
           "notional_inr": 12000.0,
           "entry_fees_inr": 0.0,
           "stop_loss": -67.84,
           "target_price": 229.98,
           "entry_rsi": 59.0,
-          "current_rsi": 63.4,
-          "unrealized_pnl_inr": 1324.78,
-          "pnl_pct": 11.04
+          "current_rsi": 64.1,
+          "unrealized_pnl_inr": 1366.23,
+          "pnl_pct": 11.39
         },
         {
           "trade_id": "BUY_-6AAF96",
@@ -153,16 +153,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-20",
           "entry_price": 224.35,
-          "current_price": 224.65,
+          "current_price": 220.25,
           "qty": 53.4879,
           "notional_inr": 12000.0,
           "entry_fees_inr": 0.0,
           "stop_loss": -48.56,
           "target_price": 497.26,
           "entry_rsi": 57.1,
-          "current_rsi": 61.6,
-          "unrealized_pnl_inr": 16.05,
-          "pnl_pct": 0.13
+          "current_rsi": 52.1,
+          "unrealized_pnl_inr": -219.3,
+          "pnl_pct": -1.83
         },
         {
           "trade_id": "BUY_-A3FE2C",
@@ -207,16 +207,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-20",
           "entry_price": 1959.8,
-          "current_price": 2025.0,
+          "current_price": 2076.9,
           "qty": 6.1231,
           "notional_inr": 12000.0,
           "entry_fees_inr": 0.0,
           "stop_loss": -3631.99,
           "target_price": 7551.59,
           "entry_rsi": 57.1,
-          "current_rsi": 53.2,
-          "unrealized_pnl_inr": 399.23,
-          "pnl_pct": 3.33
+          "current_rsi": 58.1,
+          "unrealized_pnl_inr": 717.01,
+          "pnl_pct": 5.98
         }
       ],
       "closed_trades": [],
@@ -232,10 +232,176 @@
         {
           "date": "2026-12-22",
           "equity_inr": 98899.44
+        },
+        {
+          "date": "2026-12-23",
+          "equity_inr": 99287.75
         }
       ],
       "rank": 1,
       "vs_benchmark_pct": 0.0
+    },
+    {
+      "id": "contrarian_fade",
+      "name": "Contrarian Fear Buyer",
+      "tag": "Sharp Drop Reversal",
+      "desc": "Buys the sharpest 5-day selloffs (ret_5d < -2.5%) when volume spikes.",
+      "color": "#EF4444",
+      "is_benchmark": false,
+      "equity_inr": 98795.89,
+      "cash_inr": 28166.14,
+      "unsettled_inr": 0,
+      "deployed_inr": 71706.3,
+      "unrealized_pnl_inr": -1076.55,
+      "total_return_pct": -1.2,
+      "total_fees_inr": 127.56,
+      "win_rate_pct": 0.0,
+      "sharpe_ratio": 0.0,
+      "max_drawdown_pct": 0.91,
+      "open_count": 4,
+      "closed_count": 0,
+      "learned_count": 0,
+      "feature_weights": [
+        {
+          "feature": "rsi_14_norm",
+          "weight": -0.5
+        },
+        {
+          "feature": "rsi_slope",
+          "weight": -0.05
+        },
+        {
+          "feature": "macd_hist_norm",
+          "weight": -0.1
+        },
+        {
+          "feature": "ema_trend",
+          "weight": -0.25
+        },
+        {
+          "feature": "bb_pct_b_centered",
+          "weight": -0.45
+        },
+        {
+          "feature": "vol_zscore",
+          "weight": 0.35
+        },
+        {
+          "feature": "atr_pct_scaled",
+          "weight": 0.1
+        },
+        {
+          "feature": "novelty_norm",
+          "weight": 0.1
+        },
+        {
+          "feature": "anomaly_prob",
+          "weight": 0.15
+        },
+        {
+          "feature": "tech_score_norm",
+          "weight": 0.05
+        },
+        {
+          "feature": "direction_sign",
+          "weight": 0.1
+        }
+      ],
+      "open_positions": [
+        {
+          "trade_id": "CONT-9F8AC7",
+          "ticker": "ZW=F",
+          "asset_class": "agri_commodity",
+          "direction": "LONG",
+          "entry_date": "2026-12-20",
+          "entry_price": 566.5,
+          "current_price": 546.75,
+          "qty": 31.7303,
+          "notional_inr": 17975.23,
+          "entry_fees_inr": 24.77,
+          "stop_loss": 543.38,
+          "target_price": 609.84,
+          "entry_rsi": 29.9,
+          "current_rsi": 41.7,
+          "unrealized_pnl_inr": -626.67,
+          "pnl_pct": -3.49
+        },
+        {
+          "trade_id": "CONT-34567A",
+          "ticker": "USDBRL=X",
+          "asset_class": "fx",
+          "direction": "LONG",
+          "entry_date": "2026-12-20",
+          "entry_price": 5.65,
+          "current_price": 5.66,
+          "qty": 3182.3447,
+          "notional_inr": 17981.2,
+          "entry_fees_inr": 18.8,
+          "stop_loss": 5.46,
+          "target_price": 6.02,
+          "entry_rsi": 53.7,
+          "current_rsi": 49.3,
+          "unrealized_pnl_inr": 29.91,
+          "pnl_pct": 0.17
+        },
+        {
+          "trade_id": "CONT-CD4569",
+          "ticker": "BALRAMCHIN.NS",
+          "asset_class": "india_nse",
+          "direction": "LONG",
+          "entry_date": "2026-12-20",
+          "entry_price": 650.35,
+          "current_price": 642.3,
+          "qty": 27.4792,
+          "notional_inr": 17871.1,
+          "entry_fees_inr": 45.83,
+          "stop_loss": 610.1,
+          "target_price": 725.82,
+          "entry_rsi": 44.9,
+          "current_rsi": 43.6,
+          "unrealized_pnl_inr": -221.21,
+          "pnl_pct": -1.24
+        },
+        {
+          "trade_id": "CONT-083D94",
+          "ticker": "CHAMBLFERT.NS",
+          "asset_class": "india_nse",
+          "direction": "LONG",
+          "entry_date": "2026-12-20",
+          "entry_price": 338.8,
+          "current_price": 333.9,
+          "qty": 52.7709,
+          "notional_inr": 17878.77,
+          "entry_fees_inr": 38.16,
+          "stop_loss": 325.25,
+          "target_price": 364.2,
+          "entry_rsi": 32.3,
+          "current_rsi": 30.7,
+          "unrealized_pnl_inr": -258.58,
+          "pnl_pct": -1.45
+        }
+      ],
+      "closed_trades": [],
+      "equity_curve": [
+        {
+          "date": "2026-12-20",
+          "equity_inr": 99454.5
+        },
+        {
+          "date": "2026-12-21",
+          "equity_inr": 99604.88
+        },
+        {
+          "date": "2026-12-22",
+          "equity_inr": 98696.44
+        },
+        {
+          "date": "2026-12-23",
+          "equity_inr": 98795.89
+        }
+      ],
+      "rank": 2,
+      "vs_benchmark_pct": -0.49
     },
     {
       "id": "agri_macro",
@@ -244,12 +410,12 @@
       "desc": "Only trades global agri-commodities, energy & FX (long & short allowed).",
       "color": "#F97316",
       "is_benchmark": false,
-      "equity_inr": 98863.98,
+      "equity_inr": 98771.52,
       "cash_inr": 5000.0,
       "unsettled_inr": 0,
       "deployed_inr": 94083.71,
-      "unrealized_pnl_inr": -219.73,
-      "total_return_pct": -1.14,
+      "unrealized_pnl_inr": -312.19,
+      "total_return_pct": -1.23,
       "total_fees_inr": 149.92,
       "win_rate_pct": 0.0,
       "sharpe_ratio": -987.92,
@@ -311,16 +477,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-20",
           "entry_price": 370.66,
-          "current_price": 367.74,
+          "current_price": 366.84,
           "qty": 53.92,
           "notional_inr": 19986.0,
           "entry_fees_inr": 14.0,
           "stop_loss": 364.19,
           "target_price": 382.91,
           "entry_rsi": 62.6,
-          "current_rsi": 52.5,
-          "unrealized_pnl_inr": -157.45,
-          "pnl_pct": -0.79
+          "current_rsi": 49.9,
+          "unrealized_pnl_inr": -205.76,
+          "pnl_pct": -1.03
         },
         {
           "trade_id": "AGRI-F3BD8F",
@@ -329,16 +495,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-20",
           "entry_price": 17.76,
-          "current_price": 17.43,
+          "current_price": 17.68,
           "qty": 1116.7614,
           "notional_inr": 19833.68,
           "entry_fees_inr": 27.89,
           "stop_loss": 16.78,
           "target_price": 19.62,
           "entry_rsi": 46.0,
-          "current_rsi": 41.0,
-          "unrealized_pnl_inr": -368.53,
-          "pnl_pct": -1.86
+          "current_rsi": 46.0,
+          "unrealized_pnl_inr": -89.34,
+          "pnl_pct": -0.45
         },
         {
           "trade_id": "AGRI-A97750",
@@ -347,16 +513,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-20",
           "entry_price": 221.43,
-          "current_price": 224.65,
+          "current_price": 220.25,
           "qty": 89.5768,
           "notional_inr": 19834.55,
           "entry_fees_inr": 18.79,
           "stop_loss": 215.59,
           "target_price": 232.48,
           "entry_rsi": 54.5,
-          "current_rsi": 61.6,
-          "unrealized_pnl_inr": 288.44,
-          "pnl_pct": 1.45
+          "current_rsi": 52.1,
+          "unrealized_pnl_inr": -105.7,
+          "pnl_pct": -0.53
         },
         {
           "trade_id": "AGRI-26F757",
@@ -365,16 +531,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-20",
           "entry_price": 92.3,
-          "current_price": 92.78,
+          "current_price": 92.84,
           "qty": 162.5842,
           "notional_inr": 15005.71,
           "entry_fees_inr": 9.2,
           "stop_loss": 91.16,
           "target_price": 94.45,
           "entry_rsi": 41.8,
-          "current_rsi": 49.7,
-          "unrealized_pnl_inr": 78.04,
-          "pnl_pct": 0.52
+          "current_rsi": 51.1,
+          "unrealized_pnl_inr": 88.61,
+          "pnl_pct": 0.59
         },
         {
           "trade_id": "AGRI-857BBE",
@@ -383,16 +549,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-21",
           "entry_price": 90.3,
-          "current_price": 90.02,
+          "current_price": 90.3,
           "qty": 215.1027,
           "notional_inr": 19423.77,
           "entry_fees_inr": 26.28,
           "stop_loss": 86.75,
           "target_price": 97.03,
           "entry_rsi": 65.2,
-          "current_rsi": 63.4,
-          "unrealized_pnl_inr": -60.23,
-          "pnl_pct": -0.31
+          "current_rsi": 64.1,
+          "unrealized_pnl_inr": 0.0,
+          "pnl_pct": 0.0
         }
       ],
       "closed_trades": [
@@ -461,10 +627,14 @@
         {
           "date": "2026-12-22",
           "equity_inr": 98863.98
+        },
+        {
+          "date": "2026-12-23",
+          "equity_inr": 98771.52
         }
       ],
-      "rank": 2,
-      "vs_benchmark_pct": -0.04
+      "rank": 3,
+      "vs_benchmark_pct": -0.52
     },
     {
       "id": "rsi_sniper",
@@ -473,16 +643,16 @@
       "desc": "Only enters deep oversold dips (RSI < 34) and exits fast on RSI bounce >= 58.",
       "color": "#00C7B1",
       "is_benchmark": false,
-      "equity_inr": 98719.64,
+      "equity_inr": 98641.96,
       "cash_inr": 12365.32,
       "unsettled_inr": 0,
       "deployed_inr": 87521.78,
-      "unrealized_pnl_inr": -1167.46,
-      "total_return_pct": -1.28,
+      "unrealized_pnl_inr": -1245.14,
+      "total_return_pct": -1.36,
       "total_fees_inr": 112.89,
       "win_rate_pct": 0.0,
       "sharpe_ratio": 0.0,
-      "max_drawdown_pct": 1.17,
+      "max_drawdown_pct": 1.25,
       "open_count": 4,
       "closed_count": 0,
       "learned_count": 0,
@@ -540,16 +710,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-20",
           "entry_price": 566.5,
-          "current_price": 546.25,
+          "current_price": 546.75,
           "qty": 38.7815,
           "notional_inr": 21969.73,
           "entry_fees_inr": 30.27,
           "stop_loss": 544.83,
           "target_price": 604.06,
           "entry_rsi": 29.9,
-          "current_rsi": 41.6,
-          "unrealized_pnl_inr": -785.33,
-          "pnl_pct": -3.57
+          "current_rsi": 41.7,
+          "unrealized_pnl_inr": -765.93,
+          "pnl_pct": -3.49
         },
         {
           "trade_id": "RSI_-256B49",
@@ -558,16 +728,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-20",
           "entry_price": 92.99,
-          "current_price": 92.78,
+          "current_price": 92.84,
           "qty": 236.4211,
           "notional_inr": 21984.8,
           "entry_fees_inr": 15.2,
           "stop_loss": 91.91,
           "target_price": 94.87,
           "entry_rsi": 40.6,
-          "current_rsi": 49.7,
-          "unrealized_pnl_inr": -49.65,
-          "pnl_pct": -0.23
+          "current_rsi": 51.1,
+          "unrealized_pnl_inr": -34.28,
+          "pnl_pct": -0.16
         },
         {
           "trade_id": "RSI_-B171B0",
@@ -594,16 +764,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-20",
           "entry_price": 338.8,
-          "current_price": 335.65,
+          "current_price": 333.9,
           "qty": 64.2588,
           "notional_inr": 21770.87,
           "entry_fees_inr": 46.47,
           "stop_loss": 326.1,
           "target_price": 360.81,
           "entry_rsi": 32.3,
-          "current_rsi": 31.7,
-          "unrealized_pnl_inr": -202.42,
-          "pnl_pct": -0.93
+          "current_rsi": 30.7,
+          "unrealized_pnl_inr": -314.87,
+          "pnl_pct": -1.45
         }
       ],
       "closed_trades": [],
@@ -619,168 +789,14 @@
         {
           "date": "2026-12-22",
           "equity_inr": 98719.64
-        }
-      ],
-      "rank": 3,
-      "vs_benchmark_pct": -0.18
-    },
-    {
-      "id": "contrarian_fade",
-      "name": "Contrarian Fear Buyer",
-      "tag": "Sharp Drop Reversal",
-      "desc": "Buys the sharpest 5-day selloffs (ret_5d < -2.5%) when volume spikes.",
-      "color": "#EF4444",
-      "is_benchmark": false,
-      "equity_inr": 98696.44,
-      "cash_inr": 28166.14,
-      "unsettled_inr": 0,
-      "deployed_inr": 71706.3,
-      "unrealized_pnl_inr": -1176.0,
-      "total_return_pct": -1.3,
-      "total_fees_inr": 127.56,
-      "win_rate_pct": 0.0,
-      "sharpe_ratio": 0.0,
-      "max_drawdown_pct": 0.91,
-      "open_count": 4,
-      "closed_count": 0,
-      "learned_count": 0,
-      "feature_weights": [
-        {
-          "feature": "rsi_14_norm",
-          "weight": -0.5
         },
         {
-          "feature": "rsi_slope",
-          "weight": -0.05
-        },
-        {
-          "feature": "macd_hist_norm",
-          "weight": -0.1
-        },
-        {
-          "feature": "ema_trend",
-          "weight": -0.25
-        },
-        {
-          "feature": "bb_pct_b_centered",
-          "weight": -0.45
-        },
-        {
-          "feature": "vol_zscore",
-          "weight": 0.35
-        },
-        {
-          "feature": "atr_pct_scaled",
-          "weight": 0.1
-        },
-        {
-          "feature": "novelty_norm",
-          "weight": 0.1
-        },
-        {
-          "feature": "anomaly_prob",
-          "weight": 0.15
-        },
-        {
-          "feature": "tech_score_norm",
-          "weight": 0.05
-        },
-        {
-          "feature": "direction_sign",
-          "weight": 0.1
-        }
-      ],
-      "open_positions": [
-        {
-          "trade_id": "CONT-9F8AC7",
-          "ticker": "ZW=F",
-          "asset_class": "agri_commodity",
-          "direction": "LONG",
-          "entry_date": "2026-12-20",
-          "entry_price": 566.5,
-          "current_price": 546.25,
-          "qty": 31.7303,
-          "notional_inr": 17975.23,
-          "entry_fees_inr": 24.77,
-          "stop_loss": 543.38,
-          "target_price": 609.84,
-          "entry_rsi": 29.9,
-          "current_rsi": 41.6,
-          "unrealized_pnl_inr": -642.54,
-          "pnl_pct": -3.57
-        },
-        {
-          "trade_id": "CONT-34567A",
-          "ticker": "USDBRL=X",
-          "asset_class": "fx",
-          "direction": "LONG",
-          "entry_date": "2026-12-20",
-          "entry_price": 5.65,
-          "current_price": 5.67,
-          "qty": 3182.3447,
-          "notional_inr": 17981.2,
-          "entry_fees_inr": 18.8,
-          "stop_loss": 5.46,
-          "target_price": 6.02,
-          "entry_rsi": 53.7,
-          "current_rsi": 50.4,
-          "unrealized_pnl_inr": 69.69,
-          "pnl_pct": 0.39
-        },
-        {
-          "trade_id": "CONT-CD4569",
-          "ticker": "BALRAMCHIN.NS",
-          "asset_class": "india_nse",
-          "direction": "LONG",
-          "entry_date": "2026-12-20",
-          "entry_price": 650.35,
-          "current_price": 634.45,
-          "qty": 27.4792,
-          "notional_inr": 17871.1,
-          "entry_fees_inr": 45.83,
-          "stop_loss": 610.1,
-          "target_price": 725.82,
-          "entry_rsi": 44.9,
-          "current_rsi": 40.7,
-          "unrealized_pnl_inr": -436.92,
-          "pnl_pct": -2.44
-        },
-        {
-          "trade_id": "CONT-083D94",
-          "ticker": "CHAMBLFERT.NS",
-          "asset_class": "india_nse",
-          "direction": "LONG",
-          "entry_date": "2026-12-20",
-          "entry_price": 338.8,
-          "current_price": 335.65,
-          "qty": 52.7709,
-          "notional_inr": 17878.77,
-          "entry_fees_inr": 38.16,
-          "stop_loss": 325.25,
-          "target_price": 364.2,
-          "entry_rsi": 32.3,
-          "current_rsi": 31.7,
-          "unrealized_pnl_inr": -166.23,
-          "pnl_pct": -0.93
-        }
-      ],
-      "closed_trades": [],
-      "equity_curve": [
-        {
-          "date": "2026-12-20",
-          "equity_inr": 99454.5
-        },
-        {
-          "date": "2026-12-21",
-          "equity_inr": 99604.88
-        },
-        {
-          "date": "2026-12-22",
-          "equity_inr": 98696.44
+          "date": "2026-12-23",
+          "equity_inr": 98641.96
         }
       ],
       "rank": 4,
-      "vs_benchmark_pct": -0.2
+      "vs_benchmark_pct": -0.65
     },
     {
       "id": "macd_trend",
@@ -789,12 +805,12 @@
       "desc": "Rides EMA 9>21>50 uptrends with positive MACD histogram and volume confirmation.",
       "color": "#0284C7",
       "is_benchmark": false,
-      "equity_inr": 97644.72,
+      "equity_inr": 98024.94,
       "cash_inr": 5000.0,
       "unsettled_inr": 0,
       "deployed_inr": 94824.64,
-      "unrealized_pnl_inr": -2179.92,
-      "total_return_pct": -2.36,
+      "unrealized_pnl_inr": -1799.7,
+      "total_return_pct": -1.98,
       "total_fees_inr": 175.35,
       "win_rate_pct": 0.0,
       "sharpe_ratio": 0.0,
@@ -856,16 +872,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-20",
           "entry_price": 2559.5,
-          "current_price": 2525.0,
+          "current_price": 2488.9,
           "qty": 7.799,
           "notional_inr": 19961.59,
           "entry_fees_inr": 38.41,
           "stop_loss": 2438.91,
           "target_price": 2789.72,
           "entry_rsi": 62.7,
-          "current_rsi": 42.1,
-          "unrealized_pnl_inr": -269.07,
-          "pnl_pct": -1.35
+          "current_rsi": 38.9,
+          "unrealized_pnl_inr": -550.61,
+          "pnl_pct": -2.76
         },
         {
           "trade_id": "MACD-F7CEC4",
@@ -874,16 +890,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-20",
           "entry_price": 370.66,
-          "current_price": 367.74,
+          "current_price": 366.84,
           "qty": 53.92,
           "notional_inr": 19986.0,
           "entry_fees_inr": 14.0,
           "stop_loss": 363.17,
           "target_price": 384.95,
           "entry_rsi": 62.6,
-          "current_rsi": 52.5,
-          "unrealized_pnl_inr": -157.45,
-          "pnl_pct": -0.79
+          "current_rsi": 49.9,
+          "unrealized_pnl_inr": -205.76,
+          "pnl_pct": -1.03
         },
         {
           "trade_id": "MACD-3CEE34",
@@ -892,16 +908,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-20",
           "entry_price": 2120.0,
-          "current_price": 2025.0,
+          "current_price": 2076.9,
           "qty": 9.4589,
           "notional_inr": 20052.92,
           "entry_fees_inr": 49.58,
           "stop_loss": 1969.56,
           "target_price": 2407.21,
           "entry_rsi": 65.6,
-          "current_rsi": 53.2,
-          "unrealized_pnl_inr": -898.6,
-          "pnl_pct": -4.48
+          "current_rsi": 58.1,
+          "unrealized_pnl_inr": -407.68,
+          "pnl_pct": -2.03
         },
         {
           "trade_id": "MACD-055315",
@@ -910,16 +926,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-20",
           "entry_price": 1646.6,
-          "current_price": 1581.8,
+          "current_price": 1604.7,
           "qty": 12.1821,
           "notional_inr": 20058.99,
           "entry_fees_inr": 43.52,
           "stop_loss": 1556.25,
           "target_price": 1819.09,
           "entry_rsi": 61.9,
-          "current_rsi": 48.2,
-          "unrealized_pnl_inr": -789.4,
-          "pnl_pct": -3.94
+          "current_rsi": 52.3,
+          "unrealized_pnl_inr": -510.43,
+          "pnl_pct": -2.54
         },
         {
           "trade_id": "MACD-7A24AB",
@@ -928,16 +944,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-20",
           "entry_price": 925.6,
-          "current_price": 921.5,
+          "current_price": 917.75,
           "qty": 15.952,
           "notional_inr": 14765.14,
           "entry_fees_inr": 29.84,
           "stop_loss": 878.99,
           "target_price": 1014.59,
           "entry_rsi": 51.9,
-          "current_rsi": 50.4,
-          "unrealized_pnl_inr": -65.4,
-          "pnl_pct": -0.44
+          "current_rsi": 48.9,
+          "unrealized_pnl_inr": -125.22,
+          "pnl_pct": -0.85
         }
       ],
       "closed_trades": [],
@@ -953,424 +969,14 @@
         {
           "date": "2026-12-22",
           "equity_inr": 97644.72
+        },
+        {
+          "date": "2026-12-23",
+          "equity_inr": 98024.94
         }
       ],
       "rank": 5,
-      "vs_benchmark_pct": -1.26
-    },
-    {
-      "id": "bb_reversion",
-      "name": "Bollinger Snapback",
-      "tag": "Band Reversion",
-      "desc": "Buys near/below lower Bollinger Band (%B < 0.20) and exits near upper band.",
-      "color": "#14B8A6",
-      "is_benchmark": false,
-      "equity_inr": 97553.43,
-      "cash_inr": 10060.88,
-      "unsettled_inr": 0,
-      "deployed_inr": 88627.79,
-      "unrealized_pnl_inr": -1135.24,
-      "total_return_pct": -2.45,
-      "total_fees_inr": 156.5,
-      "win_rate_pct": 0.0,
-      "sharpe_ratio": 0.0,
-      "max_drawdown_pct": 1.11,
-      "open_count": 5,
-      "closed_count": 1,
-      "learned_count": 1,
-      "feature_weights": [
-        {
-          "feature": "rsi_14_norm",
-          "weight": -0.4
-        },
-        {
-          "feature": "rsi_slope",
-          "weight": 0.15
-        },
-        {
-          "feature": "macd_hist_norm",
-          "weight": 0.0
-        },
-        {
-          "feature": "ema_trend",
-          "weight": -0.15
-        },
-        {
-          "feature": "bb_pct_b_centered",
-          "weight": -0.6
-        },
-        {
-          "feature": "vol_zscore",
-          "weight": 0.1
-        },
-        {
-          "feature": "atr_pct_scaled",
-          "weight": 0.05
-        },
-        {
-          "feature": "novelty_norm",
-          "weight": 0.05
-        },
-        {
-          "feature": "anomaly_prob",
-          "weight": 0.05
-        },
-        {
-          "feature": "tech_score_norm",
-          "weight": 0.15
-        },
-        {
-          "feature": "direction_sign",
-          "weight": 0.05
-        }
-      ],
-      "open_positions": [
-        {
-          "trade_id": "BB_R-B206E7",
-          "ticker": "ZW=F",
-          "asset_class": "agri_commodity",
-          "direction": "LONG",
-          "entry_date": "2026-12-20",
-          "entry_price": 566.5,
-          "current_price": 546.25,
-          "qty": 31.7303,
-          "notional_inr": 17975.23,
-          "entry_fees_inr": 24.77,
-          "stop_loss": 543.38,
-          "target_price": 606.95,
-          "entry_rsi": 29.9,
-          "current_rsi": 41.6,
-          "unrealized_pnl_inr": -642.54,
-          "pnl_pct": -3.57
-        },
-        {
-          "trade_id": "BB_R-72340C",
-          "ticker": "WEAT",
-          "asset_class": "etf_proxy",
-          "direction": "LONG",
-          "entry_date": "2026-12-20",
-          "entry_price": 20.11,
-          "current_price": 19.99,
-          "qty": 878.8376,
-          "notional_inr": 17673.42,
-          "entry_fees_inr": 16.99,
-          "stop_loss": 19.54,
-          "target_price": 21.1,
-          "entry_rsi": 30.9,
-          "current_rsi": 32.3,
-          "unrealized_pnl_inr": -105.46,
-          "pnl_pct": -0.6
-        },
-        {
-          "trade_id": "BB_R-B9632D",
-          "ticker": "EURHUF=X",
-          "asset_class": "fx",
-          "direction": "LONG",
-          "entry_date": "2026-12-20",
-          "entry_price": 365.66,
-          "current_price": 367.74,
-          "qty": 48.3496,
-          "notional_inr": 17679.57,
-          "entry_fees_inr": 10.84,
-          "stop_loss": 362.07,
-          "target_price": 371.94,
-          "entry_rsi": 43.1,
-          "current_rsi": 52.5,
-          "unrealized_pnl_inr": 100.57,
-          "pnl_pct": 0.57
-        },
-        {
-          "trade_id": "BB_R-6000C0",
-          "ticker": "EIDPARRY.NS",
-          "asset_class": "india_nse",
-          "direction": "LONG",
-          "entry_date": "2026-12-20",
-          "entry_price": 637.95,
-          "current_price": 626.25,
-          "qty": 27.6696,
-          "notional_inr": 17651.82,
-          "entry_fees_inr": 33.59,
-          "stop_loss": 615.19,
-          "target_price": 677.77,
-          "entry_rsi": 39.0,
-          "current_rsi": 33.2,
-          "unrealized_pnl_inr": -323.73,
-          "pnl_pct": -1.83
-        },
-        {
-          "trade_id": "BB_R-FF0BF3",
-          "ticker": "CHAMBLFERT.NS",
-          "asset_class": "india_nse",
-          "direction": "LONG",
-          "entry_date": "2026-12-20",
-          "entry_price": 338.8,
-          "current_price": 335.65,
-          "qty": 52.089,
-          "notional_inr": 17647.75,
-          "entry_fees_inr": 37.67,
-          "stop_loss": 325.25,
-          "target_price": 362.51,
-          "entry_rsi": 32.3,
-          "current_rsi": 31.7,
-          "unrealized_pnl_inr": -164.08,
-          "pnl_pct": -0.93
-        }
-      ],
-      "closed_trades": [
-        {
-          "trade_id": "BB_R-6696AF",
-          "ticker": "WEAT",
-          "asset_class": "etf_proxy",
-          "direction": "LONG",
-          "entry_date": "2026-12-20",
-          "entry_price": 21.49,
-          "current_price": 20.11,
-          "qty": 836.8318,
-          "notional_inr": 17983.52,
-          "entry_fees_inr": 16.48,
-          "stop_loss": 20.86,
-          "target_price": 22.59,
-          "entry_rsi": 37.2,
-          "current_rsi": 30.9,
-          "unrealized_pnl_inr": -1154.83,
-          "pnl_pct": -6.42,
-          "exit_date": "2026-12-20",
-          "exit_price": 20.11,
-          "exit_rsi": 30.9,
-          "exit_reason": "STOP_LOSS",
-          "exit_fees_inr": 16.16,
-          "total_fees_inr": 32.64,
-          "realized_pnl_inr": -1187.47,
-          "net_ret_pct": -6.6
-        }
-      ],
-      "equity_curve": [
-        {
-          "date": "2026-12-20",
-          "equity_inr": 98181.04
-        },
-        {
-          "date": "2026-12-21",
-          "equity_inr": 98649.21
-        },
-        {
-          "date": "2026-12-22",
-          "equity_inr": 97553.43
-        }
-      ],
-      "rank": 6,
-      "vs_benchmark_pct": -1.35
-    },
-    {
-      "id": "rsi_swing",
-      "name": "RSI Momentum Swing",
-      "tag": "Mid-RSI Turning Up",
-      "desc": "Buys RSI 40-62 with rising momentum slope and rides until RSI > 72.",
-      "color": "#0EA5E9",
-      "is_benchmark": false,
-      "equity_inr": 97361.58,
-      "cash_inr": 5000.0,
-      "unsettled_inr": 18693.96,
-      "deployed_inr": 74552.87,
-      "unrealized_pnl_inr": -885.25,
-      "total_return_pct": -2.64,
-      "total_fees_inr": 244.65,
-      "win_rate_pct": 0.0,
-      "sharpe_ratio": -13.89,
-      "max_drawdown_pct": 2.44,
-      "open_count": 4,
-      "closed_count": 2,
-      "learned_count": 2,
-      "feature_weights": [
-        {
-          "feature": "rsi_14_norm",
-          "weight": 0.1
-        },
-        {
-          "feature": "rsi_slope",
-          "weight": 0.45
-        },
-        {
-          "feature": "macd_hist_norm",
-          "weight": 0.25
-        },
-        {
-          "feature": "ema_trend",
-          "weight": 0.3
-        },
-        {
-          "feature": "bb_pct_b_centered",
-          "weight": 0.0
-        },
-        {
-          "feature": "vol_zscore",
-          "weight": 0.12
-        },
-        {
-          "feature": "atr_pct_scaled",
-          "weight": -0.05
-        },
-        {
-          "feature": "novelty_norm",
-          "weight": 0.08
-        },
-        {
-          "feature": "anomaly_prob",
-          "weight": 0.08
-        },
-        {
-          "feature": "tech_score_norm",
-          "weight": 0.22
-        },
-        {
-          "feature": "direction_sign",
-          "weight": 0.05
-        }
-      ],
-      "open_positions": [
-        {
-          "trade_id": "RSI_-91B1BB",
-          "ticker": "SRF.NS",
-          "asset_class": "india_nse",
-          "direction": "LONG",
-          "entry_date": "2026-12-20",
-          "entry_price": 2559.5,
-          "current_price": 2525.0,
-          "qty": 7.799,
-          "notional_inr": 19961.59,
-          "entry_fees_inr": 38.41,
-          "stop_loss": 2449.87,
-          "target_price": 2751.35,
-          "entry_rsi": 62.7,
-          "current_rsi": 42.1,
-          "unrealized_pnl_inr": -269.07,
-          "pnl_pct": -1.35
-        },
-        {
-          "trade_id": "RSI_-E93BDD",
-          "ticker": "DEEPAKNTR.NS",
-          "asset_class": "india_nse",
-          "direction": "LONG",
-          "entry_date": "2026-12-20",
-          "entry_price": 1646.6,
-          "current_price": 1581.8,
-          "qty": 12.1066,
-          "notional_inr": 19934.75,
-          "entry_fees_inr": 43.25,
-          "stop_loss": 1564.46,
-          "target_price": 1790.34,
-          "entry_rsi": 61.9,
-          "current_rsi": 48.2,
-          "unrealized_pnl_inr": -784.51,
-          "pnl_pct": -3.94
-        },
-        {
-          "trade_id": "RSI_-546470",
-          "ticker": "HINDALCO.NS",
-          "asset_class": "india_nse",
-          "direction": "LONG",
-          "entry_date": "2026-12-20",
-          "entry_price": 925.6,
-          "current_price": 921.5,
-          "qty": 21.5403,
-          "notional_inr": 19937.69,
-          "entry_fees_inr": 40.3,
-          "stop_loss": 883.22,
-          "target_price": 999.76,
-          "entry_rsi": 51.9,
-          "current_rsi": 50.4,
-          "unrealized_pnl_inr": -88.32,
-          "pnl_pct": -0.44
-        },
-        {
-          "trade_id": "RSI_-0A85F1",
-          "ticker": "LE=F",
-          "asset_class": "agri_commodity",
-          "direction": "LONG",
-          "entry_date": "2026-12-21",
-          "entry_price": 220.8,
-          "current_price": 224.65,
-          "qty": 66.6614,
-          "notional_inr": 14718.84,
-          "entry_fees_inr": 13.47,
-          "stop_loss": 215.14,
-          "target_price": 230.71,
-          "entry_rsi": 53.7,
-          "current_rsi": 61.6,
-          "unrealized_pnl_inr": 256.65,
-          "pnl_pct": 1.74
-        }
-      ],
-      "closed_trades": [
-        {
-          "trade_id": "RSI_-E5C6CA",
-          "ticker": "EIDPARRY.NS",
-          "asset_class": "india_nse",
-          "direction": "LONG",
-          "entry_date": "2026-12-20",
-          "entry_price": 666.9,
-          "current_price": 626.25,
-          "qty": 29.9301,
-          "notional_inr": 19960.36,
-          "entry_fees_inr": 39.64,
-          "stop_loss": 632.48,
-          "target_price": 727.13,
-          "entry_rsi": 53.6,
-          "current_rsi": 33.2,
-          "unrealized_pnl_inr": -1216.66,
-          "pnl_pct": -6.1,
-          "exit_date": "2026-12-22",
-          "exit_price": 626.25,
-          "exit_rsi": 33.2,
-          "exit_reason": "STOP_LOSS",
-          "exit_fees_inr": 49.74,
-          "total_fees_inr": 89.38,
-          "realized_pnl_inr": -1306.04,
-          "net_ret_pct": -6.54
-        },
-        {
-          "trade_id": "RSI_-F15E15",
-          "ticker": "DBA",
-          "asset_class": "etf_proxy",
-          "direction": "LONG",
-          "entry_date": "2026-12-20",
-          "entry_price": 26.24,
-          "current_price": 25.73,
-          "qty": 572.9418,
-          "notional_inr": 15033.99,
-          "entry_fees_inr": 10.02,
-          "stop_loss": 25.79,
-          "target_price": 27.04,
-          "entry_rsi": 45.9,
-          "current_rsi": 35.8,
-          "unrealized_pnl_inr": -291.86,
-          "pnl_pct": -1.94,
-          "exit_date": "2026-12-21",
-          "exit_price": 25.73,
-          "exit_rsi": 35.8,
-          "exit_reason": "STOP_LOSS",
-          "exit_fees_inr": 9.82,
-          "total_fees_inr": 19.84,
-          "realized_pnl_inr": -311.7,
-          "net_ret_pct": -2.07
-        }
-      ],
-      "equity_curve": [
-        {
-          "date": "2026-12-20",
-          "equity_inr": 99796.39
-        },
-        {
-          "date": "2026-12-21",
-          "equity_inr": 98848.29
-        },
-        {
-          "date": "2026-12-22",
-          "equity_inr": 97361.58
-        }
-      ],
-      "rank": 7,
-      "vs_benchmark_pct": -1.54
+      "vs_benchmark_pct": -1.27
     },
     {
       "id": "news_shock",
@@ -1379,12 +985,12 @@
       "desc": "Trades solely on loud regional/commodity supply-shock headlines with muted prices.",
       "color": "#F59E0B",
       "is_benchmark": false,
-      "equity_inr": 97311.07,
+      "equity_inr": 97482.72,
       "cash_inr": 23918.16,
       "unsettled_inr": 0,
       "deployed_inr": 74852.34,
-      "unrealized_pnl_inr": -1459.43,
-      "total_return_pct": -2.69,
+      "unrealized_pnl_inr": -1287.78,
+      "total_return_pct": -2.52,
       "total_fees_inr": 235.83,
       "win_rate_pct": 0.0,
       "sharpe_ratio": 0.0,
@@ -1446,16 +1052,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-20",
           "entry_price": 2559.5,
-          "current_price": 2525.0,
+          "current_price": 2488.9,
           "qty": 7.799,
           "notional_inr": 19961.59,
           "entry_fees_inr": 38.41,
           "stop_loss": 2460.83,
           "target_price": 2745.87,
           "entry_rsi": 62.7,
-          "current_rsi": 42.1,
-          "unrealized_pnl_inr": -269.07,
-          "pnl_pct": -1.35
+          "current_rsi": 38.9,
+          "unrealized_pnl_inr": -550.61,
+          "pnl_pct": -2.76
         },
         {
           "trade_id": "NEWS-7A428A",
@@ -1464,16 +1070,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-20",
           "entry_price": 925.6,
-          "current_price": 921.5,
+          "current_price": 917.75,
           "qty": 21.5403,
           "notional_inr": 19937.69,
           "entry_fees_inr": 40.3,
           "stop_loss": 887.46,
           "target_price": 997.64,
           "entry_rsi": 51.9,
-          "current_rsi": 50.4,
-          "unrealized_pnl_inr": -88.32,
-          "pnl_pct": -0.44
+          "current_rsi": 48.9,
+          "unrealized_pnl_inr": -169.09,
+          "pnl_pct": -0.85
         },
         {
           "trade_id": "NEWS-54CD07",
@@ -1482,16 +1088,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-20",
           "entry_price": 2120.0,
-          "current_price": 2025.0,
+          "current_price": 2076.9,
           "qty": 9.4003,
           "notional_inr": 19928.72,
           "entry_fees_inr": 49.28,
           "stop_loss": 1996.91,
           "target_price": 2352.51,
           "entry_rsi": 65.6,
-          "current_rsi": 53.2,
-          "unrealized_pnl_inr": -893.03,
-          "pnl_pct": -4.48
+          "current_rsi": 58.1,
+          "unrealized_pnl_inr": -405.15,
+          "pnl_pct": -2.03
         },
         {
           "trade_id": "NEWS-E5AA34",
@@ -1500,16 +1106,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-21",
           "entry_price": 91.29,
-          "current_price": 90.02,
+          "current_price": 90.3,
           "qty": 164.5782,
           "notional_inr": 15024.34,
           "entry_fees_inr": 19.68,
           "stop_loss": 88.04,
           "target_price": 97.43,
           "entry_rsi": 69.8,
-          "current_rsi": 63.4,
-          "unrealized_pnl_inr": -209.01,
-          "pnl_pct": -1.39
+          "current_rsi": 64.1,
+          "unrealized_pnl_inr": -162.93,
+          "pnl_pct": -1.08
         }
       ],
       "closed_trades": [
@@ -1552,195 +1158,14 @@
         {
           "date": "2026-12-22",
           "equity_inr": 97311.07
+        },
+        {
+          "date": "2026-12-23",
+          "equity_inr": 97482.72
         }
       ],
-      "rank": 8,
-      "vs_benchmark_pct": -1.59
-    },
-    {
-      "id": "nse_only",
-      "name": "India NSE CNC Only",
-      "tag": "Long-Only Equities",
-      "desc": "Only trades Indian NSE stocks under strict CNC delivery, STT, DP & T+1 rules.",
-      "color": "#10B981",
-      "is_benchmark": false,
-      "equity_inr": 97157.39,
-      "cash_inr": 5000.0,
-      "unsettled_inr": 20564.89,
-      "deployed_inr": 72848.47,
-      "unrealized_pnl_inr": -1255.97,
-      "total_return_pct": -2.84,
-      "total_fees_inr": 248.32,
-      "win_rate_pct": 0.0,
-      "sharpe_ratio": 0.0,
-      "max_drawdown_pct": 2.64,
-      "open_count": 4,
-      "closed_count": 1,
-      "learned_count": 1,
-      "feature_weights": [
-        {
-          "feature": "rsi_14_norm",
-          "weight": -0.15
-        },
-        {
-          "feature": "rsi_slope",
-          "weight": 0.2
-        },
-        {
-          "feature": "macd_hist_norm",
-          "weight": 0.2
-        },
-        {
-          "feature": "ema_trend",
-          "weight": 0.28
-        },
-        {
-          "feature": "bb_pct_b_centered",
-          "weight": -0.1
-        },
-        {
-          "feature": "vol_zscore",
-          "weight": 0.1
-        },
-        {
-          "feature": "atr_pct_scaled",
-          "weight": -0.08
-        },
-        {
-          "feature": "novelty_norm",
-          "weight": 0.15
-        },
-        {
-          "feature": "anomaly_prob",
-          "weight": 0.15
-        },
-        {
-          "feature": "tech_score_norm",
-          "weight": 0.25
-        },
-        {
-          "feature": "direction_sign",
-          "weight": 0.15
-        }
-      ],
-      "open_positions": [
-        {
-          "trade_id": "NSE_-00687B",
-          "ticker": "SRF.NS",
-          "asset_class": "india_nse",
-          "direction": "LONG",
-          "entry_date": "2026-12-20",
-          "entry_price": 2559.5,
-          "current_price": 2525.0,
-          "qty": 8.5789,
-          "notional_inr": 21957.75,
-          "entry_fees_inr": 42.25,
-          "stop_loss": 2449.87,
-          "target_price": 2751.35,
-          "entry_rsi": 62.7,
-          "current_rsi": 42.1,
-          "unrealized_pnl_inr": -295.97,
-          "pnl_pct": -1.35
-        },
-        {
-          "trade_id": "NSE_-58F201",
-          "ticker": "HINDALCO.NS",
-          "asset_class": "india_nse",
-          "direction": "LONG",
-          "entry_date": "2026-12-20",
-          "entry_price": 925.6,
-          "current_price": 921.5,
-          "qty": 23.6917,
-          "notional_inr": 21929.05,
-          "entry_fees_inr": 44.32,
-          "stop_loss": 883.22,
-          "target_price": 999.76,
-          "entry_rsi": 51.9,
-          "current_rsi": 50.4,
-          "unrealized_pnl_inr": -97.14,
-          "pnl_pct": -0.44
-        },
-        {
-          "trade_id": "NSE_-0C26A2",
-          "ticker": "DEEPAKNTR.NS",
-          "asset_class": "india_nse",
-          "direction": "LONG",
-          "entry_date": "2026-12-20",
-          "entry_price": 1646.6,
-          "current_price": 1581.8,
-          "qty": 13.3158,
-          "notional_inr": 21925.81,
-          "entry_fees_inr": 47.57,
-          "stop_loss": 1564.46,
-          "target_price": 1790.34,
-          "entry_rsi": 61.9,
-          "current_rsi": 48.2,
-          "unrealized_pnl_inr": -862.86,
-          "pnl_pct": -3.94
-        },
-        {
-          "trade_id": "NSE_-05E548",
-          "ticker": "COROMANDEL.NS",
-          "asset_class": "india_nse",
-          "direction": "LONG",
-          "entry_date": "2026-12-22",
-          "entry_price": 2025.0,
-          "current_price": 2025.0,
-          "qty": 3.4745,
-          "notional_inr": 7035.86,
-          "entry_fees_inr": 17.4,
-          "stop_loss": 1890.82,
-          "target_price": 2259.82,
-          "entry_rsi": 53.2,
-          "current_rsi": 53.2,
-          "unrealized_pnl_inr": 0.0,
-          "pnl_pct": 0.0
-        }
-      ],
-      "closed_trades": [
-        {
-          "trade_id": "NSE_-21B42A",
-          "ticker": "EIDPARRY.NS",
-          "asset_class": "india_nse",
-          "direction": "LONG",
-          "entry_date": "2026-12-20",
-          "entry_price": 666.9,
-          "current_price": 626.25,
-          "qty": 32.9231,
-          "notional_inr": 21956.4,
-          "entry_fees_inr": 43.6,
-          "stop_loss": 632.48,
-          "target_price": 727.13,
-          "entry_rsi": 53.6,
-          "current_rsi": 33.2,
-          "unrealized_pnl_inr": -1338.32,
-          "pnl_pct": -6.1,
-          "exit_date": "2026-12-22",
-          "exit_price": 626.25,
-          "exit_rsi": 33.2,
-          "exit_reason": "STOP_LOSS",
-          "exit_fees_inr": 53.18,
-          "total_fees_inr": 96.78,
-          "realized_pnl_inr": -1435.11,
-          "net_ret_pct": -6.54
-        }
-      ],
-      "equity_curve": [
-        {
-          "date": "2026-12-20",
-          "equity_inr": 99787.08
-        },
-        {
-          "date": "2026-12-21",
-          "equity_inr": 99090.86
-        },
-        {
-          "date": "2026-12-22",
-          "equity_inr": 97157.39
-        }
-      ],
-      "rank": 9,
-      "vs_benchmark_pct": -1.74
+      "rank": 6,
+      "vs_benchmark_pct": -1.81
     },
     {
       "id": "low_vol_turtle",
@@ -1749,17 +1174,17 @@
       "desc": "Targets lowest-ATR liquid assets with conservative sizing and 15-day max hold.",
       "color": "#64748B",
       "is_benchmark": false,
-      "equity_inr": 97101.67,
-      "cash_inr": 5000.0,
-      "unsettled_inr": 30053.98,
-      "deployed_inr": 62188.58,
-      "unrealized_pnl_inr": -140.89,
-      "total_return_pct": -2.9,
-      "total_fees_inr": 349.24,
+      "equity_inr": 97262.42,
+      "cash_inr": 19490.47,
+      "unsettled_inr": 0,
+      "deployed_inr": 77742.55,
+      "unrealized_pnl_inr": 29.4,
+      "total_return_pct": -2.74,
+      "total_fees_inr": 358.78,
       "win_rate_pct": 0.0,
       "sharpe_ratio": -20.03,
       "max_drawdown_pct": 1.81,
-      "open_count": 4,
+      "open_count": 5,
       "closed_count": 4,
       "learned_count": 4,
       "feature_weights": [
@@ -1816,16 +1241,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-20",
           "entry_price": 925.6,
-          "current_price": 921.5,
+          "current_price": 917.75,
           "qty": 17.0798,
           "notional_inr": 15809.04,
           "entry_fees_inr": 31.95,
           "stop_loss": 893.82,
           "target_price": 978.57,
           "entry_rsi": 51.9,
-          "current_rsi": 50.4,
-          "unrealized_pnl_inr": -70.03,
-          "pnl_pct": -0.44
+          "current_rsi": 48.9,
+          "unrealized_pnl_inr": -134.08,
+          "pnl_pct": -0.85
         },
         {
           "trade_id": "LOW_-4756F9",
@@ -1834,16 +1259,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-20",
           "entry_price": 5.68,
-          "current_price": 5.67,
+          "current_price": 5.66,
           "qty": 2725.5415,
           "notional_inr": 15476.17,
           "entry_fees_inr": 11.45,
           "stop_loss": 5.55,
           "target_price": 5.89,
           "entry_rsi": 51.0,
-          "current_rsi": 50.4,
-          "unrealized_pnl_inr": -22.08,
-          "pnl_pct": -0.14
+          "current_rsi": 49.3,
+          "unrealized_pnl_inr": -56.15,
+          "pnl_pct": -0.36
         },
         {
           "trade_id": "LOW_-DE925A",
@@ -1852,16 +1277,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-21",
           "entry_price": 90.3,
-          "current_price": 90.02,
+          "current_price": 90.3,
           "qty": 174.224,
           "notional_inr": 15732.42,
           "entry_fees_inr": 21.28,
           "stop_loss": 87.49,
           "target_price": 94.98,
           "entry_rsi": 65.2,
-          "current_rsi": 63.4,
-          "unrealized_pnl_inr": -48.78,
-          "pnl_pct": -0.31
+          "current_rsi": 64.1,
+          "unrealized_pnl_inr": 0.0,
+          "pnl_pct": 0.0
         },
         {
           "trade_id": "LOW_-7C2269",
@@ -1870,14 +1295,32 @@
           "direction": "LONG",
           "entry_date": "2026-12-22",
           "entry_price": 1581.8,
-          "current_price": 1581.8,
+          "current_price": 1604.7,
           "qty": 9.5909,
           "notional_inr": 15170.95,
           "entry_fees_inr": 32.91,
           "stop_loss": 1517.53,
           "target_price": 1688.91,
           "entry_rsi": 48.2,
-          "current_rsi": 48.2,
+          "current_rsi": 52.3,
+          "unrealized_pnl_inr": 219.63,
+          "pnl_pct": 1.45
+        },
+        {
+          "trade_id": "LOW_-727DB0",
+          "ticker": "EURHUF=X",
+          "asset_class": "fx",
+          "direction": "LONG",
+          "entry_date": "2026-12-23",
+          "entry_price": 366.84,
+          "current_price": 366.84,
+          "qty": 42.3994,
+          "notional_inr": 15553.97,
+          "entry_fees_inr": 9.54,
+          "stop_loss": 363.4,
+          "target_price": 372.58,
+          "entry_rsi": 49.9,
+          "current_rsi": 49.9,
           "unrealized_pnl_inr": 0.0,
           "pnl_pct": 0.0
         }
@@ -2000,10 +1443,643 @@
         {
           "date": "2026-12-22",
           "equity_inr": 97101.67
+        },
+        {
+          "date": "2026-12-23",
+          "equity_inr": 97262.42
+        }
+      ],
+      "rank": 7,
+      "vs_benchmark_pct": -2.03
+    },
+    {
+      "id": "bb_reversion",
+      "name": "Bollinger Snapback",
+      "tag": "Band Reversion",
+      "desc": "Buys near/below lower Bollinger Band (%B < 0.20) and exits near upper band.",
+      "color": "#14B8A6",
+      "is_benchmark": false,
+      "equity_inr": 97256.35,
+      "cash_inr": 10060.88,
+      "unsettled_inr": 0,
+      "deployed_inr": 88627.79,
+      "unrealized_pnl_inr": -1432.32,
+      "total_return_pct": -2.74,
+      "total_fees_inr": 156.5,
+      "win_rate_pct": 0.0,
+      "sharpe_ratio": 0.0,
+      "max_drawdown_pct": 1.41,
+      "open_count": 5,
+      "closed_count": 1,
+      "learned_count": 1,
+      "feature_weights": [
+        {
+          "feature": "rsi_14_norm",
+          "weight": -0.4
+        },
+        {
+          "feature": "rsi_slope",
+          "weight": 0.15
+        },
+        {
+          "feature": "macd_hist_norm",
+          "weight": 0.0
+        },
+        {
+          "feature": "ema_trend",
+          "weight": -0.15
+        },
+        {
+          "feature": "bb_pct_b_centered",
+          "weight": -0.6
+        },
+        {
+          "feature": "vol_zscore",
+          "weight": 0.1
+        },
+        {
+          "feature": "atr_pct_scaled",
+          "weight": 0.05
+        },
+        {
+          "feature": "novelty_norm",
+          "weight": 0.05
+        },
+        {
+          "feature": "anomaly_prob",
+          "weight": 0.05
+        },
+        {
+          "feature": "tech_score_norm",
+          "weight": 0.15
+        },
+        {
+          "feature": "direction_sign",
+          "weight": 0.05
+        }
+      ],
+      "open_positions": [
+        {
+          "trade_id": "BB_R-B206E7",
+          "ticker": "ZW=F",
+          "asset_class": "agri_commodity",
+          "direction": "LONG",
+          "entry_date": "2026-12-20",
+          "entry_price": 566.5,
+          "current_price": 546.75,
+          "qty": 31.7303,
+          "notional_inr": 17975.23,
+          "entry_fees_inr": 24.77,
+          "stop_loss": 543.38,
+          "target_price": 606.95,
+          "entry_rsi": 29.9,
+          "current_rsi": 41.7,
+          "unrealized_pnl_inr": -626.67,
+          "pnl_pct": -3.49
+        },
+        {
+          "trade_id": "BB_R-72340C",
+          "ticker": "WEAT",
+          "asset_class": "etf_proxy",
+          "direction": "LONG",
+          "entry_date": "2026-12-20",
+          "entry_price": 20.11,
+          "current_price": 19.99,
+          "qty": 878.8376,
+          "notional_inr": 17673.42,
+          "entry_fees_inr": 16.99,
+          "stop_loss": 19.54,
+          "target_price": 21.1,
+          "entry_rsi": 30.9,
+          "current_rsi": 32.3,
+          "unrealized_pnl_inr": -105.46,
+          "pnl_pct": -0.6
+        },
+        {
+          "trade_id": "BB_R-B9632D",
+          "ticker": "EURHUF=X",
+          "asset_class": "fx",
+          "direction": "LONG",
+          "entry_date": "2026-12-20",
+          "entry_price": 365.66,
+          "current_price": 366.84,
+          "qty": 48.3496,
+          "notional_inr": 17679.57,
+          "entry_fees_inr": 10.84,
+          "stop_loss": 362.07,
+          "target_price": 371.94,
+          "entry_rsi": 43.1,
+          "current_rsi": 49.9,
+          "unrealized_pnl_inr": 57.25,
+          "pnl_pct": 0.32
+        },
+        {
+          "trade_id": "BB_R-6000C0",
+          "ticker": "EIDPARRY.NS",
+          "asset_class": "india_nse",
+          "direction": "LONG",
+          "entry_date": "2026-12-20",
+          "entry_price": 637.95,
+          "current_price": 619.8,
+          "qty": 27.6696,
+          "notional_inr": 17651.82,
+          "entry_fees_inr": 33.59,
+          "stop_loss": 615.19,
+          "target_price": 677.77,
+          "entry_rsi": 39.0,
+          "current_rsi": 30.5,
+          "unrealized_pnl_inr": -502.2,
+          "pnl_pct": -2.85
+        },
+        {
+          "trade_id": "BB_R-FF0BF3",
+          "ticker": "CHAMBLFERT.NS",
+          "asset_class": "india_nse",
+          "direction": "LONG",
+          "entry_date": "2026-12-20",
+          "entry_price": 338.8,
+          "current_price": 333.9,
+          "qty": 52.089,
+          "notional_inr": 17647.75,
+          "entry_fees_inr": 37.67,
+          "stop_loss": 325.25,
+          "target_price": 362.51,
+          "entry_rsi": 32.3,
+          "current_rsi": 30.7,
+          "unrealized_pnl_inr": -255.24,
+          "pnl_pct": -1.45
+        }
+      ],
+      "closed_trades": [
+        {
+          "trade_id": "BB_R-6696AF",
+          "ticker": "WEAT",
+          "asset_class": "etf_proxy",
+          "direction": "LONG",
+          "entry_date": "2026-12-20",
+          "entry_price": 21.49,
+          "current_price": 20.11,
+          "qty": 836.8318,
+          "notional_inr": 17983.52,
+          "entry_fees_inr": 16.48,
+          "stop_loss": 20.86,
+          "target_price": 22.59,
+          "entry_rsi": 37.2,
+          "current_rsi": 30.9,
+          "unrealized_pnl_inr": -1154.83,
+          "pnl_pct": -6.42,
+          "exit_date": "2026-12-20",
+          "exit_price": 20.11,
+          "exit_rsi": 30.9,
+          "exit_reason": "STOP_LOSS",
+          "exit_fees_inr": 16.16,
+          "total_fees_inr": 32.64,
+          "realized_pnl_inr": -1187.47,
+          "net_ret_pct": -6.6
+        }
+      ],
+      "equity_curve": [
+        {
+          "date": "2026-12-20",
+          "equity_inr": 98181.04
+        },
+        {
+          "date": "2026-12-21",
+          "equity_inr": 98649.21
+        },
+        {
+          "date": "2026-12-22",
+          "equity_inr": 97553.43
+        },
+        {
+          "date": "2026-12-23",
+          "equity_inr": 97256.35
+        }
+      ],
+      "rank": 8,
+      "vs_benchmark_pct": -2.03
+    },
+    {
+      "id": "nse_only",
+      "name": "India NSE CNC Only",
+      "tag": "Long-Only Equities",
+      "desc": "Only trades Indian NSE stocks under strict CNC delivery, STT, DP & T+1 rules.",
+      "color": "#10B981",
+      "is_benchmark": false,
+      "equity_inr": 97244.11,
+      "cash_inr": 25564.89,
+      "unsettled_inr": 0,
+      "deployed_inr": 72848.47,
+      "unrealized_pnl_inr": -1169.25,
+      "total_return_pct": -2.76,
+      "total_fees_inr": 248.32,
+      "win_rate_pct": 0.0,
+      "sharpe_ratio": 0.0,
+      "max_drawdown_pct": 2.64,
+      "open_count": 4,
+      "closed_count": 1,
+      "learned_count": 1,
+      "feature_weights": [
+        {
+          "feature": "rsi_14_norm",
+          "weight": -0.15
+        },
+        {
+          "feature": "rsi_slope",
+          "weight": 0.2
+        },
+        {
+          "feature": "macd_hist_norm",
+          "weight": 0.2
+        },
+        {
+          "feature": "ema_trend",
+          "weight": 0.28
+        },
+        {
+          "feature": "bb_pct_b_centered",
+          "weight": -0.1
+        },
+        {
+          "feature": "vol_zscore",
+          "weight": 0.1
+        },
+        {
+          "feature": "atr_pct_scaled",
+          "weight": -0.08
+        },
+        {
+          "feature": "novelty_norm",
+          "weight": 0.15
+        },
+        {
+          "feature": "anomaly_prob",
+          "weight": 0.15
+        },
+        {
+          "feature": "tech_score_norm",
+          "weight": 0.25
+        },
+        {
+          "feature": "direction_sign",
+          "weight": 0.15
+        }
+      ],
+      "open_positions": [
+        {
+          "trade_id": "NSE_-00687B",
+          "ticker": "SRF.NS",
+          "asset_class": "india_nse",
+          "direction": "LONG",
+          "entry_date": "2026-12-20",
+          "entry_price": 2559.5,
+          "current_price": 2488.9,
+          "qty": 8.5789,
+          "notional_inr": 21957.75,
+          "entry_fees_inr": 42.25,
+          "stop_loss": 2449.87,
+          "target_price": 2751.35,
+          "entry_rsi": 62.7,
+          "current_rsi": 38.9,
+          "unrealized_pnl_inr": -605.67,
+          "pnl_pct": -2.76
+        },
+        {
+          "trade_id": "NSE_-58F201",
+          "ticker": "HINDALCO.NS",
+          "asset_class": "india_nse",
+          "direction": "LONG",
+          "entry_date": "2026-12-20",
+          "entry_price": 925.6,
+          "current_price": 917.75,
+          "qty": 23.6917,
+          "notional_inr": 21929.05,
+          "entry_fees_inr": 44.32,
+          "stop_loss": 883.22,
+          "target_price": 999.76,
+          "entry_rsi": 51.9,
+          "current_rsi": 48.9,
+          "unrealized_pnl_inr": -185.98,
+          "pnl_pct": -0.85
+        },
+        {
+          "trade_id": "NSE_-0C26A2",
+          "ticker": "DEEPAKNTR.NS",
+          "asset_class": "india_nse",
+          "direction": "LONG",
+          "entry_date": "2026-12-20",
+          "entry_price": 1646.6,
+          "current_price": 1604.7,
+          "qty": 13.3158,
+          "notional_inr": 21925.81,
+          "entry_fees_inr": 47.57,
+          "stop_loss": 1564.46,
+          "target_price": 1790.34,
+          "entry_rsi": 61.9,
+          "current_rsi": 52.3,
+          "unrealized_pnl_inr": -557.93,
+          "pnl_pct": -2.54
+        },
+        {
+          "trade_id": "NSE_-05E548",
+          "ticker": "COROMANDEL.NS",
+          "asset_class": "india_nse",
+          "direction": "LONG",
+          "entry_date": "2026-12-22",
+          "entry_price": 2025.0,
+          "current_price": 2076.9,
+          "qty": 3.4745,
+          "notional_inr": 7035.86,
+          "entry_fees_inr": 17.4,
+          "stop_loss": 1890.82,
+          "target_price": 2259.82,
+          "entry_rsi": 53.2,
+          "current_rsi": 58.1,
+          "unrealized_pnl_inr": 180.33,
+          "pnl_pct": 2.56
+        }
+      ],
+      "closed_trades": [
+        {
+          "trade_id": "NSE_-21B42A",
+          "ticker": "EIDPARRY.NS",
+          "asset_class": "india_nse",
+          "direction": "LONG",
+          "entry_date": "2026-12-20",
+          "entry_price": 666.9,
+          "current_price": 626.25,
+          "qty": 32.9231,
+          "notional_inr": 21956.4,
+          "entry_fees_inr": 43.6,
+          "stop_loss": 632.48,
+          "target_price": 727.13,
+          "entry_rsi": 53.6,
+          "current_rsi": 33.2,
+          "unrealized_pnl_inr": -1338.32,
+          "pnl_pct": -6.1,
+          "exit_date": "2026-12-22",
+          "exit_price": 626.25,
+          "exit_rsi": 33.2,
+          "exit_reason": "STOP_LOSS",
+          "exit_fees_inr": 53.18,
+          "total_fees_inr": 96.78,
+          "realized_pnl_inr": -1435.11,
+          "net_ret_pct": -6.54
+        }
+      ],
+      "equity_curve": [
+        {
+          "date": "2026-12-20",
+          "equity_inr": 99787.08
+        },
+        {
+          "date": "2026-12-21",
+          "equity_inr": 99090.86
+        },
+        {
+          "date": "2026-12-22",
+          "equity_inr": 97157.39
+        },
+        {
+          "date": "2026-12-23",
+          "equity_inr": 97244.11
+        }
+      ],
+      "rank": 9,
+      "vs_benchmark_pct": -2.05
+    },
+    {
+      "id": "rsi_swing",
+      "name": "RSI Momentum Swing",
+      "tag": "Mid-RSI Turning Up",
+      "desc": "Buys RSI 40-62 with rising momentum slope and rides until RSI > 72.",
+      "color": "#0EA5E9",
+      "is_benchmark": false,
+      "equity_inr": 96971.74,
+      "cash_inr": 5000.0,
+      "unsettled_inr": 0,
+      "deployed_inr": 93235.37,
+      "unrealized_pnl_inr": -1263.63,
+      "total_return_pct": -3.03,
+      "total_fees_inr": 256.11,
+      "win_rate_pct": 0.0,
+      "sharpe_ratio": -13.89,
+      "max_drawdown_pct": 2.83,
+      "open_count": 5,
+      "closed_count": 2,
+      "learned_count": 2,
+      "feature_weights": [
+        {
+          "feature": "rsi_14_norm",
+          "weight": 0.1
+        },
+        {
+          "feature": "rsi_slope",
+          "weight": 0.45
+        },
+        {
+          "feature": "macd_hist_norm",
+          "weight": 0.25
+        },
+        {
+          "feature": "ema_trend",
+          "weight": 0.3
+        },
+        {
+          "feature": "bb_pct_b_centered",
+          "weight": 0.0
+        },
+        {
+          "feature": "vol_zscore",
+          "weight": 0.12
+        },
+        {
+          "feature": "atr_pct_scaled",
+          "weight": -0.05
+        },
+        {
+          "feature": "novelty_norm",
+          "weight": 0.08
+        },
+        {
+          "feature": "anomaly_prob",
+          "weight": 0.08
+        },
+        {
+          "feature": "tech_score_norm",
+          "weight": 0.22
+        },
+        {
+          "feature": "direction_sign",
+          "weight": 0.05
+        }
+      ],
+      "open_positions": [
+        {
+          "trade_id": "RSI_-91B1BB",
+          "ticker": "SRF.NS",
+          "asset_class": "india_nse",
+          "direction": "LONG",
+          "entry_date": "2026-12-20",
+          "entry_price": 2559.5,
+          "current_price": 2488.9,
+          "qty": 7.799,
+          "notional_inr": 19961.59,
+          "entry_fees_inr": 38.41,
+          "stop_loss": 2449.87,
+          "target_price": 2751.35,
+          "entry_rsi": 62.7,
+          "current_rsi": 38.9,
+          "unrealized_pnl_inr": -550.61,
+          "pnl_pct": -2.76
+        },
+        {
+          "trade_id": "RSI_-E93BDD",
+          "ticker": "DEEPAKNTR.NS",
+          "asset_class": "india_nse",
+          "direction": "LONG",
+          "entry_date": "2026-12-20",
+          "entry_price": 1646.6,
+          "current_price": 1604.7,
+          "qty": 12.1066,
+          "notional_inr": 19934.75,
+          "entry_fees_inr": 43.25,
+          "stop_loss": 1564.46,
+          "target_price": 1790.34,
+          "entry_rsi": 61.9,
+          "current_rsi": 52.3,
+          "unrealized_pnl_inr": -507.27,
+          "pnl_pct": -2.54
+        },
+        {
+          "trade_id": "RSI_-546470",
+          "ticker": "HINDALCO.NS",
+          "asset_class": "india_nse",
+          "direction": "LONG",
+          "entry_date": "2026-12-20",
+          "entry_price": 925.6,
+          "current_price": 917.75,
+          "qty": 21.5403,
+          "notional_inr": 19937.69,
+          "entry_fees_inr": 40.3,
+          "stop_loss": 883.22,
+          "target_price": 999.76,
+          "entry_rsi": 51.9,
+          "current_rsi": 48.9,
+          "unrealized_pnl_inr": -169.09,
+          "pnl_pct": -0.85
+        },
+        {
+          "trade_id": "RSI_-0A85F1",
+          "ticker": "LE=F",
+          "asset_class": "agri_commodity",
+          "direction": "LONG",
+          "entry_date": "2026-12-21",
+          "entry_price": 220.8,
+          "current_price": 220.25,
+          "qty": 66.6614,
+          "notional_inr": 14718.84,
+          "entry_fees_inr": 13.47,
+          "stop_loss": 215.14,
+          "target_price": 230.71,
+          "entry_rsi": 53.7,
+          "current_rsi": 52.1,
+          "unrealized_pnl_inr": -36.66,
+          "pnl_pct": -0.25
+        },
+        {
+          "trade_id": "RSI_-379A0A",
+          "ticker": "EURHUF=X",
+          "asset_class": "fx",
+          "direction": "LONG",
+          "entry_date": "2026-12-23",
+          "entry_price": 366.84,
+          "current_price": 366.84,
+          "qty": 50.9276,
+          "notional_inr": 18682.5,
+          "entry_fees_inr": 11.46,
+          "stop_loss": 362.26,
+          "target_price": 374.87,
+          "entry_rsi": 49.9,
+          "current_rsi": 49.9,
+          "unrealized_pnl_inr": 0.0,
+          "pnl_pct": 0.0
+        }
+      ],
+      "closed_trades": [
+        {
+          "trade_id": "RSI_-E5C6CA",
+          "ticker": "EIDPARRY.NS",
+          "asset_class": "india_nse",
+          "direction": "LONG",
+          "entry_date": "2026-12-20",
+          "entry_price": 666.9,
+          "current_price": 626.25,
+          "qty": 29.9301,
+          "notional_inr": 19960.36,
+          "entry_fees_inr": 39.64,
+          "stop_loss": 632.48,
+          "target_price": 727.13,
+          "entry_rsi": 53.6,
+          "current_rsi": 33.2,
+          "unrealized_pnl_inr": -1216.66,
+          "pnl_pct": -6.1,
+          "exit_date": "2026-12-22",
+          "exit_price": 626.25,
+          "exit_rsi": 33.2,
+          "exit_reason": "STOP_LOSS",
+          "exit_fees_inr": 49.74,
+          "total_fees_inr": 89.38,
+          "realized_pnl_inr": -1306.04,
+          "net_ret_pct": -6.54
+        },
+        {
+          "trade_id": "RSI_-F15E15",
+          "ticker": "DBA",
+          "asset_class": "etf_proxy",
+          "direction": "LONG",
+          "entry_date": "2026-12-20",
+          "entry_price": 26.24,
+          "current_price": 25.73,
+          "qty": 572.9418,
+          "notional_inr": 15033.99,
+          "entry_fees_inr": 10.02,
+          "stop_loss": 25.79,
+          "target_price": 27.04,
+          "entry_rsi": 45.9,
+          "current_rsi": 35.8,
+          "unrealized_pnl_inr": -291.86,
+          "pnl_pct": -1.94,
+          "exit_date": "2026-12-21",
+          "exit_price": 25.73,
+          "exit_rsi": 35.8,
+          "exit_reason": "STOP_LOSS",
+          "exit_fees_inr": 9.82,
+          "total_fees_inr": 19.84,
+          "realized_pnl_inr": -311.7,
+          "net_ret_pct": -2.07
+        }
+      ],
+      "equity_curve": [
+        {
+          "date": "2026-12-20",
+          "equity_inr": 99796.39
+        },
+        {
+          "date": "2026-12-21",
+          "equity_inr": 98848.29
+        },
+        {
+          "date": "2026-12-22",
+          "equity_inr": 97361.58
+        },
+        {
+          "date": "2026-12-23",
+          "equity_inr": 96971.74
         }
       ],
       "rank": 10,
-      "vs_benchmark_pct": -1.8
+      "vs_benchmark_pct": -2.32
     },
     {
       "id": "ncm_hybrid",
@@ -2012,12 +2088,12 @@
       "desc": "Combines macro shock news, RSI/MACD/EMA alignment, and Ridge online learning.",
       "color": "#4F46E5",
       "is_benchmark": false,
-      "equity_inr": 96552.74,
+      "equity_inr": 96852.02,
       "cash_inr": 5000.0,
       "unsettled_inr": 0,
       "deployed_inr": 93740.19,
-      "unrealized_pnl_inr": -2187.45,
-      "total_return_pct": -3.45,
+      "unrealized_pnl_inr": -1888.17,
+      "total_return_pct": -3.15,
       "total_fees_inr": 266.14,
       "win_rate_pct": 0.0,
       "sharpe_ratio": 0.0,
@@ -2079,16 +2155,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-20",
           "entry_price": 2559.5,
-          "current_price": 2525.0,
+          "current_price": 2488.9,
           "qty": 7.799,
           "notional_inr": 19961.59,
           "entry_fees_inr": 38.41,
           "stop_loss": 2460.83,
           "target_price": 2734.91,
           "entry_rsi": 62.7,
-          "current_rsi": 42.1,
-          "unrealized_pnl_inr": -269.07,
-          "pnl_pct": -1.35
+          "current_rsi": 38.9,
+          "unrealized_pnl_inr": -550.61,
+          "pnl_pct": -2.76
         },
         {
           "trade_id": "NCM_-900621",
@@ -2097,16 +2173,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-20",
           "entry_price": 925.6,
-          "current_price": 921.5,
+          "current_price": 917.75,
           "qty": 21.5403,
           "notional_inr": 19937.69,
           "entry_fees_inr": 40.3,
           "stop_loss": 887.46,
           "target_price": 993.4,
           "entry_rsi": 51.9,
-          "current_rsi": 50.4,
-          "unrealized_pnl_inr": -88.32,
-          "pnl_pct": -0.44
+          "current_rsi": 48.9,
+          "unrealized_pnl_inr": -169.09,
+          "pnl_pct": -0.85
         },
         {
           "trade_id": "NCM_-4117FB",
@@ -2115,16 +2191,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-20",
           "entry_price": 1646.6,
-          "current_price": 1581.8,
+          "current_price": 1604.7,
           "qty": 12.1066,
           "notional_inr": 19934.75,
           "entry_fees_inr": 43.25,
           "stop_loss": 1572.67,
           "target_price": 1778.02,
           "entry_rsi": 61.9,
-          "current_rsi": 48.2,
-          "unrealized_pnl_inr": -784.51,
-          "pnl_pct": -3.94
+          "current_rsi": 52.3,
+          "unrealized_pnl_inr": -507.27,
+          "pnl_pct": -2.54
         },
         {
           "trade_id": "NCM_-B6A584",
@@ -2133,16 +2209,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-20",
           "entry_price": 2120.0,
-          "current_price": 2025.0,
+          "current_price": 2076.9,
           "qty": 7.0787,
           "notional_inr": 15006.91,
           "entry_fees_inr": 37.11,
           "stop_loss": 1996.91,
           "target_price": 2338.83,
           "entry_rsi": 65.6,
-          "current_rsi": 53.2,
-          "unrealized_pnl_inr": -672.48,
-          "pnl_pct": -4.48
+          "current_rsi": 58.1,
+          "unrealized_pnl_inr": -305.09,
+          "pnl_pct": -2.03
         },
         {
           "trade_id": "NCM_-77D5AC",
@@ -2151,16 +2227,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-22",
           "entry_price": 557.25,
-          "current_price": 546.25,
+          "current_price": 546.75,
           "qty": 33.9152,
           "notional_inr": 18899.25,
           "entry_fees_inr": 18.91,
           "stop_loss": 535.14,
           "target_price": 596.55,
           "entry_rsi": 46.1,
-          "current_rsi": 41.6,
-          "unrealized_pnl_inr": -373.07,
-          "pnl_pct": -1.97
+          "current_rsi": 41.7,
+          "unrealized_pnl_inr": -356.11,
+          "pnl_pct": -1.88
         }
       ],
       "closed_trades": [
@@ -2203,10 +2279,14 @@
         {
           "date": "2026-12-22",
           "equity_inr": 96552.74
+        },
+        {
+          "date": "2026-12-23",
+          "equity_inr": 96852.02
         }
       ],
       "rank": 11,
-      "vs_benchmark_pct": -2.35
+      "vs_benchmark_pct": -2.44
     },
     {
       "id": "sgd_learner",
@@ -2215,12 +2295,12 @@
       "desc": "Aggressive online Ridge adaptation weighting its own recent trade outcomes heavily.",
       "color": "#EC4899",
       "is_benchmark": false,
-      "equity_inr": 96552.74,
+      "equity_inr": 96852.02,
       "cash_inr": 5000.0,
       "unsettled_inr": 0,
       "deployed_inr": 93740.19,
-      "unrealized_pnl_inr": -2187.45,
-      "total_return_pct": -3.45,
+      "unrealized_pnl_inr": -1888.17,
+      "total_return_pct": -3.15,
       "total_fees_inr": 266.14,
       "win_rate_pct": 0.0,
       "sharpe_ratio": 0.0,
@@ -2282,16 +2362,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-20",
           "entry_price": 2559.5,
-          "current_price": 2525.0,
+          "current_price": 2488.9,
           "qty": 7.799,
           "notional_inr": 19961.59,
           "entry_fees_inr": 38.41,
           "stop_loss": 2466.32,
           "target_price": 2734.91,
           "entry_rsi": 62.7,
-          "current_rsi": 42.1,
-          "unrealized_pnl_inr": -269.07,
-          "pnl_pct": -1.35
+          "current_rsi": 38.9,
+          "unrealized_pnl_inr": -550.61,
+          "pnl_pct": -2.76
         },
         {
           "trade_id": "SGD_-C9C282",
@@ -2300,16 +2380,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-20",
           "entry_price": 925.6,
-          "current_price": 921.5,
+          "current_price": 917.75,
           "qty": 21.5403,
           "notional_inr": 19937.69,
           "entry_fees_inr": 40.3,
           "stop_loss": 889.58,
           "target_price": 993.4,
           "entry_rsi": 51.9,
-          "current_rsi": 50.4,
-          "unrealized_pnl_inr": -88.32,
-          "pnl_pct": -0.44
+          "current_rsi": 48.9,
+          "unrealized_pnl_inr": -169.09,
+          "pnl_pct": -0.85
         },
         {
           "trade_id": "SGD_-D4D3BE",
@@ -2318,16 +2398,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-20",
           "entry_price": 1646.6,
-          "current_price": 1581.8,
+          "current_price": 1604.7,
           "qty": 12.1066,
           "notional_inr": 19934.75,
           "entry_fees_inr": 43.25,
           "stop_loss": 1576.78,
           "target_price": 1778.02,
           "entry_rsi": 61.9,
-          "current_rsi": 48.2,
-          "unrealized_pnl_inr": -784.51,
-          "pnl_pct": -3.94
+          "current_rsi": 52.3,
+          "unrealized_pnl_inr": -507.27,
+          "pnl_pct": -2.54
         },
         {
           "trade_id": "SGD_-DC6501",
@@ -2336,16 +2416,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-20",
           "entry_price": 2120.0,
-          "current_price": 2025.0,
+          "current_price": 2076.9,
           "qty": 7.0787,
           "notional_inr": 15006.91,
           "entry_fees_inr": 37.11,
           "stop_loss": 2003.75,
           "target_price": 2338.83,
           "entry_rsi": 65.6,
-          "current_rsi": 53.2,
-          "unrealized_pnl_inr": -672.48,
-          "pnl_pct": -4.48
+          "current_rsi": 58.1,
+          "unrealized_pnl_inr": -305.09,
+          "pnl_pct": -2.03
         },
         {
           "trade_id": "SGD_-015C83",
@@ -2354,16 +2434,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-22",
           "entry_price": 557.25,
-          "current_price": 546.25,
+          "current_price": 546.75,
           "qty": 33.9152,
           "notional_inr": 18899.25,
           "entry_fees_inr": 18.91,
           "stop_loss": 536.37,
           "target_price": 596.55,
           "entry_rsi": 46.1,
-          "current_rsi": 41.6,
-          "unrealized_pnl_inr": -373.07,
-          "pnl_pct": -1.97
+          "current_rsi": 41.7,
+          "unrealized_pnl_inr": -356.11,
+          "pnl_pct": -1.88
         }
       ],
       "closed_trades": [
@@ -2406,10 +2486,14 @@
         {
           "date": "2026-12-22",
           "equity_inr": 96552.74
+        },
+        {
+          "date": "2026-12-23",
+          "equity_inr": 96852.02
         }
       ],
       "rank": 12,
-      "vs_benchmark_pct": -2.35
+      "vs_benchmark_pct": -2.44
     }
   ]
 }
