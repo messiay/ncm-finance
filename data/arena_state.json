@@ -1,7 +1,7 @@
 {
   "genesis_date": "2026-12-20",
-  "total_cycles": 13,
-  "last_updated_ist": "2026-12-24 16:50 IST",
+  "total_cycles": 14,
+  "last_updated_ist": "2026-12-24 20:08 IST",
   "agents": {
     "ncm_hybrid": {
       "id": "ncm_hybrid",
@@ -380,16 +380,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-20",
           "entry_price": 92.99,
-          "current_price": 92.92,
+          "current_price": 92.83,
           "qty": 236.4211,
           "notional_inr": 21984.8,
           "entry_fees_inr": 15.2,
           "stop_loss": 91.91,
           "target_price": 94.87,
           "entry_rsi": 40.6,
-          "current_rsi": 51.6,
-          "unrealized_pnl_inr": -16.55,
-          "pnl_pct": -0.08,
+          "current_rsi": 50.2,
+          "unrealized_pnl_inr": -38.54,
+          "pnl_pct": -0.18,
           "features": [
             -0.3747999999999999,
             0.5820000000000001,
@@ -411,16 +411,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-20",
           "entry_price": 20.11,
-          "current_price": 20.3,
+          "current_price": 20.19,
           "qty": 1083.858,
           "notional_inr": 21796.38,
           "entry_fees_inr": 20.95,
           "stop_loss": 19.58,
           "target_price": 21.03,
           "entry_rsi": 30.9,
-          "current_rsi": 38.0,
-          "unrealized_pnl_inr": 205.93,
-          "pnl_pct": 0.94,
+          "current_rsi": 36.2,
+          "unrealized_pnl_inr": 86.71,
+          "pnl_pct": 0.4,
           "features": [
             -0.7656000000000001,
             0.074,
@@ -502,7 +502,7 @@
         },
         {
           "date": "2026-12-24",
-          "equity_inr": 99350.63
+          "equity_inr": 99209.42
         }
       ]
     },
@@ -623,16 +623,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-23",
           "entry_price": 366.84,
-          "current_price": 365.74,
+          "current_price": 365.33,
           "qty": 50.9276,
           "notional_inr": 18682.5,
           "entry_fees_inr": 11.46,
           "stop_loss": 362.26,
           "target_price": 374.87,
           "entry_rsi": 49.9,
-          "current_rsi": 45.1,
-          "unrealized_pnl_inr": -56.27,
-          "pnl_pct": -0.3,
+          "current_rsi": 43.6,
+          "unrealized_pnl_inr": -77.0,
+          "pnl_pct": -0.41,
           "features": [
             -0.005200000000000102,
             0.46399999999999997,
@@ -856,7 +856,7 @@
         },
         {
           "date": "2026-12-24",
-          "equity_inr": 95980.25
+          "equity_inr": 95959.52
         }
       ]
     },
@@ -884,16 +884,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-20",
           "entry_price": 370.66,
-          "current_price": 365.74,
+          "current_price": 365.33,
           "qty": 53.92,
           "notional_inr": 19986.0,
           "entry_fees_inr": 14.0,
           "stop_loss": 363.17,
           "target_price": 384.95,
           "entry_rsi": 62.6,
-          "current_rsi": 45.1,
-          "unrealized_pnl_inr": -265.56,
-          "pnl_pct": -1.33,
+          "current_rsi": 43.6,
+          "unrealized_pnl_inr": -287.5,
+          "pnl_pct": -1.44,
           "features": [
             0.5024000000000001,
             0.404,
@@ -1096,7 +1096,7 @@
         },
         {
           "date": "2026-12-24",
-          "equity_inr": 97022.78
+          "equity_inr": 97000.84
         }
       ]
     },
@@ -1150,16 +1150,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-20",
           "entry_price": 20.11,
-          "current_price": 20.3,
+          "current_price": 20.19,
           "qty": 878.8376,
           "notional_inr": 17673.42,
           "entry_fees_inr": 16.99,
           "stop_loss": 19.54,
           "target_price": 21.1,
           "entry_rsi": 30.9,
-          "current_rsi": 38.0,
-          "unrealized_pnl_inr": 166.98,
-          "pnl_pct": 0.94,
+          "current_rsi": 36.2,
+          "unrealized_pnl_inr": 70.31,
+          "pnl_pct": 0.4,
           "features": [
             -0.7656000000000001,
             0.074,
@@ -1181,16 +1181,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-20",
           "entry_price": 365.66,
-          "current_price": 365.74,
+          "current_price": 365.33,
           "qty": 48.3496,
           "notional_inr": 17679.57,
           "entry_fees_inr": 10.84,
           "stop_loss": 362.07,
           "target_price": 371.94,
           "entry_rsi": 43.1,
-          "current_rsi": 45.1,
-          "unrealized_pnl_inr": 3.63,
-          "pnl_pct": 0.02,
+          "current_rsi": 43.6,
+          "unrealized_pnl_inr": -16.05,
+          "pnl_pct": -0.09,
           "features": [
             -0.2756,
             -0.43200000000000005,
@@ -1362,7 +1362,7 @@
         },
         {
           "date": "2026-12-24",
-          "equity_inr": 97796.7
+          "equity_inr": 97680.35
         }
       ]
     },
@@ -1483,16 +1483,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-24",
           "entry_price": 92.92,
-          "current_price": 92.92,
+          "current_price": 92.83,
           "qty": 203.4714,
           "notional_inr": 18906.56,
           "entry_fees_inr": 11.6,
           "stop_loss": 91.92,
           "target_price": 94.8,
           "entry_rsi": 51.6,
-          "current_rsi": 51.6,
-          "unrealized_pnl_inr": 0.0,
-          "pnl_pct": 0.0,
+          "current_rsi": 50.2,
+          "unrealized_pnl_inr": -18.92,
+          "pnl_pct": -0.1,
           "features": [
             0.0652000000000001,
             0.6839999999999999,
@@ -1659,7 +1659,7 @@
         },
         {
           "date": "2026-12-24",
-          "equity_inr": 96753.23
+          "equity_inr": 96734.31
         }
       ]
     },
@@ -1979,16 +1979,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-20",
           "entry_price": 370.66,
-          "current_price": 365.74,
+          "current_price": 365.33,
           "qty": 53.92,
           "notional_inr": 19986.0,
           "entry_fees_inr": 14.0,
           "stop_loss": 364.19,
           "target_price": 382.91,
           "entry_rsi": 62.6,
-          "current_rsi": 45.1,
-          "unrealized_pnl_inr": -265.56,
-          "pnl_pct": -1.33,
+          "current_rsi": 43.6,
+          "unrealized_pnl_inr": -287.5,
+          "pnl_pct": -1.44,
           "features": [
             0.5024000000000001,
             0.404,
@@ -2072,16 +2072,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-20",
           "entry_price": 92.3,
-          "current_price": 92.92,
+          "current_price": 92.83,
           "qty": 162.5842,
           "notional_inr": 15005.71,
           "entry_fees_inr": 9.2,
           "stop_loss": 91.16,
           "target_price": 94.45,
           "entry_rsi": 41.8,
-          "current_rsi": 51.6,
-          "unrealized_pnl_inr": 100.8,
-          "pnl_pct": 0.67,
+          "current_rsi": 50.2,
+          "unrealized_pnl_inr": 85.68,
+          "pnl_pct": 0.57,
           "features": [
             -0.3280000000000001,
             0.3,
@@ -2279,7 +2279,7 @@
         },
         {
           "date": "2026-12-24",
-          "equity_inr": 98385.7
+          "equity_inr": 98348.64
         }
       ]
     },
@@ -2340,9 +2340,9 @@
           "stop_loss": 5.55,
           "target_price": 5.89,
           "entry_rsi": 51.0,
-          "current_rsi": 48.5,
-          "unrealized_pnl_inr": -80.68,
-          "pnl_pct": -0.52,
+          "current_rsi": 48.2,
+          "unrealized_pnl_inr": -88.85,
+          "pnl_pct": -0.57,
           "features": [
             0.03840000000000003,
             -0.666,
@@ -2426,16 +2426,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-23",
           "entry_price": 366.84,
-          "current_price": 365.74,
+          "current_price": 365.33,
           "qty": 42.3994,
           "notional_inr": 15553.97,
           "entry_fees_inr": 9.54,
           "stop_loss": 363.4,
           "target_price": 372.58,
           "entry_rsi": 49.9,
-          "current_rsi": 45.1,
-          "unrealized_pnl_inr": -46.85,
-          "pnl_pct": -0.3,
+          "current_rsi": 43.6,
+          "unrealized_pnl_inr": -64.11,
+          "pnl_pct": -0.41,
           "features": [
             -0.005200000000000102,
             0.46399999999999997,
@@ -2716,7 +2716,7 @@
         },
         {
           "date": "2026-12-24",
-          "equity_inr": 96670.43
+          "equity_inr": 96645.0
         }
       ]
     },
@@ -3104,9 +3104,9 @@
           "stop_loss": 5.46,
           "target_price": 6.02,
           "entry_rsi": 53.7,
-          "current_rsi": 48.5,
-          "unrealized_pnl_inr": 1.27,
-          "pnl_pct": 0.01,
+          "current_rsi": 48.2,
+          "unrealized_pnl_inr": -8.27,
+          "pnl_pct": -0.05,
           "features": [
             0.14840000000000003,
             -1.9899999999999998,
@@ -3219,7 +3219,7 @@
         },
         {
           "date": "2026-12-24",
-          "equity_inr": 99184.36
+          "equity_inr": 99174.82
         }
       ]
     },
@@ -3397,16 +3397,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-20",
           "entry_price": 21.49,
-          "current_price": 20.3,
+          "current_price": 20.19,
           "qty": 558.3993,
           "notional_inr": 12000.0,
           "entry_fees_inr": 0.0,
           "stop_loss": -17.48,
           "target_price": 60.46,
           "entry_rsi": 37.2,
-          "current_rsi": 38.0,
-          "unrealized_pnl_inr": -664.5,
-          "pnl_pct": -5.54,
+          "current_rsi": 36.2,
+          "unrealized_pnl_inr": -725.92,
+          "pnl_pct": -6.05,
           "features": [
             -0.5104,
             0.11000000000000001,
@@ -3428,16 +3428,16 @@
           "direction": "LONG",
           "entry_date": "2026-12-20",
           "entry_price": 26.75,
-          "current_price": 25.83,
+          "current_price": 25.81,
           "qty": 448.5981,
           "notional_inr": 12000.0,
           "entry_fees_inr": 0.0,
           "stop_loss": 1.57,
           "target_price": 51.93,
           "entry_rsi": 47.9,
-          "current_rsi": 40.3,
-          "unrealized_pnl_inr": -412.71,
-          "pnl_pct": -3.44,
+          "current_rsi": 39.9,
+          "unrealized_pnl_inr": -421.68,
+          "pnl_pct": -3.51,
           "features": [
             -0.08240000000000008,
             1.056,
@@ -3519,7 +3519,7 @@
         },
         {
           "date": "2026-12-24",
-          "equity_inr": 99565.81
+          "equity_inr": 99495.42
         }
       ]
     }
