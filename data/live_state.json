@@ -1,13 +1,13 @@
 {
-  "generated_at_ist": "2026-12-25 16:56 IST",
+  "generated_at_ist": "2026-12-25 20:00 IST",
   "bot": {
     "genesis_date": "2026-12-20",
     "day_number": 6,
-    "total_cycles": 17,
+    "total_cycles": 18,
     "total_taxes_paid_inr": 422.26,
     "unsettled_cash_inr": 0.0,
-    "last_cycle_at": "2026-12-25 11:26:50",
-    "last_cycle_note": "Opened 0, Closed 0, Settled \u20b918,884",
+    "last_cycle_at": "2026-12-25 14:30:51",
+    "last_cycle_note": "Opened 0, Closed 0, Settled \u20b90",
     "indian_market_open": false
   },
   "rules": {
@@ -938,15 +938,15 @@
       "ticker": "USDBRL=X",
       "name": "USD/BRL FX",
       "asset_class": "fx",
-      "price": 5.642,
-      "rsi_14": 47.59,
+      "price": 5.6474,
+      "rsi_14": 48.15,
       "rsi_regime": "45-55 (Neutral)",
-      "macd_hist_norm": -0.359,
+      "macd_hist_norm": -0.352,
       "ema_trend": -0.34,
       "atr_pct": 1.19,
-      "bb_pct_b": 0.345,
-      "ret_1d_pct": -0.06,
-      "ret_5d_pct": -0.64,
+      "bb_pct_b": 0.365,
+      "ret_1d_pct": 0.04,
+      "ret_5d_pct": -0.54,
       "is_liquid": true
     }
   ],
