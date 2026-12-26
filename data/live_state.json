@@ -1,12 +1,12 @@
 {
-  "generated_at_ist": "2026-12-25 22:44 IST",
+  "generated_at_ist": "2026-12-26 10:35 IST",
   "bot": {
     "genesis_date": "2026-12-20",
-    "day_number": 6,
-    "total_cycles": 19,
+    "day_number": 7,
+    "total_cycles": 20,
     "total_taxes_paid_inr": 422.26,
     "unsettled_cash_inr": 0.0,
-    "last_cycle_at": "2026-12-25 17:14:41",
+    "last_cycle_at": "2026-12-26 05:05:02",
     "last_cycle_note": "Opened 0, Closed 0, Settled \u20b90",
     "indian_market_open": false
   },
@@ -549,6 +549,14 @@
         "unrealized_pnl_inr": -830.96,
         "realized_pnl_inr": -2286.97,
         "drawdown_pct": 3.25
+      },
+      {
+        "date": "2026-12-26",
+        "equity_inr": 96752.41,
+        "cash_inr": 23884.4,
+        "unrealized_pnl_inr": -830.96,
+        "realized_pnl_inr": -2286.97,
+        "drawdown_pct": 3.25
       }
     ]
   },
@@ -924,29 +932,29 @@
       "name": "USD/INR FX",
       "asset_class": "fx",
       "price": 92.93,
-      "rsi_14": 52.59,
+      "rsi_14": 53.11,
       "rsi_regime": "45-55 (Neutral)",
-      "macd_hist_norm": 0.147,
+      "macd_hist_norm": 0.155,
       "ema_trend": -0.32,
-      "atr_pct": 0.56,
-      "bb_pct_b": 0.859,
-      "ret_1d_pct": 0.09,
-      "ret_5d_pct": 0.69,
+      "atr_pct": 0.52,
+      "bb_pct_b": 0.821,
+      "ret_1d_pct": 0.0,
+      "ret_5d_pct": 0.68,
       "is_liquid": true
     },
     {
       "ticker": "USDBRL=X",
       "name": "USD/BRL FX",
       "asset_class": "fx",
-      "price": 5.6474,
-      "rsi_14": 48.15,
+      "price": 5.6487,
+      "rsi_14": 49.03,
       "rsi_regime": "45-55 (Neutral)",
-      "macd_hist_norm": -0.352,
+      "macd_hist_norm": -0.329,
       "ema_trend": -0.34,
-      "atr_pct": 1.19,
-      "bb_pct_b": 0.365,
-      "ret_1d_pct": 0.04,
-      "ret_5d_pct": -0.54,
+      "atr_pct": 1.11,
+      "bb_pct_b": 0.34,
+      "ret_1d_pct": 0.02,
+      "ret_5d_pct": -0.48,
       "is_liquid": true
     }
   ],
