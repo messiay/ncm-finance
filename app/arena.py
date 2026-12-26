@@ -349,6 +349,10 @@ def run_arena_cycle(
                 continue
             rows.reverse()
             df = pd.DataFrame(rows, columns=["trade_date", "open", "high", "low", "close", "volume", "spread_est_bps", "is_liquid"])
+            # Stale-price guard: ignore tickers whose latest bar is older than 7 calendar days
+            latest_bar = pd.to_datetime(df["trade_date"].iloc[-1]).date()
+            if (today_ist - latest_bar).days > 7:
+                continue
             tinfo = compute_technicals(df)
             tinfo["spread_est_bps"] = float(df["spread_est_bps"].iloc[-1] or 15.0)
             tinfo["is_liquid"] = bool(df["is_liquid"].iloc[-1])
@@ -654,7 +658,11 @@ def build_arena_summary(arena: dict[str, Any] | None = None) -> dict[str, Any]:
 def main() -> None:
     parser = argparse.ArgumentParser(description="Run 12-agent live autonomous trading arena cycle.")
     parser.add_argument("--db", type=str, default=str(DEFAULT_DB_PATH))
+    parser.add_argument("--reset", action="store_true", help="Reset all 12 agents cleanly to Day 1 ₹1,00,000")
     args = parser.parse_args()
+    if args.reset and ARENA_STATE_PATH.exists():
+        ARENA_STATE_PATH.unlink()
+        print("[arena] Cleared previous arena state for clean Day-1 fresh-price reset.")
     summary = run_arena_cycle(db_path=args.db, export_json=True)
     print(f"[arena] Day {summary['day_number']} | {summary['agent_count']} agents | Champion: {summary['champion']}")
     for r in summary["leaderboard"][:5]:
